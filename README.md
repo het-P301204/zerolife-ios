@@ -141,7 +141,7 @@ React 19 · TypeScript · Vite · vite-plugin-pwa · Motion · lucide-react · I
 npm run dev       # local dev server (on-device mode without .env.local)
 npm run check     # typecheck + lint + 172 unit tests + 52 SQL/RLS tests
 npm run build     # content → headers → typecheck → production bundle
-node widget/test/widget.test.mjs   # 63 widget tests (Scriptable mocked)
+node widget/test/widget.test.mjs   # 65 widget tests (Scriptable mocked)
 ```
 
 ## Documentation
