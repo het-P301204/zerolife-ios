@@ -120,7 +120,7 @@ The build writes `dist/_headers`, so Cloudflare serves the same strict security 
 - Open your app, create your account in **Settings → Account & sync**, then turn off **Allow new users to sign up** (Authentication → Settings) so nobody else can use your project.
 
 ### 6. Install on your iPhone
-Open your address in **Safari** → Share → **Add to Home Screen**. For widgets, install **Scriptable**, then follow [widget/README.md](widget/README.md). For Siri and Shortcuts, see [docs/SHORTCUTS.md](docs/SHORTCUTS.md).
+Open your address in **Safari** → Share → **Add to Home Screen**. For widgets, follow the quick guide [docs/ADD_WIDGETS.md](docs/ADD_WIDGETS.md) (tap an activity on the widget and it's marked done). For Siri and Shortcuts, see [docs/SHORTCUTS.md](docs/SHORTCUTS.md).
 
 > **Just want to try it?** `npm run dev` runs it locally in on-device mode with no database at all.
 

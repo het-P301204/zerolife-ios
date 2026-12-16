@@ -91,18 +91,22 @@ The ring stays empty (no %) when a value is missing or the start is already past
 
 ## 4. What taps do
 
-iOS widgets cannot run code in place, so **every tap opens Scriptable**. The script applies the change,
-updates its local cache and shows a preview of the updated widget as confirmation. Swipe back home
-afterwards.
+iOS widgets cannot run code in place, so **every tap opens Scriptable for a moment**. The script applies
+the change and confirms it with a banner such as **"✓ Walk done · 4 of 8 done today"**. Swipe back home
+afterwards. Allow notifications for Scriptable the first time, or the banner can't appear.
+
+Prefer to see the updated widget instead? In Scriptable run **ZeroLife → Tap feedback** to switch
+between the banner and the widget preview.
 
 | Where | Action |
 |---|---|
 | Activity card (medium, large) | Marks that activity **completed** for the day shown (`zl=done`). Each card link carries a one-time op id, so tapping the same card twice before the widget refreshes is harmless. Tapping it again **after an Undo** marks it done again (it is sent as a new tap). |
 | "Later today" card (evening item before 6:30 PM) | Same as above. It is dimmed only as a reminder. |
-| Small Daily Discipline (anywhere) | Asks, e.g., **"Mark Sleep 8h done?"** with **Done** / **Cancel** before anything is sent, because the whole small widget is one tap target and has no Undo. **Cancel** sends and records nothing. **Done** works like an activity card. When everything is done it opens the app instead. |
+| Small Daily Discipline (anywhere) | Marks your **next** activity done, like a card. When everything is done it opens the app instead. Links drawn by older versions still ask first. |
 | ↶ Undo (left side of the footer) | Reverts your last tap for that day (`zl=undo`). The tap target is the whole left part of the footer, not just the word. It is dimmed when there is nothing to undo. Tapping it twice undoes once; tapping it again after a newer tap undoes that tap. |
 | Category row / **⇄ Shuffle** pill (medium, large) · whole small Overview | Shows the next quote now (`zl=shuffle`). |
-| Anywhere else | Opens the ZeroLife web app in Safari (`zl=open`). |
+| Anywhere else on Daily Discipline | Marks your **next** activity done. When everything is done it opens the ZeroLife web app (`zl=open`). |
+| Anywhere else on Overview | Opens the ZeroLife web app in Safari (`zl=open`). |
 | Setup / error card | Opens the ZeroLife menu in Scriptable. |
 
 **Only this widget's links can change data.** Every done / undo link the widget draws carries

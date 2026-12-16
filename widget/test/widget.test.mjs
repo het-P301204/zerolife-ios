@@ -37,6 +37,7 @@ const DOC = {
   LinearGradient: ['colors', 'locations', 'startPoint', 'endPoint'],
   Request: ['url', 'method', 'headers', 'body', 'timeoutInterval', 'onRedirect', 'allowInsecureRequest', 'response'],
   Alert: ['title', 'message'],
+  Notification: ['title', 'subtitle', 'body', 'threadIdentifier', 'sound', 'openURL', 'identifier'],
 };
 const FONT_STATICS = ['blackMonospacedSystemFont', 'blackRoundedSystemFont', 'blackSystemFont', 'body', 'boldMonospacedSystemFont', 'boldRoundedSystemFont',
   'boldSystemFont', 'callout', 'caption1', 'caption2', 'footnote', 'headline', 'heavyMonospacedSystemFont', 'heavyRoundedSystemFont', 'heavySystemFont',
@@ -71,9 +72,19 @@ function strict(kind, target, props, validators = {}) {
   });
 }
 
-function createDevice() {
+/**
+ * opts.tapFeedback: undefined keeps the original widget-preview feedback (most tests assert the
+ * preview's content); 'banner' leaves prefs.json out, i.e. the shipped default.
+ */
+function createDevice(opts = {}) {
+  const files = new Map();
+  if (opts.tapFeedback !== 'banner') {
+    files.set('/var/mobile/Library/zerolife', { dir: true, mtime: 0 });
+    files.set('/var/mobile/Library/zerolife/prefs.json', { text: JSON.stringify({ tapFeedback: 'preview' }), mtime: 0 });
+  }
   return {
-    files: new Map(), // path -> { dir?: true, text?, image?, mtime }
+    notifications: [],
+    files, // path -> { dir?: true, text?, image?, mtime }
     keychain: new Map(),
     net: { handler: null, log: [] },
     alerts: [],
@@ -280,7 +291,15 @@ function makeSandbox(dev, cfg = {}) {
       return strict('Alert', t, DOC.Alert, { title: isStr, message: isStr });
     }
   }
+  class Notification {
+    constructor() {
+      const t = { title: undefined, subtitle: undefined, body: undefined, threadIdentifier: undefined, sound: undefined, openURL: undefined, identifier: undefined };
+      t.schedule = async () => { if (dev.notificationsFail) throw new Error('not allowed'); dev.notifications.push({ title: t.title, body: t.body }); };
+      return strict('Notification', t, DOC.Notification, { title: isStr, body: isStr, threadIdentifier: isStr });
+    }
+  }
   const sandbox = {
+    Notification,
     Color, Font, Point, Size, Rect, Image, ListWidget, LinearGradient, Path, DrawContext, SFSymbol, Keychain, FileManager, Request, Alert,
     Pasteboard: { paste: () => dev.pasteboard, pasteString: () => dev.pasteboard, copy: (s) => { dev.pasteboard = s; }, copyString: (s) => { dev.pasteboard = s; }, copyImage: () => {}, pasteImage: () => null },
     Script: { name: () => cfg.scriptName || 'ZeroLife', setWidget: (w) => dev.widgetsSet.push(w), complete: () => { dev.completed++; }, setShortcutOutput: (v) => { dev.shortcutOutputs.push(v); } },
@@ -1067,7 +1086,8 @@ test('renders: active day — checklist + overview × small/medium/large', async
   assert.ok(t.includes('Made with') && t.includes('by Het'));
   assert.ok(allText(r.out.find((x) => x.kind === 'checklist' && x.fam === 'large').w).includes('DAILY DISCIPLINE'));
   const cardUrls = urls(med).filter((u) => u.includes('zl=done'));
-  assert.equal(cardUrls.length, 2);
+  assert.equal(cardUrls.length, 3, 'two cards + the free area, which completes the next activity');
+  assert.ok(med.url.includes('zl=done') && med.url.includes('a=growth'), 'free-area tap completes the next activity');
   assert.ok(cardUrls[0].includes('a=growth') && cardUrls[0].includes('d=2026-12-15') && /op=w[0-9a-z]+/.test(cardUrls[0]));
   assert.ok(urls(med).some((u) => u.includes('zl=undo')) === false, 'no undo link without last_op');
   const small = r.out.find((x) => x.kind === 'checklist' && x.fam === 'small').w;
@@ -1259,15 +1279,16 @@ test('small overview: reduced view with date or sync state, Gita reference + Par
   assert.ok(allText(dev.widgetsSet.at(-1)).includes('4H AGO'), 'small checklist too');
 });
 
-test('small Checklist: the whole-tile tap asks "Mark … done?" first; Cancel sends and marks nothing', async () => {
+test('small Checklist: the whole tile completes the next activity directly; legacy s=1 links still ask first', async () => {
   const dev = createDevice();
   pairDevice(dev);
   const srv = server(makeSnap());
   dev.net.handler = srv.handler;
   let a = await load(dev, { now: NOW, config: { runsInWidget: true, widgetFamily: 'small' }, args: { widgetParameter: 'checklist' } });
   await a.main();
-  const qp = qpOf(dev.widgetsSet.at(-1).url);
-  eq([qp.zl, qp.a, qp.s, qp.k], ['done', 'sleep8', '1', dev.keychain.get(LINK_KEY)], 'small link carries s=1 and the link key');
+  const direct = qpOf(dev.widgetsSet.at(-1).url);
+  eq([direct.zl, direct.a, direct.s, direct.k], ['done', 'sleep8', undefined, dev.keychain.get(LINK_KEY)], 'small link completes directly and carries the link key');
+  const qp = { ...direct, s: '1' }; // a link drawn by an older version
   a = await load(dev, { now: NOW, config: { runsInWidget: true, widgetFamily: 'medium' }, args: { widgetParameter: 'checklist' } });
   await a.main();
   assert.ok(urls(dev.widgetsSet.at(-1)).filter((u) => u.includes('zl=done')).every((u) => !qpOf(u).s), 'medium cards complete directly');
@@ -1799,7 +1820,7 @@ test('forged tap links: done / undo need this install\'s key; refused with no da
   const key = dev.keychain.get(LINK_KEY);
   assert.match(key, /^[0-9a-f]{64}$/, 'created lazily for a paired install');
   const links = urls(dev.widgetsSet.at(-1)).filter((u) => /zl=(done|undo)/.test(u));
-  assert.ok(links.some((u) => u.includes('zl=undo')) && links.filter((u) => u.includes('zl=done')).length === 2);
+  assert.ok(links.some((u) => u.includes('zl=undo')) && links.filter((u) => u.includes('zl=done')).length === 3);
   for (const u of links) assert.equal(qpOf(u).k, key, 'every done / undo link carries k');
   a = await load(dev, { now: NOW + 1000, config: { runsInWidget: true, widgetFamily: 'small' }, args: { widgetParameter: 'checklist' } });
   await a.main();
@@ -2281,6 +2302,86 @@ test('Pair Shortcuts: only a Shortcuts code; stored apart from the widget; unpai
   a = await load(d4, { now: NOW, config: { runsInApp: true }, args: { queryParameters: {} } });
   await a.main();
   assert.ok(!d4.keychain.has(SCK.token) && d4.alerts.at(-1).title === 'Unpaired on this iPhone' && d4.alerts.at(-1).message.includes('Paired devices'));
+});
+
+test('banner feedback (default): a tap shows "✓ … done" with progress, no preview; undo, offline, errors and fallback', async () => {
+  const dev = createDevice({ tapFeedback: 'banner' });
+  pairDevice(dev);
+  const srv = server(makeSnap());
+  dev.net.handler = srv.handler;
+  let a = await load(dev, { now: NOW, config: { runsInWidget: true, widgetFamily: 'medium' }, args: { widgetParameter: 'checklist' } });
+  await a.main();
+  const w = dev.widgetsSet.at(-1);
+  const bg = qpOf(w.url);
+  eq([bg.zl, bg.a], ['done', 'sleep8'], 'free area completes the next activity');
+  // tap the free area
+  const nAlerts = dev.alerts.length;
+  a = await load(dev, { now: NOW + 60000, config: { runsInApp: true }, args: { queryParameters: bg } });
+  await a.main();
+  assert.equal(srv.snap.routine.activities[0].status, 'completed');
+  eq(dev.notifications.at(-1).title, '✓ Sleep 8h done');
+  assert.match(dev.notifications.at(-1).body, /^\d+ of \d+ done today/);
+  eq([dev.presented.length, dev.alerts.length], [0, nAlerts], 'no preview, no alert');
+  // the same link again before iOS redraws: "already done", nothing sent
+  const nNet = dev.net.log.length;
+  a = await load(dev, { now: NOW + 65000, config: { runsInApp: true }, args: { queryParameters: bg } });
+  await a.main();
+  eq([dev.net.log.length, dev.notifications.at(-1).title], [nNet, '✓ Sleep 8h already done']);
+  // undo from a fresh render
+  a = await load(dev, { now: NOW + 70000, config: { runsInWidget: true, widgetFamily: 'medium' }, args: { widgetParameter: 'checklist' } });
+  await a.main();
+  const undo = qpOf(urls(dev.widgetsSet.at(-1)).find((u) => u.includes('zl=undo')));
+  a = await load(dev, { now: NOW + 80000, config: { runsInApp: true }, args: { queryParameters: undo } });
+  await a.main();
+  eq(dev.notifications.at(-1).title, '↶ Undone: Sleep 8h');
+  assert.equal(srv.snap.routine.activities[0].status, 'pending');
+  eq(dev.presented.length, 0);
+  // offline tap: still confirmed, says it will sync
+  a = await load(dev, { now: NOW + 90000, config: { runsInWidget: true, widgetFamily: 'medium' }, args: { widgetParameter: 'checklist' } });
+  await a.main();
+  const card = qpOf(urls(dev.widgetsSet.at(-1)).find((u) => u.includes('zl=done') && u.includes('a=walk')));
+  dev.net.handler = () => 'offline';
+  a = await load(dev, { now: NOW + 100000, config: { runsInApp: true }, args: { queryParameters: card } });
+  await a.main();
+  eq([dev.notifications.at(-1).title, dev.notifications.at(-1).body], ['✓ Walk done', 'Saved on this iPhone · syncs on the next refresh']);
+  // a server error is an alert, not a banner
+  dev.net.handler = srv.handler;
+  srv.failNext = null;
+  const nN = dev.notifications.length;
+  a = await load(dev, { now: NOW + 110000, config: { runsInApp: true }, args: { queryParameters: { ...card, a: 'nosuchact', op: 'wnoact1' } } });
+  dev.net.handler = (req) => (req.url.endsWith('/rpc/zerolife_widget_set_status') ? { status: 200, body: { ok: false, error: 'not_eligible' } } : srv.handler(req));
+  await a.main();
+  eq([dev.notifications.length, dev.alerts.at(-1).message], [nN, 'That activity is not scheduled for that day.']);
+  // notifications not allowed → the same text as an alert
+  dev.net.handler = srv.handler;
+  dev.notificationsFail = true;
+  a = await load(dev, { now: NOW + 120000, config: { runsInWidget: true, widgetFamily: 'medium' }, args: { widgetParameter: 'checklist' } });
+  await a.main();
+  const read = qpOf(urls(dev.widgetsSet.at(-1)).find((u) => u.includes('zl=done') && u.includes('a=read')));
+  a = await load(dev, { now: NOW + 130000, config: { runsInApp: true }, args: { queryParameters: read } });
+  await a.main();
+  eq(dev.alerts.at(-1).title, '✓ Read done');
+  eq(dev.presented.length, 0);
+});
+
+test('menu: Tap feedback switches between banner and preview (prefs.json)', async () => {
+  const dev = createDevice({ tapFeedback: 'banner' });
+  pairDevice(dev);
+  dev.net.handler = server(makeSnap()).handler;
+  let a = await load(dev, { now: NOW, config: { runsInApp: true } });
+  dev.alertAnswers = [999]; // inspect the sheet only
+  await a.main();
+  const sheet = dev.alerts.at(-1).actions;
+  const i = sheet.findIndex((t) => t.startsWith('Tap feedback: banner'));
+  assert.ok(i >= 0, 'menu offers the switch: ' + sheet.join(' | '));
+  dev.alertAnswers = [i];
+  a = await load(dev, { now: NOW + 1000, config: { runsInApp: true } });
+  await a.main();
+  eq(readFile(dev, 'prefs.json'), { tapFeedback: 'preview' });
+  dev.alertAnswers = [999];
+  a = await load(dev, { now: NOW + 2000, config: { runsInApp: true } });
+  await a.main();
+  assert.ok(dev.alerts.at(-1).actions.some((t) => t.startsWith('Tap feedback: preview')));
 });
 
 test('re-pairing Shortcuts retires the previous Shortcuts token only', async () => {

@@ -2095,8 +2095,9 @@ function attachChecklistUrls(m, ctx) {
   const now = ctx.now;
   const k = ctx.linkKey || undefined; // proves the link came from this widget (checked before any action)
   m.cards.forEach(function (c) { c.url = buildRunUrl(ctx.scriptName, { zl: 'done', a: c.id, d: m.date, op: makeOpId(now), k: k }); });
-  // Small widget: the whole tile completes the next activity, so its link asks first (s=1).
-  if (m.next) m.next.smallUrl = buildRunUrl(ctx.scriptName, { zl: 'done', a: m.next.id, d: m.date, op: makeOpId(now), s: 1, k: k });
+  // A tap on any free area (and the whole small tile) completes the next activity, like a card.
+  // Links drawn by older versions may still carry s=1; those keep asking first (see actDone).
+  if (m.next) m.next.doneUrl = m.next.smallUrl = buildRunUrl(ctx.scriptName, { zl: 'done', a: m.next.id, d: m.date, op: makeOpId(now), k: k });
   // t = the tap this Undo was drawn for (used only when the cache no longer knows a better target).
   m.undoUrl = m.lastOp ? buildRunUrl(ctx.scriptName, { zl: 'undo', d: m.date, op: makeOpId(now), t: validServerOpId(m.lastOp.op_id) ? m.lastOp.op_id : undefined, k: k }) : null;
   m.openUrl = buildRunUrl(ctx.scriptName, { zl: 'open' });
@@ -2246,7 +2247,6 @@ function checklistSmall(w, ctx, m) {
       txt(r, stateCopy(m).title, F.semi(11), C(T.text), { lines: 1, scale: 0.8 });
     }
   }, L.nextH);
-  // No Undo on small, so this tap asks for confirmation in Scriptable before anything is sent.
   w.url = next ? next.smallUrl : m.openUrl;
 }
 
@@ -2277,7 +2277,7 @@ function checklistMedium(w, ctx, m) {
   }
   w.addSpacer(L.gap2);
   checklistFooter(w, m, L, contentW);
-  w.url = m.openUrl;
+  w.url = m.next && m.next.doneUrl ? m.next.doneUrl : m.openUrl;
 }
 
 function chipGrid(w, m, L, contentW) {
@@ -2378,7 +2378,7 @@ function checklistLarge(w, ctx, m) {
   undoItem(f, m, L.foot);
   f.addSpacer();
   credit(f, L.foot);
-  w.url = m.openUrl;
+  w.url = m.next && m.next.doneUrl ? m.next.doneUrl : m.openUrl;
 }
 
 function renderChecklist(w, fam, ctx) {
@@ -2768,6 +2768,41 @@ async function confirm(title, message, okTitle, destructive) {
   a.addCancelAction('Cancel');
   return (await a.presentAlert()) === 0;
 }
+/**
+ * How a done / undo tap confirms itself. 'banner' (default): a notification such as
+ * "\u2713 Walk done" with today's progress, no preview screen. 'preview': the updated widget, as
+ * before. Stored in prefs.json (menu \u2192 Tap feedback).
+ */
+function tapFeedbackMode() {
+  const p = readJSON('prefs.json') || {};
+  return p.tapFeedback === 'preview' ? 'preview' : 'banner';
+}
+async function notify(title, body) {
+  try {
+    const n = new Notification();
+    n.title = title;
+    n.body = body || '';
+    n.threadIdentifier = 'zerolife';
+    await n.schedule();
+    return true;
+  } catch (e) { return false; }
+}
+/** "4 of 8 done today \u00B7 5-day streak", from the cached snapshot of day d (or ''). */
+function progressLine(cache, d) {
+  if (!cache || !cache.data || cache.data.date !== d) return '';
+  const m = checklistModel(cache.data, zonedNow(nowMs(), cache.data.tz || ZL.defaultTz));
+  if (!m.e) return '';
+  return m.c + ' of ' + m.e + ' done today' + (m.streak > 0 ? ' \u00B7 ' + m.streak + '-day streak' : '');
+}
+async function tapResult(title, body, previewOpts) {
+  if (tapFeedbackMode() === 'preview') { await present('checklist', 'medium', previewOpts); return; }
+  if (!(await notify(title, body))) await info(title, body);
+}
+function activityName(cache, d, a) {
+  const act = cache && cache.data && cache.data.date === d ? findActivity(cache.data, a) : null;
+  return act ? String(act.short || act.name || a) : a;
+}
+
 async function present(kind, family, opts) {
   const r = await makeWidget(kind, family, opts);
   if (family === 'large') await r.widget.presentLarge();
@@ -2808,7 +2843,7 @@ async function actDone(q) {
     const name = act ? String(act.short || act.name || a) : a;
     if (!(await confirm('Mark ' + name + ' done?', fmtLongDate(d), 'Done', false))) return;
   }
-  let note = null, dead = false;
+  let note = null, dead = false, outcome = 'duplicate';
   if (linkState !== 'duplicate') {
     const now = nowMs();
     const nowIso = new Date(now).toISOString();
@@ -2825,14 +2860,17 @@ async function actDone(q) {
       meta.taps = recordTap(meta.taps, { op: opId, src: src, d: d, a: a, prev: res.prev_status || prevCached, next: res.status || 'completed', at: now }, z.iso);
       if (cache) cache.data = applySetStatus(cache.data, { a: a, s: res.status || 'completed', op: opId, d: d, at: nowIso, prev: res.prev_status });
       meta.lastAttemptOk = true; meta.authError = null;
+      outcome = 'ok';
     } else if (res.network || res.transient) {
       queue = queueAdd(queue, { kind: 'set', op: opId, src: src, a: a, d: d, s: 'completed', at: now, atIso: nowIso, tried: true });
       meta.taps = recordTap(meta.taps, { op: opId, src: src, d: d, a: a, prev: prevCached, next: 'completed', at: now }, z.iso);
       if (cache) cache.data = applySetStatus(cache.data, { a: a, s: 'completed', op: opId, d: d, at: nowIso });
       note = 'Saved offline. It will sync on the next refresh.';
+      outcome = 'offline';
     } else {
       if (AUTH_ERRORS.indexOf(res.error) >= 0) meta.authError = res.error;
       note = errorText(res.error);
+      outcome = 'error';
     }
     dead = DEAD_TOKEN.indexOf(meta.authError) >= 0;
     if (dead) { forgetAccountCache(meta); cache = null; queue = []; }
@@ -2840,8 +2878,16 @@ async function actDone(q) {
     writeJSON('queue.json', queue);
     writeJSON('meta.json', meta);
   }
-  if (note) await info('ZeroLife', note);
-  await present('checklist', 'medium', { network: !dead && (!cache || cache.data.date !== d) });
+  const previewOpts = { network: !dead && (!cache || cache.data.date !== d) };
+  if (tapFeedbackMode() === 'preview') {
+    if (note) await info('ZeroLife', note);
+    await present('checklist', 'medium', previewOpts);
+    return;
+  }
+  const name = activityName(cache, d, a);
+  if (outcome === 'error') { await info('ZeroLife', note); return; }
+  if (outcome === 'offline') { await tapResult('\u2713 ' + name + ' done', 'Saved on this iPhone \u00B7 syncs on the next refresh', previewOpts); return; }
+  await tapResult('\u2713 ' + name + (outcome === 'duplicate' ? ' already done' : ' done'), progressLine(cache, d), previewOpts);
 }
 
 /**
@@ -2857,7 +2903,7 @@ async function actUndo(q) {
   let queue = readJSON('queue.json') || [];
   let cache = readCache();
   const linkState = undoLinkState(meta, queue, op, d);
-  let note = null, forceRefresh = false, dead = false;
+  let note = null, forceRefresh = false, dead = false, undone = null, offline = false;
   if (linkState !== 'duplicate') {
     const now = nowMs();
     const nowIso = new Date(now).toISOString();
@@ -2879,9 +2925,11 @@ async function actUndo(q) {
       if (local.removed.tried) {
         queue = queueAdd(queue, { kind: 'undo', op: opId, d: d, tgt: tgt, at: now, atIso: nowIso, tried: true });
         note = 'Saved offline. The undo will sync on the next refresh.';
+        offline = true;
       } else {
         rememberOp(meta, opId);
       }
+      undone = tgt && tgt.a ? tgt.a : null;
       used();
       if (cache) cache.data = applyUndo(cache.data, d, tgt);
     } else {
@@ -2892,12 +2940,15 @@ async function actUndo(q) {
         if (tgt) meta.taps = forgetTap(meta.taps, tgt.op);
         if (cache) cache.data = applyServerUndo(cache.data, d, res.activity_id, res.status, tgt && tgt.op);
         meta.lastAttemptOk = true; meta.authError = null;
+        undone = res.activity_id || (tgt && tgt.a) || '';
       } else if (res.network || res.transient) {
         queue = queueAdd(queue, { kind: 'undo', op: opId, d: d, tgt: tgt, at: now, atIso: nowIso, tried: true });
         used();
         if (tgt) meta.taps = forgetTap(meta.taps, tgt.op);
         if (cache) cache.data = applyUndo(cache.data, d, tgt);
         note = 'Saved offline. The undo will sync on the next refresh.';
+        undone = (tgt && tgt.a) || '';
+        offline = true;
       } else if (res.error === 'nothing_to_undo') {
         // Already undone (here or on another device) or never applied: not an error.
         if (tgt) meta.taps = forgetTap(meta.taps, tgt.op);
@@ -2919,8 +2970,15 @@ async function actUndo(q) {
     writeJSON('queue.json', queue);
     writeJSON('meta.json', meta);
   }
-  if (note) await info('ZeroLife', note);
-  await present('checklist', 'medium', { network: !dead && (forceRefresh || !cache), force: forceRefresh });
+  const previewOpts = { network: !dead && (forceRefresh || !cache), force: forceRefresh };
+  if (tapFeedbackMode() === 'preview') {
+    if (note) await info('ZeroLife', note);
+    await present('checklist', 'medium', previewOpts);
+    return;
+  }
+  if (undone === null) { await info('ZeroLife', note || 'Nothing to undo for that day.'); return; }
+  const what = undone ? activityName(cache, d, undone) : 'last tap';
+  await tapResult('\u21B6 Undone: ' + what, offline ? 'Saved on this iPhone \u00B7 syncs on the next refresh' : progressLine(cache, d), previewOpts);
 }
 
 async function actShuffle() {
@@ -3128,6 +3186,11 @@ async function appMenu() {
   add('About', about);
   if (creds) add('Unpair', unpair, true);
   if (scPaired) add('Unpair Shortcuts', unpairShortcuts, true);
+  add(tapFeedbackMode() === 'banner' ? 'Tap feedback: banner (switch to preview)' : 'Tap feedback: preview (switch to banner)', function () {
+    const p = readJSON('prefs.json') || {};
+    p.tapFeedback = tapFeedbackMode() === 'banner' ? 'preview' : 'banner';
+    writeJSON('prefs.json', p);
+  });
   a.addCancelAction('Close');
   const i = await a.presentSheet();
   if (i >= 0 && items[i]) await items[i]();
