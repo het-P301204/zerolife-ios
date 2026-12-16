@@ -1,0 +1,318 @@
+/* ═══════════════════════════════════════════════════════════════
+   Shared classes still used by module screens (wave 2 restyles them).
+   Re-skinned to the obsidian system; names unchanged.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ─── Charts ─── */
+.chart-axis {
+  font-size: 10.5px;
+  fill: var(--text-3);
+  font-family: var(--font-ui);
+}
+.donut-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 14px;
+}
+.legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+.heatmap {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(7, 1fr);
+  gap: 3px;
+}
+.heatmap i {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ─── Bookshelf ─── */
+.shelf {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px var(--gutter) 12px;
+  margin: 0 calc(-1 * var(--gutter));
+  scrollbar-width: none;
+}
+.shelf::-webkit-scrollbar {
+  display: none;
+}
+.book-cover {
+  position: relative;
+  width: 96px;
+  aspect-ratio: 2 / 3;
+  border-radius: 5px 11px 11px 5px;
+  overflow: hidden;
+  flex: none;
+  box-shadow: 0 14px 24px -12px rgba(0, 0, 0, 0.9), inset 3px 0 0 rgba(0, 0, 0, 0.25);
+  background: linear-gradient(150deg, #4b3670, #2a1e38);
+  scroll-snap-align: start;
+}
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.book-cover .gen {
+  position: absolute;
+  inset: 0;
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: var(--font-serif);
+  font-size: 12px;
+  line-height: 1.2;
+  color: #fbf3e6;
+}
+.book-cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.12), transparent 9%, transparent 88%, rgba(0, 0, 0, 0.22)), linear-gradient(160deg, rgba(255, 255, 255, 0.1), transparent 40%);
+  pointer-events: none;
+}
+
+/* ─── Achievements ─── */
+.badge {
+  position: relative;
+  border-radius: 20px;
+  padding: 14px 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--line);
+}
+.badge.locked {
+  opacity: 0.45;
+  filter: grayscale(0.6);
+}
+.badge .medal {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 35% 30%, #fbecc8, var(--gold) 60%, #a88a55);
+  color: #2a1e38;
+}
+.badge.locked .medal {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-3);
+}
+.ach {
+  height: 100%;
+  padding: 16px 14px;
+  border-radius: var(--r-card);
+  background: var(--card-bg);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.ach.done {
+  background: linear-gradient(160deg, rgba(227, 197, 138, 0.13), rgba(24, 21, 31, 0.92) 60%), var(--surface);
+  border-color: rgba(227, 197, 138, 0.3);
+}
+
+/* Perfect-state rim: static champagne border glow (no rotation). */
+.star-border {
+  position: relative;
+  border-radius: calc(var(--r-card) + 1px);
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(255, 228, 172, 0.85), rgba(227, 197, 138, 0.25) 35%, rgba(243, 166, 220, 0.35) 70%, rgba(255, 228, 172, 0.75));
+  box-shadow: 0 0 28px -10px rgba(255, 228, 172, 0.55);
+}
+.star-border:has(> .card.lg) {
+  border-radius: calc(var(--r-lg) + 1px);
+}
+.star-border > .card {
+  border-color: transparent;
+  background: var(--card-bg), var(--bg);
+}
+.perf-saver .star-border {
+  box-shadow: none;
+}
+
+/* ─── Completion ripple (finite, 420 ms) ─── */
+.spark-burst {
+  position: fixed;
+  pointer-events: none;
+  z-index: 95;
+  width: 0;
+  height: 0;
+}
+.spark-burst i {
+  position: absolute;
+  left: -22px;
+  top: -22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 228, 172, 0.8);
+  box-shadow: 0 0 14px rgba(203, 173, 255, 0.55), inset 0 0 10px rgba(243, 166, 220, 0.4);
+  animation: zl-ripple 420ms var(--ease-out) forwards;
+}
+@keyframes zl-ripple {
+  from {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+/* ─── Misc ─── */
+.divider {
+  height: 1px;
+  background: var(--line);
+  margin: 14px 0;
+}
+.office-band {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.025) 0 8px, transparent 8px 16px);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  color: var(--text-3);
+  font-size: 13px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+.pill-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-left: calc(-1 * var(--gutter));
+  margin-right: calc(-1 * var(--gutter));
+  padding: 2px var(--gutter) 6px;
+}
+.pill-tabs::-webkit-scrollbar {
+  display: none;
+}
+.kbd-safe {
+  padding-bottom: env(keyboard-inset-height, 0px);
+}
+.week-dots {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+.week-dot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--text-3);
+  font-weight: 650;
+}
+.week-dot i {
+  width: 22px;
+  height: 22px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+.week-dot.today {
+  color: var(--text);
+}
+.week-dot.today i {
+  border-color: color-mix(in srgb, var(--atmos) 70%, transparent);
+}
+
+/* Legacy quote card (superseded by .zen-card) */
+.quote-card {
+  position: relative;
+  padding: 22px 20px 18px;
+  border-radius: var(--r-lg);
+  background: linear-gradient(160deg, var(--zen-surface), var(--zen-bg));
+  border: 1px solid rgba(214, 189, 136, 0.16);
+  overflow: hidden;
+}
+.quote-text {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--zen-ivory);
+  margin: 10px 0 12px;
+  text-wrap: pretty;
+}
+.sanskrit {
+  font-family: var(--font-deva);
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--gold);
+  white-space: pre-line;
+}
+
+/* ─── Calendar ─── */
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.cal-head {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 650;
+  color: var(--text-3);
+  padding-bottom: 4px;
+}
+.cal-day {
+  position: relative;
+  aspect-ratio: 1;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  font: inherit;
+}
+.cal-day .cal-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--lav);
+  border-radius: inherit;
+}
+.cal-day .cal-num {
+  position: relative;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.cal-day .cal-dots {
+  position: absolute;
+  bottom: 4px;
+  display: flex;
+  gap: 3px;
+}
+.cal-day .cal-dots i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+.cal-day.today {
+  border-color: rgba(203, 173, 255, 0.55);
+}
+.cal-day.sel {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold) inset;
+}

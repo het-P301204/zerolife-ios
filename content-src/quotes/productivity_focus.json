@@ -1,0 +1,922 @@
+[
+ {
+  "t": "Your phone is a slot machine dressed up as a tool. Leave it in another room.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do the most important thing before the world has a chance to ask you for anything.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "One finished task is worth more than five half-open tabs.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Attention is the one resource you cannot refill with coffee or a weekend.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The notification you ignored just handed you ten minutes of your own life.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Close the tabs you are not using. Your mind has been keeping them open too.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Deep work begins when you decide the message can wait an hour.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A clear desk, a single task and a closed door will beat willpower every time.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Before you open the inbox, name the one thing that would make today a success.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Switching tasks feels productive, but it taxes you every single time you do it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Silence your phone for ninety minutes and notice how much more of you shows up.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Start with the task you are most tempted to postpone. The rest of the day lightens.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Multitasking is just doing several things badly and feeling busy about it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Focus is not about forcing yourself. It is about removing everything that competes.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Write tomorrow's top three tasks tonight, and let your morning start with momentum.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A long to-do list is a worry. A short one is a plan.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Finish the draft ugly, then fix it. A blank page cannot be improved.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The scroll can wait. The work cannot do itself.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Treat a ninety-minute focus block like an appointment with someone important.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Boredom is not an emergency. Resist the urge to reach for your phone and let the idea arrive.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You do not need more time. You need fewer interruptions inside the time you have.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Put your phone face down, then put it out of sight, then put it out of reach.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Busy is a feeling. Done is a fact.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Begin before you feel like it. Motivation often turns up after the first ten minutes.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The quickest way to get unstuck is to shrink the task until it is almost laughable.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Every ping you answer instantly teaches you to be interruptible.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Give your best hour to your hardest problem, not to your inbox.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A task you refuse to start gets heavier in your mind each hour.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Stay with one thing long enough for it to become interesting.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Batch your emails, cluster your meetings, and protect the long stretches in between.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You are one deleted app away from a calmer afternoon.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Say no to the small request so you can say yes to the work that matters.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Finish what you start this week and watch how light your mind gets.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your future self will thank you for the hour you spent without a screen.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Plan the day the night before. Mornings are for doing, not deciding.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The urge to check your phone usually lasts about ninety seconds. Outwait it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A good system beats a good intention on the busiest days.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not mistake a full calendar for a meaningful week.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "If it takes two minutes, do it now. If it takes two hours, schedule it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Single-tasking is a quiet superpower in a noisy world.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Turn off the badge counts. Red dots are manufactured urgency.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Perfection is a polite way of procrastinating. Ship the version that works.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Let a timer hold the boundary, so your mind can stop negotiating.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your attention is the most valuable thing anyone is trying to take. Guard it deliberately.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Tidy the workspace, open one document and write the first sentence.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Choose one priority, and let the other nine politely wait their turn.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A distraction is simply a short-term comfort borrowed against your best work.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Notice what you reach for when the task gets hard. That is the habit to redesign.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "It is not laziness that stalls you. It is usually an unclear next step.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Break a big project into pieces you could finish before lunch.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Try working in twenty-five minute rounds. Even a restless mind can run that far.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The meeting could have been an email, and the email could have been a decision. Cut early.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Rest between sessions of focus, not in place of them.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do the thing that moves the project, not the thing that decorates it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Each time you return to the task after a distraction, you win a tiny rep.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Put social apps on the second screen of your phone and the second hour of your evening.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Clear mornings produce clear days. Protect the first hour from other people's agendas.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your to-do list is not a measure of your worth. Pick three items and honor them.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "When the work feels foggy, write down the very next physical action.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Silence is a productivity tool. Use it before the deadline, not after.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not wait for the perfect conditions. A noisy room and a timer still produce a page.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Wins stack faster when you stop abandoning tasks at the eighty percent mark.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A closed loop frees more mental space than an open one ever promised.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Look up from the screen every so often. Your focus returns with your eyes.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Reply to messages on purpose, not on reflex.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Let your phone ring in a drawer while you finish the chapter.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Make the important task the easiest thing to begin: file open, tools ready, door shut.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Value your attention enough to keep it away from outrage and trivia.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Think of every distraction as a tax. Deep work is the refund.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A calm desk reflects a calm priority list.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Measure your day by what you completed, not by what you responded to.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You can always make more money, but you cannot make more hours.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Plan your first task so well that you cannot wake up and wonder what to do.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Where attention goes, results grow. Where it scatters, they thin.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not clean the kitchen to avoid the report. Write one paragraph first.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Be unavailable on purpose for a while each day. It is where the real work lives.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Carry a notebook, not a phone, to the first meeting of the morning.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Slow, undivided attention gets more done than fast, divided attention.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Close the loop on small things so they stop humming in the background.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not let urgent but unimportant tasks quietly steal your best hours.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The urge to check one more thing is almost never urgent.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Start with ten honest minutes. You can always stop afterward, but you rarely will.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Finish the report on Thursday and the weekend belongs to you.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Make friction work for you: log out of distractions, stay logged in to your goals.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A page written today beats a masterpiece planned for next month.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Respect your energy. Do your most demanding work when your mind is sharpest.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A task named clearly is half done. A task named vaguely is half dreaded.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Look at your screen time and ask what you would have built with those hours.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Each hour of focus is a small deposit in the account of mastery.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do the job in front of you as if it were the only job in the world.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Make your phone boring and your work interesting.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Know what you are avoiding by noticing what you suddenly feel like cleaning.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Take notes by hand in a meeting and find your attention staying where it belongs.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do less, but finish it, and let that be enough for the day.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The best productivity trick is a clear answer to why this task matters.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Open the doc before you open the feed.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The first thirty minutes after waking set the tone for your attention all day.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your focus is a muscle, and every undistracted session is a rep.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Plan your breaks like you plan your tasks, and neither will bleed into the other.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Trying to remember everything is a silent cost. Write it down and breathe.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Focus is a daily choice to be where your hands are.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Cut the meeting agenda in half and the work in half again.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Stop optimizing the system and run it for one honest week.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "There is peace on the other side of the task you keep putting off.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Defend your deep-work block like you would defend a deadline for someone you respect.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Distraction is rarely a lack of discipline. It is usually a lack of a plan.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "If you can only do one thing today, choose the one that makes the others easier.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not mistake being reachable for being productive.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A focused forty minutes can outweigh a scattered afternoon.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Open the hard file first, and let the easy ones feel like a reward.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Decide in advance when you will check messages, and the rest of the day gets quiet.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Give every project a next action, one you could start right now.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Distance from your phone is distance from your excuses.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Be wary of the tool that promises to save time and then asks for yours.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A calm start beats a frantic sprint every time.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Show up to your work like you are the only person in the building.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "It is not about doing more in a day. It is about doing the right few things well.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Let your work have your full attention for one hour before the world gets any of it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Trade the quick dopamine of the feed for the slow reward of finishing something.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Concentration is built in the minutes after you wanted to quit.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Define done before you begin, and you will know when to stop.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Prioritize ruthlessly, then execute calmly, one item at a time.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Overwhelm shrinks as soon as you pick one thing and begin.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The workday has a rhythm. Learn when your focus peaks and build around it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Declutter your digital desktop the way you would declutter a physical one.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Protect your sleep and your attention follows. Neglect it and nothing else holds.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Reading one email at a time costs less than reading them all at once.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The faster you answer every message, the less time you have to think.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Turn the difficult task into a calendar event and it becomes a decision, not a wish.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You rarely need a better app. You need a shorter list.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "It is perfectly fine to leave the phone in your bag during lunch.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Take one task from start to finish before you take the next. Notice how calm that feels.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Be present for the page in front of you, the person across from you, the task in your hands.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Have a place for every task and your head can stop being the filing cabinet.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Trim your commitments until your calendar has room to breathe.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Pace yourself. Focus lasts longer when it is not squeezed.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Whatever you do first each morning tells your mind what the day is about.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You can build entire books out of focused half hours.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Choose a single goal for this hour and let it be enough.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Turn off autoplay, mute the group chat and reclaim an evening.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "When the urge to switch tasks hits, write it on a list and return to the work.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The work that matters is rarely loud. Make space to hear it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Procrastination thrives on vague plans. Give yours a start time and a place.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A tidy inbox is not a goal. A finished project is.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Get the hard thing on the page, then give yourself permission to edit it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Rest your eyes, stretch your back, then return to the problem with a clean mind.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Know your top priority so well that you could defend it under pressure.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A rushed task takes twice as long when you have to redo it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You do not need to answer the world instantly to be a good colleague.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Put the phone in airplane mode and let your thoughts finish their sentences.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Keep your tools minimal and your attention generous, and the work improves.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Start the day with one proud accomplishment and the rest feels like a bonus.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Guard the first two hours of your workday like they are the best two you will get.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Enough small interruptions can erase a whole afternoon without you ever noticing.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not confuse a long list of apps with a long list of achievements.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Look at the clock only to start, not to flee.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Finishing is a skill. Practice it on small tasks until it is automatic.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The hardest part of any task is usually the first sixty seconds.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Quit the argument with your to-do list and pick the first item.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A day with one big win beats a day with fifty tiny reactions.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Let the dull tasks happen in batches, so your good hours stay untouched.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The more you protect your attention, the more it gives back.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Eliminate before you optimize. Half your tasks may not need doing.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Plan for interruptions, then schedule your focus around them.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Pick up the book instead of the phone and see how the evening changes.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your best idea is waiting on the other side of a quiet hour.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do one thing at a time, deeply, and call it a good day.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "If it is not on your calendar, it is a wish. Put the work there.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Create a ritual that signals focus: tea poured, headphones on, phone away.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A good day often hides inside a single uninterrupted morning.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Replace the question \"What else can I do?\" with \"What is the one thing?\"",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Keep your mornings sacred and your afternoons flexible.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Look closer at what actually fills your hours. Awareness is the first edit.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Progress hides in unglamorous focus sessions nobody posts about.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Avoid starting the day on someone else's priorities.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Spend your attention like money: on purpose, and on things you value.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Not every message deserves your best hour. Most deserve your second best.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Work in short, honest sprints, and rest in short, honest breaks.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Resist the pull to refresh. Nothing new has happened in the last thirty seconds.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Reduce your options, and decisions take less of your day.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The quality of your day depends on what you let into your first hour.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A clean stopping point tonight makes tomorrow's start effortless.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Delay the message, not the milestone.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Fewer commitments, fully kept, beat many commitments, loosely held.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Focus is not a gift. It is a setting you configure on purpose.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The best time to write the email you dread is right after your coffee.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Keep a short list of \"not now\" ideas so they stop interrupting \"right now\".",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You are not too busy. You are probably too scattered, which is fixable.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Even one distraction-free hour can change the shape of a day.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Give yourself a finish line for today's work and honor it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Unsubscribe from five things this week and feel your attention return.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The chapter you finish tonight is worth more than ten you plan to start.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Whatever you are avoiding is probably smaller than the dread around it.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Practice sitting with one task until it opens up and shows you its shape.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your attention is a gift to whatever you give it to. Choose carefully.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A single sentence of clear intent can quiet a noisy afternoon.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Keep the long project moving with a short, daily push.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Stop reaching for your phone as a pause button. Try a breath and a glass of water.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Simple beats clever when the deadline is close.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Give the hard problem your first hour and the easy ones your last.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Complete one meaningful thing before noon and the day begins to run itself.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Pace is not speed. Pace is steady attention across the whole afternoon.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Protect the work you care about from the work that merely shouts.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The most productive people you know probably say no a lot.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Finish the page. Then, and only then, check your messages.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Start the meeting prep ten minutes earlier and the whole meeting gets lighter.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "When you catch yourself drifting, name it quietly and return to the sentence you were writing.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "The phone charges overnight in the hallway. Mornings begin with a book instead.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Work at the table, not on the sofa, and let your body understand it is time to focus.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Your most important email is the one you have not written yet. Write it first.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Nothing improves a day like a hard thing that is already behind you.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Do not let your best energy be spent on someone else's emergency.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Leave a note to yourself at the end of each day about where to begin tomorrow.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A deadline is not the enemy. Vagueness is.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Spend ten minutes on Sunday evening deciding what the week is really about.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "You do not have to answer every message today. You do have to finish the main thing.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Quiet the feed, and the thoughts you have been avoiding will finally speak up.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Work in the library or the corner café where nobody knows your name or your notifications.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "An hour of single-minded effort leaves a different kind of tiredness than an hour of switching.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Turn the screen grey in the evening and watch the pull of the phone fade.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Whenever you want to start the work later, ask what exactly would be different later.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "A task with a first step you can take in two minutes is a task you will begin.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "One uninterrupted walk can untangle what an hour at the screen could not.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Try one day with no feed before noon and notice how much room opens up.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Anything worth finishing will feel messy at the halfway point. Keep going.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Stack your day so the hardest work meets your highest energy.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Take your phone off the table at dinner and your attention comes back to the room.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Pick a stopping time, and the work expands to fill it less.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Write for the first fifteen minutes before you check anything. Watch your morning change.",
+  "c": "productivity_focus"
+ },
+ {
+  "t": "Deleting a half-useful commitment is a productive act.",
+  "c": "productivity_focus"
+ }
+]

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="t d">
+  <title id="t">ZeroLife</title>
+  <desc id="d">ZeroLife: become 1% better every day. A progress ring fills while the tagline fades in.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#110E19"/>
+      <stop offset="1" stop-color="#1B1530"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#8B7CF6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B7CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.2" r="0.4">
+      <stop offset="0" stop-color="#F3A6DC" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F3A6DC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9C8CFF"/>
+      <stop offset="0.55" stop-color="#F3A6DC"/>
+      <stop offset="1" stop-color="#FFD6A5"/>
+    </linearGradient>
+    <linearGradient id="life" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C5A4FF"/>
+      <stop offset="0.6" stop-color="#F3A6DC"/>
+      <stop offset="1" stop-color="#FFD6A5"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <style>
+    .glow { animation: breathe 6s ease-in-out infinite; transform-origin: 280px 210px; }
+    .arc { stroke-dasharray: 754; stroke-dashoffset: 754; animation: fill 3.2s cubic-bezier(.22,1,.36,1) .3s forwards, pulse 4s ease-in-out 3.6s infinite; }
+    .arc-blur { stroke-dasharray: 754; stroke-dashoffset: 754; animation: fill 3.2s cubic-bezier(.22,1,.36,1) .3s forwards; }
+    .ticks { animation: spin 60s linear infinite; transform-origin: 280px 210px; }
+    .fade1 { opacity: 0; animation: up .9s cubic-bezier(.22,1,.36,1) .5s forwards; }
+    .fade2 { opacity: 0; animation: up .9s cubic-bezier(.22,1,.36,1) .9s forwards; }
+    .fade3 { opacity: 0; animation: up .9s cubic-bezier(.22,1,.36,1) 1.3s forwards; }
+    .chip { opacity: 0; animation: up .7s cubic-bezier(.22,1,.36,1) forwards; }
+    .twinkle { animation: twinkle 3s ease-in-out infinite; }
+    .t2 { animation-delay: 1s; } .t3 { animation-delay: 2s; }
+    @keyframes fill { to { stroke-dashoffset: 75; } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .78; } }
+    @keyframes breathe { 0%,100% { opacity: .75; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .glow, .ticks, .twinkle, .arc { animation: none; }
+      .arc, .arc-blur { stroke-dashoffset: 75; animation: none; }
+      .fade1, .fade2, .fade3, .chip { opacity: 1; animation: none; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+  <rect class="glow" width="1280" height="420" rx="28" fill="url(#glow)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#glow2)"/>
+  <rect x="0.5" y="0.5" width="1279" height="419" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- stars -->
+  <circle class="twinkle" cx="1150" cy="70" r="2.2" fill="#FFE3C2"/>
+  <circle class="twinkle t2" cx="1060" cy="350" r="1.6" fill="#C5A4FF"/>
+  <circle class="twinkle t3" cx="560" cy="58" r="1.8" fill="#F3A6DC"/>
+  <circle class="twinkle t2" cx="1220" cy="250" r="1.4" fill="#ffffff"/>
+
+  <!-- ring -->
+  <g class="ticks" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round">
+    <line x1="280" y1="62" x2="280" y2="72"/><line x1="280" y1="348" x2="280" y2="358"/>
+    <line x1="132" y1="210" x2="142" y2="210"/><line x1="418" y1="210" x2="428" y2="210"/>
+    <line x1="175" y1="105" x2="182" y2="112"/><line x1="378" y1="308" x2="385" y2="315"/>
+    <line x1="385" y1="105" x2="378" y2="112"/><line x1="182" y1="308" x2="175" y2="315"/>
+  </g>
+  <circle cx="280" cy="210" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="22"/>
+  <circle class="arc-blur" cx="280" cy="210" r="120" fill="none" stroke="url(#ring)" stroke-width="22" stroke-linecap="round" transform="rotate(-90 280 210)" filter="url(#soft)" opacity="0.6"/>
+  <circle class="arc" cx="280" cy="210" r="120" fill="none" stroke="url(#ring)" stroke-width="22" stroke-linecap="round" transform="rotate(-90 280 210)"/>
+  <text x="280" y="228" text-anchor="middle" font-size="58" font-weight="800" fill="url(#life)">1%</text>
+
+  <!-- words -->
+  <g class="fade1">
+    <text x="480" y="160" font-size="84" font-weight="800" fill="#ffffff" letter-spacing="-2">Zero<tspan fill="url(#life)">Life</tspan></text>
+    <circle cx="830" cy="92" r="7" fill="#FFE3C2"/>
+  </g>
+  <text class="fade2" x="484" y="222" font-size="38" font-weight="700" fill="#EDE7FF">Become <tspan fill="url(#life)">1% better</tspan> every day.</text>
+  <text class="fade3" x="486" y="268" font-size="22" fill="#B8AECF">A private, offline-first life OS for your iPhone. Free to self-host.</text>
+
+  <!-- chips -->
+  <g font-size="18" font-weight="600">
+    <g class="chip" style="animation-delay:1.7s"><rect x="486" y="304" width="118" height="40" rx="20" fill="#C5A4FF" fill-opacity="0.14" stroke="#C5A4FF" stroke-opacity="0.35"/><text x="545" y="330" text-anchor="middle" fill="#DCCBFF">Routine</text></g>
+    <g class="chip" style="animation-delay:1.85s"><rect x="616" y="304" width="118" height="40" rx="20" fill="#7FD1B9" fill-opacity="0.14" stroke="#7FD1B9" stroke-opacity="0.35"/><text x="675" y="330" text-anchor="middle" fill="#B6EBDB">Fitness</text></g>
+    <g class="chip" style="animation-delay:2s"><rect x="746" y="304" width="118" height="40" rx="20" fill="#FF9F86" fill-opacity="0.14" stroke="#FF9F86" stroke-opacity="0.35"/><text x="805" y="330" text-anchor="middle" fill="#FFCBBE">Money</text></g>
+    <g class="chip" style="animation-delay:2.15s"><rect x="876" y="304" width="118" height="40" rx="20" fill="#E8C77A" fill-opacity="0.14" stroke="#E8C77A" stroke-opacity="0.35"/><text x="935" y="330" text-anchor="middle" fill="#F4E0B0">Reading</text></g>
+    <g class="chip" style="animation-delay:2.3s"><rect x="1006" y="304" width="118" height="40" rx="20" fill="#83C8FF" fill-opacity="0.14" stroke="#83C8FF" stroke-opacity="0.35"/><text x="1065" y="330" text-anchor="middle" fill="#C2E3FF">Widgets</text></g>
+  </g>
+</svg>

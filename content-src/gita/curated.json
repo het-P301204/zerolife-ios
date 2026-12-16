@@ -1,0 +1,1553 @@
+[
+ {
+  "ch": 2,
+  "v": 3,
+  "cats": [
+   "courage",
+   "mental_strength"
+  ],
+  "essence": "Do not yield to weakness of heart; stand up.",
+  "interp": {
+   "en": "When you feel small and stuck, notice that the weakness is a mood, not a fact. Stand up and take the next small step anyway.",
+   "hi": "जब आप खुद को कमज़ोर और अटका हुआ महसूस करें, तो याद रखें कि यह एक मनोदशा है, सच्चाई नहीं। फिर भी उठिए और अगला छोटा कदम बढ़ाइए।",
+   "gu": "જ્યારે તમે નબળા અને અટકેલા અનુભવો, ત્યારે યાદ રાખો કે એ એક મનોદશા છે, હકીકત નથી. તેમ છતાં ઊભા થાઓ અને આગળનું નાનું પગલું ભરો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 11,
+  "cats": [
+   "emotional_balance",
+   "detachment"
+  ],
+  "essence": "The wise do not grieve over what cannot be changed, for the living or the dead.",
+  "interp": {
+   "en": "Some sorrow is spent on things already beyond our control. Notice where your grief is useful and where it is only weight.",
+   "hi": "कुछ दुख उन बातों पर खर्च होता है जो हमारे बस में नहीं हैं। देखिए कि आपका शोक कहाँ काम का है और कहाँ सिर्फ़ बोझ है।",
+   "gu": "કેટલું દુઃખ એવી બાબતો પાછળ ખર્ચાય છે જે આપણા હાથમાં નથી. જુઓ કે તમારો શોક ક્યાં ઉપયોગી છે અને ક્યાં માત્ર બોજ છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 14,
+  "cats": [
+   "patience",
+   "emotional_balance",
+   "mental_strength"
+  ],
+  "essence": "Heat and cold, pleasure and pain come and go; endure them bravely.",
+  "interp": {
+   "en": "Good and bad moods both pass. When a hard feeling arrives, treat it like weather: stay steady and let it move on.",
+   "hi": "अच्छे और बुरे दोनों दौर गुज़र जाते हैं। कठिन भावना आए तो उसे मौसम की तरह लीजिए: स्थिर रहिए और उसे गुज़रने दीजिए।",
+   "gu": "સારા અને ખરાબ બંને સમય પસાર થઈ જાય છે. મુશ્કેલ લાગણી આવે ત્યારે તેને હવામાનની જેમ લો: સ્થિર રહો અને તેને પસાર થવા દો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 15,
+  "cats": [
+   "emotional_balance",
+   "mental_strength"
+  ],
+  "essence": "One who stays steady in pleasure and pain is fit for lasting freedom.",
+  "interp": {
+   "en": "Strength is not feeling nothing; it is not being thrown around by every high and low. Aim for steadiness, not numbness.",
+   "hi": "मज़बूती का मतलब कुछ न महसूस करना नहीं है; हर उतार-चढ़ाव से डगमगा न जाना है। लक्ष्य स्थिरता है, संवेदनहीनता नहीं।",
+   "gu": "મજબૂતી એટલે કશું ન અનુભવવું નહીં, પણ દરેક ચઢાવ-ઉતારથી ડગી ન જવું. લક્ષ્ય સ્થિરતા છે, સંવેદનહીનતા નથી."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 27,
+  "cats": [
+   "detachment",
+   "inner_peace"
+  ],
+  "essence": "For the born, death is certain; do not grieve over the inevitable.",
+  "interp": {
+   "en": "Some things in life are certain and cannot be bargained with. Accepting them early frees energy for what you can still shape.",
+   "hi": "जीवन में कुछ बातें तय हैं और उनसे सौदा नहीं हो सकता। उन्हें जल्दी स्वीकार करने से ऊर्जा उस पर लगती है जिसे आप बदल सकते हैं।",
+   "gu": "જીવનમાં કેટલીક બાબતો નિશ્ચિત છે અને તેમાં સોદો થઈ શકતો નથી. તેને વહેલા સ્વીકારવાથી શક્તિ એ બાબતોમાં લાગે છે જે તમે બદલી શકો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 38,
+  "cats": [
+   "emotional_balance",
+   "handling_failure",
+   "focus_on_actions"
+  ],
+  "essence": "Treat gain and loss, victory and defeat alike, and then act.",
+  "interp": {
+   "en": "Do what needs doing without bargaining over win or lose. Equal-mindedness about outcomes lets you give the task your full attention.",
+   "hi": "जो करना ज़रूरी है उसे हार-जीत का हिसाब लगाए बिना कीजिए। नतीजों के प्रति समभाव आपको काम पर पूरा ध्यान देने देता है।",
+   "gu": "જે કરવું જરૂરી છે તે હાર-જીતનો હિસાબ કર્યા વગર કરો. પરિણામ પ્રત્યે સમભાવ તમને કામ પર પૂરું ધ્યાન આપવા દે છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 40,
+  "cats": [
+   "consistency",
+   "overcoming_fear"
+  ],
+  "essence": "No effort on this path is wasted; even a little protects one from great fear.",
+  "interp": {
+   "en": "Small steps on the right path are never wasted. Even a little consistent practice steadies you when fear shows up.",
+   "hi": "सही राह पर उठाया छोटा कदम कभी बेकार नहीं जाता। थोड़ा-सा नियमित अभ्यास भी डर आने पर आपको थामे रखता है।",
+   "gu": "સાચા માર્ગે ભરેલું નાનું પગલું ક્યારેય વ્યર્થ જતું નથી. થોડો નિયમિત અભ્યાસ પણ ભય આવે ત્યારે તમને સ્થિર રાખે છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 41,
+  "cats": [
+   "purpose",
+   "decision_making"
+  ],
+  "essence": "Determination is single-pointed; the thoughts of the indecisive branch endlessly.",
+  "interp": {
+   "en": "A clear single aim simplifies life. Scattered goals multiply doubts; choose what matters most and let that guide the rest.",
+   "hi": "एक स्पष्ट लक्ष्य जीवन को सरल बनाता है। बिखरे लक्ष्य संदेह बढ़ाते हैं; जो सबसे ज़रूरी है उसे चुनिए और बाकी को उसी से दिशा लेने दीजिए।",
+   "gu": "એક સ્પષ્ટ લક્ષ્ય જીવનને સરળ બનાવે છે. વિખરાયેલા લક્ષ્યો શંકા વધારે છે; જે સૌથી મહત્ત્વનું છે તે પસંદ કરો અને બાકીનું તેના આધારે ચલાવો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 47,
+  "cats": [
+   "focus_on_actions",
+   "karma",
+   "detachment"
+  ],
+  "essence": "Your right is to the work, not its results; don't chase results, and don't slide into inaction.",
+  "interp": {
+   "en": "Give full effort to the task in front of you and loosen your grip on how it turns out. Outcomes matter, but they are not fully yours.",
+   "hi": "सामने के काम में पूरा प्रयास दीजिए और नतीजे पर पकड़ ढीली रखिए। नतीजे मायने रखते हैं, पर वे पूरी तरह आपके हाथ में नहीं होते।",
+   "gu": "સામેના કામમાં પૂરો પ્રયત્ન આપો અને પરિણામ પરની પકડ ઢીલી રાખો. પરિણામ મહત્ત્વનું છે, પણ તે પૂરેપૂરું તમારા હાથમાં નથી."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 48,
+  "cats": [
+   "emotional_balance",
+   "karma",
+   "handling_failure"
+  ],
+  "essence": "Act without attachment, balanced in success and failure; evenness of mind is yoga.",
+  "interp": {
+   "en": "Do your work, then meet success and failure with the same calm. Evenness of mind is a skill you can practise daily.",
+   "hi": "अपना काम कीजिए, फिर सफलता और असफलता दोनों का एक-सी शांति से सामना कीजिए। मन की समता एक कौशल है जिसका रोज़ अभ्यास हो सकता है।",
+   "gu": "તમારું કામ કરો, પછી સફળતા અને નિષ્ફળતા બંનેનો એકસરખી શાંતિથી સામનો કરો. મનની સમતા એક કૌશલ્ય છે જેનો રોજ અભ્યાસ થઈ શકે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 49,
+  "cats": [
+   "detachment",
+   "decision_making"
+  ],
+  "essence": "Seek refuge in wisdom; pitiable are those who act only for the fruit.",
+  "interp": {
+   "en": "Working only for the reward makes you anxious and small. Ask what is right to do, and let judgement, not craving, steer you.",
+   "hi": "केवल फल के लिए काम करना आपको बेचैन और छोटा बना देता है। पूछिए कि क्या करना उचित है, और तृष्णा नहीं, विवेक को दिशा देने दीजिए।",
+   "gu": "ફક્ત ફળ માટે કામ કરવાથી માણસ બેચેન અને નાનો બને છે. પૂછો કે શું કરવું યોગ્ય છે, અને તૃષ્ણા નહીં, વિવેકને દિશા આપવા દો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 50,
+  "cats": [
+   "karma",
+   "focus_on_actions"
+  ],
+  "essence": "Wisdom and evenness of mind free you from good and evil deeds; yoga is skill in action.",
+  "interp": {
+   "en": "Skill in action means working with a calm, clear mind. Steady the mind first and the quality of your work follows.",
+   "hi": "कर्म में कुशलता का अर्थ है शांत और स्पष्ट मन से काम करना। पहले मन को स्थिर कीजिए, काम की गुणवत्ता उसके पीछे आती है।",
+   "gu": "કર્મમાં કુશળતા એટલે શાંત અને સ્પષ્ટ મનથી કામ કરવું. પહેલાં મનને સ્થિર કરો, કામની ગુણવત્તા તેની પાછળ આવશે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 55,
+  "cats": [
+   "inner_peace",
+   "detachment"
+  ],
+  "essence": "One who drops the mind's cravings and is content within is of steady wisdom.",
+  "interp": {
+   "en": "Contentment that depends on nothing outside you is the steadiest kind. Notice how many cravings you can simply set down today.",
+   "hi": "जो संतोष बाहर की किसी चीज़ पर निर्भर नहीं, वही सबसे स्थिर होता है। देखिए आज आप कितनी इच्छाओं को बस नीचे रख सकते हैं।",
+   "gu": "જે સંતોષ બહારની કોઈ વસ્તુ પર આધારિત નથી તે સૌથી સ્થિર હોય છે. જુઓ કે આજે તમે કેટલી ઇચ્છાઓને સહેજે નીચે મૂકી શકો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 56,
+  "cats": [
+   "emotional_balance",
+   "overcoming_fear",
+   "inner_peace"
+  ],
+  "essence": "Unshaken by adversity, free of craving, fear and anger: a person of steady wisdom.",
+  "interp": {
+   "en": "Steadiness shows in hard times: not chasing pleasure, not ruled by fear or anger. Practise it in small irritations first.",
+   "hi": "स्थिरता कठिन समय में दिखती है: न सुख के पीछे भागना, न भय या क्रोध के वश में होना। इसका अभ्यास पहले छोटी खीझ में कीजिए।",
+   "gu": "સ્થિરતા કઠિન સમયમાં દેખાય છે: સુખ પાછળ ન દોડવું, ભય કે ક્રોધને વશ ન થવું. તેનો અભ્યાસ પહેલાં નાની ચીડમાં કરો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 57,
+  "cats": [
+   "emotional_balance",
+   "detachment"
+  ],
+  "essence": "Neither rejoicing nor recoiling at good or bad: such a person's wisdom is firm.",
+  "interp": {
+   "en": "Do not let one good message lift you too high or one bad one drop you too low. Respond, rather than react.",
+   "hi": "एक अच्छी खबर आपको बहुत ऊँचा न उठाए, एक बुरी खबर बहुत नीचे न गिराए। प्रतिक्रिया देने के बजाय सोच-समझकर जवाब दीजिए।",
+   "gu": "એક સારા સમાચાર તમને બહુ ઊંચે ન ચઢાવે અને એક ખરાબ સમાચાર બહુ નીચે ન પાડે. પ્રતિક્રિયા આપવાને બદલે વિચારીને જવાબ આપો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 58,
+  "cats": [
+   "self_control",
+   "mental_strength"
+  ],
+  "essence": "Like a tortoise drawing in its limbs, withdraw the senses from their objects.",
+  "interp": {
+   "en": "You can pull your attention back from distractions, like a tortoise drawing in its limbs. Try it for one minute away from your phone.",
+   "hi": "आप अपना ध्यान भटकाव से वापस खींच सकते हैं, जैसे कछुआ अपने अंग समेट लेता है। एक मिनट फ़ोन से दूर रहकर आज़माइए।",
+   "gu": "તમે તમારું ધ્યાન વિક્ષેપોથી પાછું ખેંચી શકો છો, જેમ કાચબો પોતાના અંગો સંકેલી લે છે. ફોનથી દૂર રહીને એક મિનિટ અજમાવો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 60,
+  "cats": [
+   "self_control",
+   "self_awareness"
+  ],
+  "essence": "Turbulent senses can sweep away even a wise person's mind who is trying to control them.",
+  "interp": {
+   "en": "Even disciplined people get pulled off course by strong urges. Do not rely on willpower alone; shape your surroundings so temptation is harder.",
+   "hi": "अनुशासित लोग भी तेज़ इच्छाओं से भटक जाते हैं। केवल इच्छाशक्ति पर निर्भर न रहिए; अपना परिवेश ऐसा बनाइए कि प्रलोभन कठिन हो जाए।",
+   "gu": "શિસ્તબદ્ધ લોકો પણ પ્રબળ ઇચ્છાઓથી ભટકી જાય છે. ફક્ત ઇચ્છાશક્તિ પર આધાર ન રાખો; તમારું વાતાવરણ એવું બનાવો કે લાલચ અઘરી બને."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 62,
+  "cats": [
+   "self_awareness",
+   "self_control"
+  ],
+  "essence": "Dwelling on objects breeds attachment, then desire, then anger.",
+  "interp": {
+   "en": "What you keep dwelling on grows stronger. Notice the thought early, before it turns into craving or anger.",
+   "hi": "आप जिस पर बार-बार सोचते हैं वही बढ़ता है। विचार को शुरू में ही पहचानिए, इससे पहले कि वह लालसा या क्रोध बन जाए।",
+   "gu": "તમે જેના વિશે વારંવાર વિચારો છો તે વધે છે. વિચારને શરૂઆતમાં જ ઓળખો, તે લાલસા કે ક્રોધ બને તે પહેલાં."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 63,
+  "cats": [
+   "emotional_balance",
+   "self_control"
+  ],
+  "essence": "Anger leads to delusion, loss of memory and discrimination, and then ruin.",
+  "interp": {
+   "en": "Anger clouds judgement and makes you forget what you value. Pause before acting or replying when you are angry.",
+   "hi": "क्रोध विवेक पर परदा डाल देता है और आप भूल जाते हैं कि आपके लिए क्या मायने रखता है। गुस्से में कुछ करने या जवाब देने से पहले रुकिए।",
+   "gu": "ક્રોધ વિવેક પર પડદો પાડે છે અને તમે ભૂલી જાઓ છો કે તમારા માટે શું મહત્ત્વનું છે. ગુસ્સામાં કંઈ કરતાં કે જવાબ આપતાં પહેલાં અટકો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 64,
+  "cats": [
+   "inner_peace",
+   "self_control"
+  ],
+  "essence": "A self-controlled person, free of attraction and repulsion, moves among objects and finds peace.",
+  "interp": {
+   "en": "You can live fully in the world without being pulled by every like and dislike. Peace comes from that inner freedom.",
+   "hi": "आप हर पसंद-नापसंद से खिंचे बिना दुनिया में पूरी तरह जी सकते हैं। शांति उसी भीतरी स्वतंत्रता से आती है।",
+   "gu": "દરેક પસંદ-નાપસંદથી ખેંચાયા વગર તમે દુનિયામાં પૂરેપૂરા જીવી શકો છો. શાંતિ એ જ આંતરિક સ્વતંત્રતામાંથી આવે છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 65,
+  "cats": [
+   "inner_peace",
+   "mental_strength"
+  ],
+  "essence": "In peace all pain ends; the intellect of the tranquil-minded soon becomes steady.",
+  "interp": {
+   "en": "A calm mind makes everything lighter and decisions clearer. Protect your calm as carefully as your time.",
+   "hi": "शांत मन सब कुछ हल्का और निर्णय साफ़ बना देता है। अपनी शांति को उतनी ही सावधानी से बचाइए जितना अपने समय को।",
+   "gu": "શાંત મન બધું હળવું અને નિર્ણયો સ્પષ્ટ બનાવે છે. તમારી શાંતિને તમારા સમયની જેમ જ કાળજીથી સાચવો."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 66,
+  "cats": [
+   "inner_peace",
+   "mental_strength"
+  ],
+  "essence": "Without a steady mind there is no meditation, no peace, and so no happiness.",
+  "interp": {
+   "en": "An unsettled mind cannot rest, and a mind without rest struggles to enjoy anything. Steadiness is the base for contentment.",
+   "hi": "अशांत मन विश्राम नहीं कर पाता, और विश्राम-रहित मन किसी चीज़ का आनंद नहीं ले पाता। स्थिरता संतोष की नींव है।",
+   "gu": "અશાંત મન આરામ કરી શકતું નથી, અને આરામ વગરનું મન કશાનો આનંદ માણી શકતું નથી. સ્થિરતા સંતોષનો પાયો છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 67,
+  "cats": [
+   "self_control",
+   "purpose"
+  ],
+  "essence": "A mind that follows the wandering senses loses its judgement, like a boat in the wind.",
+  "interp": {
+   "en": "A mind that follows every impulse loses its direction, like a boat in the wind. Decide where you are heading first.",
+   "hi": "जो मन हर आवेग के पीछे चलता है वह हवा में नाव की तरह दिशा खो देता है। पहले तय कीजिए कि आपको कहाँ जाना है।",
+   "gu": "જે મન દરેક આવેગની પાછળ જાય છે તે પવનમાં નાવની જેમ દિશા ગુમાવે છે. પહેલાં નક્કી કરો કે તમારે ક્યાં જવું છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 68,
+  "cats": [
+   "discipline",
+   "self_control"
+  ],
+  "essence": "Steady wisdom belongs to the one whose senses are fully held back from their objects.",
+  "interp": {
+   "en": "Restraint is a daily habit, not a one-time act. Each time you choose not to follow an urge, your steadiness grows.",
+   "hi": "संयम रोज़ की आदत है, एक बार का काम नहीं। हर बार जब आप किसी आवेग के पीछे न जाने का चुनाव करते हैं, आपकी स्थिरता बढ़ती है।",
+   "gu": "સંયમ રોજની ટેવ છે, એક વારનું કામ નથી. દર વખતે જ્યારે તમે કોઈ આવેગ પાછળ ન જવાનું પસંદ કરો છો, ત્યારે તમારી સ્થિરતા વધે છે."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 69,
+  "cats": [
+   "self_awareness",
+   "purpose"
+  ],
+  "essence": "The self-controlled see differently from the crowd: what most call day, the sage calls night.",
+  "interp": {
+   "en": "You do not have to want what everyone else wants. Check whether the goals you chase are really yours.",
+   "hi": "आपको वही चाहना ज़रूरी नहीं जो सब चाहते हैं। जाँचिए कि जिन लक्ष्यों के पीछे आप भाग रहे हैं वे सचमुच आपके अपने हैं या नहीं।",
+   "gu": "બીજા બધા જે ઇચ્છે તે જ તમારે ઇચ્છવું જરૂરી નથી. તપાસો કે તમે જે લક્ષ્યો પાછળ દોડો છો તે ખરેખર તમારા પોતાના છે કે નહીં."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 70,
+  "cats": [
+   "inner_peace",
+   "detachment"
+  ],
+  "essence": "Desires flow into the unmoved ocean as rivers do; only such a person finds peace.",
+  "interp": {
+   "en": "Wants will keep arriving. Be like the ocean that stays steady as rivers flow in, rather than being swept away by each one.",
+   "hi": "इच्छाएँ आती रहेंगी। उस समुद्र की तरह बनिए जो नदियों के आने पर भी स्थिर रहता है, हर इच्छा के साथ बह न जाइए।",
+   "gu": "ઇચ્છાઓ આવતી રહેશે. નદીઓ ભળવા છતાં સ્થિર રહેતા સમુદ્ર જેવા બનો, દરેક ઇચ્છા સાથે તણાઈ ન જાઓ."
+  }
+ },
+ {
+  "ch": 2,
+  "v": 71,
+  "cats": [
+   "detachment",
+   "humility",
+   "inner_peace"
+  ],
+  "essence": "Peace comes to one who gives up craving, possessiveness and ego.",
+  "interp": {
+   "en": "Less craving, less possessiveness and less ego-driven comparison mean more peace. Ask what you can loosen your hold on today.",
+   "hi": "कम लालसा, कम अधिकार-भाव और अहं-जनित तुलना का मतलब है अधिक शांति। पूछिए कि आज आप किस चीज़ पर पकड़ ढीली कर सकते हैं।",
+   "gu": "ઓછી લાલસા, ઓછી માલિકીભાવના અને અહંકારજન્ય સરખામણી એટલે વધુ શાંતિ. પૂછો કે આજે તમે કઈ બાબત પરની પકડ ઢીલી કરી શકો."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 4,
+  "cats": [
+   "karma",
+   "personal_growth"
+  ],
+  "essence": "Freedom is not gained by merely not acting, nor by renunciation alone.",
+  "interp": {
+   "en": "Avoiding action is not the same as being free. Growth comes from doing the work, not from stepping away from it.",
+   "hi": "काम से बचना और मुक्त होना एक बात नहीं है। विकास काम करने से आता है, उससे दूर हो जाने से नहीं।",
+   "gu": "કામથી બચવું અને મુક્ત થવું એક વાત નથી. વિકાસ કામ કરવાથી આવે છે, તેનાથી દૂર થવાથી નહીં."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 5,
+  "cats": [
+   "karma",
+   "responsibility",
+   "decision_making"
+  ],
+  "essence": "No one can remain without acting, even for a moment.",
+  "interp": {
+   "en": "You are always acting, even when you choose to do nothing. Make your choices on purpose, not by default.",
+   "hi": "आप हमेशा कुछ कर रहे होते हैं, कुछ न करना भी एक चुनाव है। अपने चुनाव सोच-समझकर कीजिए, आदतवश नहीं।",
+   "gu": "તમે હંમેશાં કંઈક કરી રહ્યા હો છો, કંઈ ન કરવું પણ એક પસંદગી છે. તમારી પસંદગીઓ જાણી-વિચારીને કરો, આદતવશ નહીં."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 6,
+  "cats": [
+   "self_awareness",
+   "discipline"
+  ],
+  "essence": "Restraining outward actions while the mind dwells on desires is mere pretence.",
+  "interp": {
+   "en": "Looking disciplined outside while the mind chases temptation is only half the work. Aim for inner and outer to agree.",
+   "hi": "बाहर से अनुशासित दिखना और मन का प्रलोभन के पीछे भागना, आधा ही काम है। भीतर और बाहर का मेल बैठाइए।",
+   "gu": "બહારથી શિસ્તબદ્ધ દેખાવું અને મન લાલચ પાછળ દોડે, એ અડધું જ કામ છે. અંદર અને બહાર વચ્ચે મેળ બેસાડો."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 7,
+  "cats": [
+   "self_control",
+   "karma"
+  ],
+  "essence": "Guiding the senses with the mind and acting without attachment, one excels.",
+  "interp": {
+   "en": "Let your mind lead your impulses, then get on with your work without fuss. That combination is quietly powerful.",
+   "hi": "अपने आवेगों को मन से चलाइए, फिर बिना शोर-शराबे के अपना काम कीजिए। यह मेल चुपचाप बहुत शक्तिशाली है।",
+   "gu": "તમારા આવેગોને મનથી દોરો, પછી કોઈ ઘોંઘાટ વગર તમારું કામ કરો. આ સંયોજન શાંતિથી ખૂબ શક્તિશાળી છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 8,
+  "cats": [
+   "responsibility",
+   "discipline"
+  ],
+  "essence": "Do your bounden duty; action is better than inaction.",
+  "interp": {
+   "en": "Do what is yours to do. Imperfect action is better than waiting for the perfect moment or mood.",
+   "hi": "जो आपके हिस्से का काम है उसे कीजिए। अपूर्ण ही सही, कर्म सही मौके या मूड के इंतज़ार से बेहतर है।",
+   "gu": "જે તમારા ભાગનું છે તે કરો. અપૂર્ણ હોય તોય કર્મ યોગ્ય સમય કે મૂડની રાહ જોવા કરતાં સારું છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 19,
+  "cats": [
+   "consistency",
+   "detachment",
+   "karma"
+  ],
+  "essence": "Keep doing the work that needs doing, without attachment; this leads to the highest.",
+  "interp": {
+   "en": "Keep doing what needs doing, steadily and without making it about reward. Reliability becomes its own reward.",
+   "hi": "जो करना ज़रूरी है उसे लगातार करते रहिए, फल की चाह जोड़े बिना। भरोसेमंद बने रहना खुद एक पुरस्कार बन जाता है।",
+   "gu": "જે કરવું જરૂરી છે તે સતત કરતા રહો, ફળની ઇચ્છા જોડ્યા વગર. વિશ્વસનીય રહેવું પોતે જ એક ઇનામ બની જાય છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 20,
+  "cats": [
+   "responsibility",
+   "purpose"
+  ],
+  "essence": "Others reached perfection through action; act with people's welfare in mind too.",
+  "interp": {
+   "en": "Your effort can serve others as well as yourself. Ask whose life your work makes a little easier.",
+   "hi": "आपका प्रयास अपने साथ दूसरों के भी काम आ सकता है। पूछिए कि आपका काम किसका जीवन थोड़ा आसान करता है।",
+   "gu": "તમારો પ્રયત્ન તમારા સાથે બીજાને પણ કામ આવી શકે. પૂછો કે તમારું કામ કોનું જીવન થોડું સરળ બનાવે છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 21,
+  "cats": [
+   "responsibility",
+   "personal_growth"
+  ],
+  "essence": "Whatever a respected person does, others follow; their conduct sets the standard.",
+  "interp": {
+   "en": "People learn more from what you do than from what you say. Let your habits be the example you would want to follow.",
+   "hi": "लोग आपके कहने से ज़्यादा आपके करने से सीखते हैं। अपनी आदतों को वैसा उदाहरण बनाइए जिसका आप खुद अनुसरण करना चाहें।",
+   "gu": "લોકો તમારા કહેવા કરતાં તમારા કરવાથી વધુ શીખે છે. તમારી ટેવોને એવું ઉદાહરણ બનાવો જેને તમે પોતે અનુસરવા માગો."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 25,
+  "cats": [
+   "detachment",
+   "responsibility",
+   "focus_on_actions"
+  ],
+  "essence": "The wise should act as earnestly as the attached, but without attachment, for the world's welfare.",
+  "interp": {
+   "en": "Bring the same energy to your work as someone who needs the result, but without the anxiety, and keep others' good in view.",
+   "hi": "काम में उतनी ही ऊर्जा लगाइए जितनी परिणाम के लिए बेचैन व्यक्ति लगाता है, पर बेचैनी के बिना, और दूसरों की भलाई ध्यान में रखकर।",
+   "gu": "કામમાં એટલી જ શક્તિ લગાડો જેટલી પરિણામ માટે બેચેન વ્યક્તિ લગાડે, પણ બેચેની વગર, અને બીજાનું ભલું નજર સામે રાખીને."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 27,
+  "cats": [
+   "humility",
+   "self_awareness"
+  ],
+  "essence": "Actions arise from nature's qualities; the ego-deluded thinks 'I am the doer'.",
+  "interp": {
+   "en": "Many things you did well came with help from circumstances, people and luck. Hold your achievements, and your blame, a little more lightly.",
+   "hi": "आपकी कई सफलताओं में हालात, लोगों और किस्मत का साथ रहा है। अपनी उपलब्धियों और अपने दोष को थोड़ा हल्के से थामिए।",
+   "gu": "તમારી ઘણી સિદ્ધિઓમાં સંજોગો, લોકો અને નસીબનો સાથ રહ્યો છે. તમારી સિદ્ધિઓ અને તમારા દોષને થોડા હળવાશથી પકડો."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 34,
+  "cats": [
+   "self_awareness",
+   "self_control"
+  ],
+  "essence": "Attraction and aversion rest in the senses; do not come under their sway.",
+  "interp": {
+   "en": "Likes and dislikes arise on their own, but you choose whether to follow them. Notice the pull before you obey it.",
+   "hi": "पसंद और नापसंद अपने आप उठती हैं, पर उनके पीछे चलना है या नहीं, यह आप चुनते हैं। मानने से पहले उस खिंचाव को पहचानिए।",
+   "gu": "પસંદ અને નાપસંદ આપમેળે ઊઠે છે, પણ તેમને અનુસરવી કે નહીં તે તમે પસંદ કરો છો. માનતાં પહેલાં તે ખેંચાણને ઓળખો."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 35,
+  "cats": [
+   "responsibility",
+   "self_awareness"
+  ],
+  "essence": "Better your own duty, even imperfect, than another's duty done well.",
+  "interp": {
+   "en": "Do not measure your path against someone else's. Doing your own work, even imperfectly, teaches more than imitating another's.",
+   "hi": "अपनी राह को किसी और की राह से मत नापिए। अपना काम, अधूरा ही सही, किसी और की नकल से ज़्यादा सिखाता है।",
+   "gu": "તમારા માર્ગને બીજાના માર્ગ સાથે ન માપો. તમારું પોતાનું કામ, અપૂર્ણ હોય તોય, બીજાની નકલ કરતાં વધુ શીખવે છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 37,
+  "cats": [
+   "self_awareness",
+   "emotional_balance",
+   "self_control"
+  ],
+  "essence": "Desire and anger are the all-devouring enemy here.",
+  "interp": {
+   "en": "Craving and anger quietly cost a great deal. Learn to spot them early, before they start deciding for you.",
+   "hi": "लालसा और क्रोध चुपचाप बहुत कुछ छीन लेते हैं। उन्हें जल्दी पहचानना सीखिए, इससे पहले कि वे आपकी जगह फ़ैसले लेने लगें।",
+   "gu": "લાલસા અને ક્રોધ ચૂપચાપ ઘણું છીનવી લે છે. તેમને વહેલા ઓળખતાં શીખો, તેઓ તમારા વતી નિર્ણય લેવા માંડે તે પહેલાં."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 41,
+  "cats": [
+   "self_control",
+   "discipline",
+   "personal_growth"
+  ],
+  "essence": "First control your senses, then overcome desire, the destroyer of knowledge.",
+  "interp": {
+   "en": "Start with the basics: master your habits and impulses first. Bigger changes become easier from that base.",
+   "hi": "बुनियाद से शुरू कीजिए: पहले अपनी आदतों और आवेगों पर काबू पाइए। बड़े बदलाव उसी नींव पर आसान हो जाते हैं।",
+   "gu": "પાયાથી શરૂ કરો: પહેલાં તમારી ટેવો અને આવેગો પર કાબૂ મેળવો. મોટા ફેરફારો એ પાયા પર સરળ બને છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 42,
+  "cats": [
+   "mental_strength",
+   "self_awareness"
+  ],
+  "essence": "Senses are higher than the body, mind higher than senses, intellect higher than mind.",
+  "interp": {
+   "en": "Let reason guide the mind and the mind guide the senses, rather than the other way round. There is always a deeper you watching.",
+   "hi": "विवेक को मन का और मन को इंद्रियों का मार्गदर्शन करने दीजिए, उलटा नहीं। आपके भीतर हमेशा एक गहरा 'आप' देख रहा होता है।",
+   "gu": "વિવેકને મનનું અને મનને ઇન્દ્રિયોનું માર્ગદર્શન કરવા દો, ઊલટું નહીં. તમારી અંદર હંમેશાં એક ઊંડો 'તમે' જોઈ રહ્યો હોય છે."
+  }
+ },
+ {
+  "ch": 3,
+  "v": 43,
+  "cats": [
+   "self_control",
+   "courage",
+   "patience"
+  ],
+  "essence": "Steady yourself by the Self and conquer desire, the hard-to-beat enemy.",
+  "interp": {
+   "en": "Craving is a tough opponent, but you can steady yourself and face it. Treat self-mastery as a long game.",
+   "hi": "लालसा कठिन प्रतिद्वंद्वी है, पर आप खुद को स्थिर करके उसका सामना कर सकते हैं। आत्म-संयम को लंबा खेल मानिए।",
+   "gu": "લાલસા કઠિન હરીફ છે, પણ તમે પોતાને સ્થિર કરીને તેનો સામનો કરી શકો. આત્મસંયમને લાંબી રમત ગણો."
+  }
+ },
+ {
+  "ch": 4,
+  "v": 18,
+  "cats": [
+   "self_awareness",
+   "focus_on_actions"
+  ],
+  "essence": "The wise see inaction within action and action within inaction.",
+  "interp": {
+   "en": "Being busy is not the same as doing something worthwhile, and rest is not always idleness. Look at what your time is really doing.",
+   "hi": "व्यस्त होना और सार्थक काम करना एक बात नहीं है, और आराम हमेशा आलस्य नहीं होता। देखिए कि आपका समय असल में क्या कर रहा है।",
+   "gu": "વ્યસ્ત હોવું અને અર્થપૂર્ણ કામ કરવું એક વાત નથી, અને આરામ હંમેશાં આળસ નથી. જુઓ કે તમારો સમય ખરેખર શું કરી રહ્યો છે."
+  }
+ },
+ {
+  "ch": 4,
+  "v": 22,
+  "cats": [
+   "emotional_balance",
+   "handling_failure"
+  ],
+  "essence": "Content with what comes, free of envy, even-minded in success and failure.",
+  "interp": {
+   "en": "Contentment and freedom from envy make you steadier. Do your part, accept what comes, and compare less.",
+   "hi": "संतोष और ईर्ष्या से मुक्ति आपको स्थिर बनाते हैं। अपना हिस्सा निभाइए, जो मिले उसे स्वीकारिए, और तुलना कम कीजिए।",
+   "gu": "સંતોષ અને ઈર્ષ્યાથી મુક્તિ તમને સ્થિર બનાવે છે. તમારો ભાગ ભજવો, જે મળે તે સ્વીકારો અને સરખામણી ઓછી કરો."
+  }
+ },
+ {
+  "ch": 4,
+  "v": 38,
+  "cats": [
+   "personal_growth",
+   "patience"
+  ],
+  "essence": "There is no purifier like knowledge; it ripens within in due time.",
+  "interp": {
+   "en": "Understanding is the best cleanser of confusion, and it arrives in its own time. Keep learning and reflecting, and be patient.",
+   "hi": "समझ भ्रम को साफ़ करने वाली सबसे अच्छी चीज़ है, और वह अपने समय पर आती है। सीखते और चिंतन करते रहिए, और धैर्य रखिए।",
+   "gu": "સમજણ ભ્રમને દૂર કરનારી સૌથી સારી બાબત છે, અને તે પોતાના સમયે આવે છે. શીખતા અને ચિંતન કરતા રહો, અને ધીરજ રાખો."
+  }
+ },
+ {
+  "ch": 4,
+  "v": 39,
+  "cats": [
+   "personal_growth",
+   "discipline",
+   "consistency"
+  ],
+  "essence": "The faithful, devoted person with senses under control gains knowledge, then peace.",
+  "interp": {
+   "en": "Sincere commitment and self-control are what open the door to understanding. Show up for your learning, and peace follows.",
+   "hi": "सच्ची निष्ठा और आत्म-संयम समझ का द्वार खोलते हैं। अपने सीखने के लिए नियम से बैठिए, शांति पीछे आती है।",
+   "gu": "સાચી નિષ્ઠા અને આત્મસંયમ સમજણનું દ્વાર ખોલે છે. તમારા શીખવા માટે નિયમિત બેસો, શાંતિ તેની પાછળ આવે છે."
+  }
+ },
+ {
+  "ch": 4,
+  "v": 40,
+  "cats": [
+   "decision_making",
+   "mental_strength"
+  ],
+  "essence": "The doubting self comes to ruin; for the one who doubts there is no happiness.",
+  "interp": {
+   "en": "Healthy questions help, but endless doubt paralyses. Gather what you need, then commit and move.",
+   "hi": "स्वस्थ प्रश्न मदद करते हैं, पर अंतहीन संदेह जकड़ लेता है। ज़रूरी जानकारी जुटाइए, फिर तय करके आगे बढ़िए।",
+   "gu": "સ્વસ્થ પ્રશ્નો મદદ કરે છે, પણ અનંત શંકા જકડી લે છે. જરૂરી માહિતી ભેગી કરો, પછી નક્કી કરીને આગળ વધો."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 10,
+  "cats": [
+   "detachment",
+   "emotional_balance",
+   "karma"
+  ],
+  "essence": "Acting without attachment, one stays untouched, like a lotus leaf by water.",
+  "interp": {
+   "en": "You can be fully involved in your work and still not be stained by its stress or results, like a lotus leaf in water.",
+   "hi": "आप अपने काम में पूरी तरह डूबे रहकर भी उसके तनाव और नतीजों से अछूते रह सकते हैं, जैसे कमल का पत्ता पानी में।",
+   "gu": "તમે તમારા કામમાં પૂરેપૂરા ડૂબેલા રહીને પણ તેના તણાવ અને પરિણામોથી અલિપ્ત રહી શકો, જેમ કમળનું પાંદડું પાણીમાં."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 12,
+  "cats": [
+   "detachment",
+   "inner_peace",
+   "focus_on_actions"
+  ],
+  "essence": "Giving up the fruit of action brings lasting peace; attachment to it binds.",
+  "interp": {
+   "en": "Working only for the payoff keeps you tense. Do your part well, release the payoff, and the mind settles.",
+   "hi": "सिर्फ़ फल के लिए काम करने से मन तना रहता है। अपना हिस्सा अच्छी तरह निभाइए, फल को छोड़ दीजिए, और मन ठहर जाता है।",
+   "gu": "ફક્ત ફળ માટે કામ કરવાથી મન તંગ રહે છે. તમારો ભાગ સારી રીતે ભજવો, ફળ છોડી દો, અને મન ઠરે છે."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 18,
+  "cats": [
+   "humility",
+   "personal_growth"
+  ],
+  "essence": "The wise regard all with an equal eye, whatever their status.",
+  "interp": {
+   "en": "Treat the cleaner and the CEO with the same respect. Real worth is not measured by rank.",
+   "hi": "सफ़ाईकर्मी और सीईओ दोनों से एक-सा सम्मान से पेश आइए। असली मूल्य पद से नहीं मापा जाता।",
+   "gu": "સફાઈકર્મી અને સીઈઓ બંને સાથે એકસરખા આદરથી વર્તો. સાચું મૂલ્ય પદથી મપાતું નથી."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 20,
+  "cats": [
+   "emotional_balance",
+   "mental_strength"
+  ],
+  "essence": "Steady and undeluded, one neither rejoices at the pleasant nor grieves at the unpleasant.",
+  "interp": {
+   "en": "Aim for a mind that is not thrown by pleasant or unpleasant news. Steadiness is a skill you build over many small moments.",
+   "hi": "ऐसा मन बनाइए जो सुखद या अप्रिय खबर से न डगमगाए। स्थिरता एक कौशल है जो कई छोटे पलों में बनता है।",
+   "gu": "એવું મન કેળવો જે સુખદ કે અપ્રિય સમાચારથી ડગે નહીં. સ્થિરતા એક કૌશલ્ય છે જે ઘણી નાની ક્ષણોમાં બને છે."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 22,
+  "cats": [
+   "self_control",
+   "detachment",
+   "self_awareness"
+  ],
+  "essence": "Pleasures born of contact have a beginning and an end; the wise do not set their hearts on them.",
+  "interp": {
+   "en": "Quick pleasures fade, and chasing them leaves you wanting more. Notice which ones leave you better off and which only leave you restless.",
+   "hi": "क्षणिक सुख फीके पड़ जाते हैं और उनका पीछा करने से और की चाह रह जाती है। देखिए कौन-से सुख आपको बेहतर छोड़ते हैं और कौन-से सिर्फ़ बेचैन।",
+   "gu": "ક્ષણિક સુખ ઝાંખા પડી જાય છે અને તેમનો પીછો કરવાથી વધુની ઇચ્છા રહે છે. જુઓ કયા સુખ તમને વધુ સારા છોડે છે અને કયા ફક્ત બેચેન."
+  }
+ },
+ {
+  "ch": 5,
+  "v": 23,
+  "cats": [
+   "self_control",
+   "emotional_balance",
+   "patience"
+  ],
+  "essence": "One who can withstand the surge of desire and anger is a yogi and a happy person.",
+  "interp": {
+   "en": "The urge to react arrives fast. Learning to ride it out for a few minutes is a very useful skill.",
+   "hi": "प्रतिक्रिया का आवेग तेज़ी से आता है। उसे कुछ मिनट सह लेना सीखना एक बहुत उपयोगी कौशल है।",
+   "gu": "પ્રતિક્રિયાનો આવેગ ઝડપથી આવે છે. તેને થોડી મિનિટો સહી લેતાં શીખવું એક ખૂબ ઉપયોગી કૌશલ્ય છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 5,
+  "cats": [
+   "responsibility",
+   "personal_growth",
+   "self_awareness"
+  ],
+  "essence": "Raise yourself by your own self; you can be your own friend or your own enemy.",
+  "interp": {
+   "en": "Your own habits and self-talk can lift you or hold you down. Be the kind of friend to yourself that you would be to others.",
+   "hi": "आपकी अपनी आदतें और भीतरी बातचीत आपको उठा भी सकती हैं और रोक भी सकती हैं। अपने साथ वैसे दोस्त बनिए जैसे आप दूसरों के लिए होते हैं।",
+   "gu": "તમારી પોતાની ટેવો અને અંદરનો સંવાદ તમને ઉપાડી પણ શકે અને રોકી પણ શકે. તમારી જાત સાથે એવા મિત્ર બનો જેવા તમે બીજા માટે હો છો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 6,
+  "cats": [
+   "self_control",
+   "self_awareness",
+   "mental_strength"
+  ],
+  "essence": "The self is a friend to one who has mastered it, and a foe to one who has not.",
+  "interp": {
+   "en": "When you have your mind under your guidance it works for you; when you don't, it works against you. Build that guidance gently.",
+   "hi": "जब मन आपके मार्गदर्शन में होता है तो वह आपके लिए काम करता है, नहीं तो आपके विरुद्ध। यह मार्गदर्शन धीरे-धीरे विकसित कीजिए।",
+   "gu": "જ્યારે મન તમારા માર્ગદર્શન હેઠળ હોય ત્યારે તે તમારા માટે કામ કરે છે, નહીંતર તમારી વિરુદ્ધ. આ માર્ગદર્શન ધીમે ધીમે કેળવો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 7,
+  "cats": [
+   "emotional_balance",
+   "inner_peace"
+  ],
+  "essence": "The self-controlled, peaceful person stays balanced in heat and cold, pleasure and pain, honour and dishonour.",
+  "interp": {
+   "en": "Praise and criticism are both passing. A peaceful mind stays level in either, and gets on with what matters.",
+   "hi": "प्रशंसा और आलोचना दोनों क्षणिक हैं। शांत मन दोनों में संतुलित रहता है और ज़रूरी काम में लगा रहता है।",
+   "gu": "વખાણ અને ટીકા બંને ક્ષણિક છે. શાંત મન બંનેમાં સંતુલિત રહે છે અને જે મહત્ત્વનું છે તેમાં લાગેલું રહે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 8,
+  "cats": [
+   "detachment",
+   "inner_peace"
+  ],
+  "essence": "Satisfied with wisdom and with senses mastered, one sees clod, stone and gold alike.",
+  "interp": {
+   "en": "Contentment grows when your sense of worth does not depend on what you own. Ask how much you really need.",
+   "hi": "जब आपका आत्म-मूल्य आपकी चीज़ों पर निर्भर नहीं होता तो संतोष बढ़ता है। पूछिए कि आपको सचमुच कितना चाहिए।",
+   "gu": "જ્યારે તમારું આત્મમૂલ્ય તમારી વસ્તુઓ પર આધારિત ન હોય ત્યારે સંતોષ વધે છે. પૂછો કે તમને ખરેખર કેટલું જોઈએ છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 10,
+  "cats": [
+   "discipline",
+   "consistency",
+   "mental_strength"
+  ],
+  "essence": "Practise keeping the mind steady, in quiet solitude, free from hope and greed.",
+  "interp": {
+   "en": "Make a little regular time alone and undistracted to settle your mind. Short and daily works better than long and rare.",
+   "hi": "मन को स्थिर करने के लिए थोड़ा नियमित समय अकेले और बिना भटकाव के निकालिए। छोटा और रोज़ का, लंबे और कभी-कभी के मुक़ाबले बेहतर रहता है।",
+   "gu": "મનને સ્થિર કરવા માટે થોડો નિયમિત સમય એકલા અને વિક્ષેપ વગર કાઢો. નાનું અને રોજનું, લાંબા અને ક્યારેક કરતાં વધુ સારું રહે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 12,
+  "cats": [
+   "mental_strength",
+   "discipline",
+   "focus_on_actions"
+  ],
+  "essence": "Make the mind one-pointed, with thoughts and senses controlled, and practise for self-purification.",
+  "interp": {
+   "en": "Practise gathering a scattered mind onto one thing at a time. Single-tasking is a trainable skill, like a muscle.",
+   "hi": "बिखरे मन को एक समय में एक चीज़ पर लाने का अभ्यास कीजिए। एक काम पर ध्यान देना माँसपेशी की तरह प्रशिक्षित किया जा सकता है।",
+   "gu": "વિખરાયેલા મનને એક સમયે એક બાબત પર લાવવાનો અભ્યાસ કરો. એક કામ પર ધ્યાન આપવું સ્નાયુની જેમ કેળવી શકાય છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 16,
+  "cats": [
+   "self_control",
+   "discipline"
+  ],
+  "essence": "Yoga is not for one who eats too much or too little, sleeps too much or too little.",
+  "interp": {
+   "en": "Balance in food and sleep supports everything else. Too much and too little both drain your focus.",
+   "hi": "खाने और नींद में संतुलन बाकी सब कुछ को सहारा देता है। बहुत ज़्यादा और बहुत कम, दोनों आपका ध्यान घटाते हैं।",
+   "gu": "ખોરાક અને ઊંઘમાં સંતુલન બાકી બધાને ટેકો આપે છે. ખૂબ વધુ અને ખૂબ ઓછું, બંને તમારું ધ્યાન ઘટાડે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 17,
+  "cats": [
+   "discipline",
+   "consistency",
+   "self_control"
+  ],
+  "essence": "Moderate eating, recreation, work and sleep make yoga a destroyer of pain.",
+  "interp": {
+   "en": "A steady rhythm of eating, working, resting and sleeping protects your energy. Build the routine, not the extremes.",
+   "hi": "खाने, काम, आराम और नींद की स्थिर लय आपकी ऊर्जा बचाती है। अति नहीं, दिनचर्या बनाइए।",
+   "gu": "ખાવા, કામ, આરામ અને ઊંઘની સ્થિર લય તમારી શક્તિ બચાવે છે. અતિરેક નહીં, દિનચર્યા બનાવો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 19,
+  "cats": [
+   "mental_strength",
+   "inner_peace"
+  ],
+  "essence": "Like a lamp in a windless place, a controlled mind does not flicker.",
+  "interp": {
+   "en": "A mind with fewer gusts of distraction burns steadier. Reduce the winds around you, such as noise and notifications.",
+   "hi": "जिस मन में भटकाव के झोंके कम हों वह ज़्यादा स्थिर जलता है। अपने आसपास की हवाएँ घटाइए, जैसे शोर और नोटिफ़िकेशन।",
+   "gu": "જે મનમાં વિક્ષેપના ઝોકા ઓછા હોય તે વધુ સ્થિર બળે છે. તમારી આસપાસના પવન ઘટાડો, જેમ કે અવાજ અને નોટિફિકેશન."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 20,
+  "cats": [
+   "inner_peace",
+   "self_awareness"
+  ],
+  "essence": "When the restrained mind grows quiet, one finds contentment in the Self.",
+  "interp": {
+   "en": "With practice the mind quietens, and you find some contentment that does not depend on anything outside. Make room for that quiet.",
+   "hi": "अभ्यास से मन शांत होता है, और ऐसा संतोष मिलता है जो बाहर की किसी चीज़ पर निर्भर नहीं। उस शांति के लिए जगह बनाइए।",
+   "gu": "અભ્યાસથી મન શાંત થાય છે, અને એવો સંતોષ મળે છે જે બહારની કોઈ બાબત પર આધારિત નથી. એ શાંતિ માટે જગ્યા બનાવો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 23,
+  "cats": [
+   "consistency",
+   "patience",
+   "mental_strength"
+  ],
+  "essence": "Practise with determination and an undespairing mind.",
+  "interp": {
+   "en": "Keep going with firm resolve and without despair, even when progress feels slow. That is how habits finally hold.",
+   "hi": "प्रगति धीमी लगे तब भी दृढ़ संकल्प से और निराश हुए बिना चलते रहिए। इसी तरह आदतें आखिरकार टिकती हैं।",
+   "gu": "પ્રગતિ ધીમી લાગે ત્યારે પણ દૃઢ સંકલ્પથી અને નિરાશ થયા વગર ચાલતા રહો. આ રીતે જ ટેવો આખરે ટકે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 25,
+  "cats": [
+   "patience",
+   "consistency",
+   "mental_strength"
+  ],
+  "essence": "Little by little, gain steadiness of mind by holding it firmly.",
+  "interp": {
+   "en": "Mind training is gradual. Do a little each day, return gently whenever you drift, and trust the slow gain.",
+   "hi": "मन का प्रशिक्षण धीरे-धीरे होता है। रोज़ थोड़ा कीजिए, भटकने पर नरमी से लौट आइए, और धीमे लाभ पर भरोसा रखिए।",
+   "gu": "મનની તાલીમ ધીમે ધીમે થાય છે. રોજ થોડું કરો, ભટકો ત્યારે નરમાઈથી પાછા આવો, અને ધીમા લાભ પર ભરોસો રાખો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 26,
+  "cats": [
+   "patience",
+   "self_control"
+  ],
+  "essence": "Wherever the restless mind wanders, bring it back under control.",
+  "interp": {
+   "en": "Your mind will wander; that is normal. The skill is noticing and gently bringing it back, again and again.",
+   "hi": "आपका मन भटकेगा, यह सामान्य है। असली कौशल है भटकना पहचानना और बार-बार नरमी से उसे वापस लाना।",
+   "gu": "તમારું મન ભટકશે, એ સામાન્ય છે. સાચું કૌશલ્ય ભટકવું ઓળખવું અને વારંવાર નરમાઈથી તેને પાછું લાવવું છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 35,
+  "cats": [
+   "consistency",
+   "patience",
+   "mental_strength"
+  ],
+  "essence": "The mind is restless and hard to control, but practice and dispassion can restrain it.",
+  "interp": {
+   "en": "A restless mind is normal, not a personal failure. Steady practice and a lighter grip on wants gradually calm it.",
+   "hi": "बेचैन मन सामान्य है, कोई निजी विफलता नहीं। नियमित अभ्यास और इच्छाओं पर हल्की पकड़ उसे धीरे-धीरे शांत करते हैं।",
+   "gu": "બેચેન મન સામાન્ય છે, કોઈ અંગત નિષ્ફળતા નથી. નિયમિત અભ્યાસ અને ઇચ્છાઓ પર હળવી પકડ તેને ધીમે ધીમે શાંત કરે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 36,
+  "cats": [
+   "self_control",
+   "personal_growth"
+  ],
+  "essence": "Yoga is hard for the unrestrained, but the self-controlled who strive can reach it by the right means.",
+  "interp": {
+   "en": "Hard goals need self-command and the right methods. Pick a method that suits you and keep striving.",
+   "hi": "कठिन लक्ष्यों के लिए आत्म-नियंत्रण और सही तरीक़ों की ज़रूरत होती है। अपने अनुकूल तरीक़ा चुनिए और प्रयास करते रहिए।",
+   "gu": "કઠિન લક્ષ્યો માટે આત્મ-નિયંત્રણ અને સાચી પદ્ધતિની જરૂર પડે છે. તમને અનુકૂળ પદ્ધતિ પસંદ કરો અને પ્રયત્ન કરતા રહો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 40,
+  "cats": [
+   "handling_failure",
+   "personal_growth"
+  ],
+  "essence": "Nothing is lost for one who does good; none who does good ever comes to grief.",
+  "interp": {
+   "en": "Effort in a good direction is never wasted, even if a project fails. What you built in yourself stays.",
+   "hi": "सही दिशा में किया गया प्रयास कभी व्यर्थ नहीं जाता, भले परियोजना विफल हो जाए। आपने अपने भीतर जो गढ़ा, वह साथ रहता है।",
+   "gu": "સાચી દિશામાં કરેલો પ્રયત્ન ક્યારેય વ્યર્થ જતો નથી, ભલે પ્રોજેક્ટ નિષ્ફળ જાય. તમે તમારી અંદર જે ઘડ્યું તે સાથે રહે છે."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 45,
+  "cats": [
+   "consistency",
+   "patience",
+   "personal_growth"
+  ],
+  "essence": "One who strives earnestly is perfected gradually and reaches the highest goal.",
+  "interp": {
+   "en": "Mastery is built slowly through sustained effort. Do not judge your whole path by today's progress.",
+   "hi": "निपुणता धीरे-धीरे लगातार प्रयास से बनती है। आज की प्रगति से अपनी पूरी राह का आकलन न कीजिए।",
+   "gu": "નિપુણતા ધીમે ધીમે સતત પ્રયત્નથી બને છે. આજની પ્રગતિ પરથી તમારા આખા માર્ગનો ચુકાદો ન આપો."
+  }
+ },
+ {
+  "ch": 6,
+  "v": 46,
+  "cats": [
+   "discipline",
+   "consistency"
+  ],
+  "essence": "The disciplined yogi is held superior to the ascetic, the scholar and the man of action.",
+  "interp": {
+   "en": "Knowing about discipline is not enough, and neither is busyness. Practise what you know, steadily, in daily life.",
+   "hi": "अनुशासन के बारे में जानना काफ़ी नहीं, और व्यस्तता भी नहीं। जो जानते हैं उसका रोज़मर्रा के जीवन में नियमित अभ्यास कीजिए।",
+   "gu": "શિસ્ત વિશે જાણવું પૂરતું નથી, અને વ્યસ્તતા પણ નહીં. તમે જે જાણો છો તેનો રોજિંદા જીવનમાં નિયમિત અભ્યાસ કરો."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 12,
+  "cats": [
+   "detachment",
+   "inner_peace",
+   "focus_on_actions"
+  ],
+  "essence": "Better than knowledge is meditation; better still is giving up the fruits of action, which brings peace.",
+  "interp": {
+   "en": "Insight and calm help, but peace deepens when you act without clinging to the result. Learn, reflect, then release.",
+   "hi": "समझ और शांति सहायक हैं, पर शांति तब गहरी होती है जब आप परिणाम से चिपके बिना काम करते हैं। सीखिए, चिंतन कीजिए, फिर छोड़ दीजिए।",
+   "gu": "સમજ અને શાંતિ મદદરૂપ છે, પણ શાંતિ ત્યારે ઊંડી બને છે જ્યારે તમે પરિણામને વળગ્યા વગર કામ કરો. શીખો, ચિંતન કરો, પછી છોડી દો."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 13,
+  "cats": [
+   "emotional_balance",
+   "humility",
+   "inner_peace"
+  ],
+  "essence": "No hatred for any creature; friendly, compassionate, free of ego, forgiving.",
+  "interp": {
+   "en": "Kindness and forgiveness protect your own peace as much as other people's. Let go of grudges you do not need to carry.",
+   "hi": "दयालुता और क्षमा दूसरों के साथ-साथ आपकी अपनी शांति की भी रक्षा करती हैं। जो गिले-शिकवे ढोने ज़रूरी नहीं, उन्हें छोड़ दीजिए।",
+   "gu": "દયા અને ક્ષમા બીજાની સાથે તમારી પોતાની શાંતિનું પણ રક્ષણ કરે છે. જે ગિલા-શિકવા ઉપાડવા જરૂરી નથી તે છોડી દો."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 15,
+  "cats": [
+   "emotional_balance",
+   "overcoming_fear"
+  ],
+  "essence": "Not agitated by the world nor agitating it; free from anger, fear and anxiety.",
+  "interp": {
+   "en": "Aim to neither be shaken by others nor to shake them. Calm in a crowd is a quiet kind of strength.",
+   "hi": "लक्ष्य रखिए कि न दूसरों से हिलें, न उन्हें हिलाएँ। भीड़ में शांत रहना एक शांत प्रकार की ताक़त है।",
+   "gu": "લક્ષ્ય રાખો કે ન બીજાથી હચમચો, ન તેમને હચમચાવો. ભીડમાં શાંત રહેવું એક શાંત પ્રકારની શક્તિ છે."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 17,
+  "cats": [
+   "emotional_balance",
+   "detachment"
+  ],
+  "essence": "Neither rejoicing nor hating, neither grieving nor craving.",
+  "interp": {
+   "en": "Strong swings of liking and disliking drain you. Try meeting events with interest rather than instant approval or rejection.",
+   "hi": "पसंद-नापसंद के तेज़ झूले आपको थका देते हैं। घटनाओं का सामना तुरंत स्वीकार या अस्वीकार के बजाय जिज्ञासा से कीजिए।",
+   "gu": "પસંદ-નાપસંદના તીવ્ર ઝોલા તમને થકવી દે છે. ઘટનાઓનો સામનો તરત સ્વીકાર કે અસ્વીકારને બદલે જિજ્ઞાસાથી કરો."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 18,
+  "cats": [
+   "emotional_balance",
+   "humility"
+  ],
+  "essence": "The same to foe and friend, honour and dishonour, heat and cold, pleasure and pain.",
+  "interp": {
+   "en": "Try to treat people evenly whether they are friends or critics. Fairness steadies you as well as them.",
+   "hi": "लोगों से, चाहे वे मित्र हों या आलोचक, समान व्यवहार करने की कोशिश कीजिए। निष्पक्षता उन्हें भी स्थिर करती है और आपको भी।",
+   "gu": "લોકો સાથે, ભલે તેઓ મિત્ર હોય કે ટીકાકાર, સમાન વર્તન કરવાનો પ્રયત્ન કરો. નિષ્પક્ષતા તેમને પણ સ્થિર કરે છે અને તમને પણ."
+  }
+ },
+ {
+  "ch": 12,
+  "v": 19,
+  "cats": [
+   "emotional_balance",
+   "self_awareness"
+  ],
+  "essence": "Equal in praise and blame, silent, content with anything, steady-minded.",
+  "interp": {
+   "en": "Praise and blame are both just noise if you know your own values. Stay content with enough and keep a steady mind.",
+   "hi": "यदि आप अपने मूल्य जानते हैं तो प्रशंसा और निंदा दोनों केवल शोर हैं। जितना है उसमें संतुष्ट रहिए और मन स्थिर रखिए।",
+   "gu": "જો તમે તમારા મૂલ્યો જાણો છો તો વખાણ અને નિંદા બંને ફક્ત ઘોંઘાટ છે. જેટલું છે તેમાં સંતુષ્ટ રહો અને મન સ્થિર રાખો."
+  }
+ },
+ {
+  "ch": 14,
+  "v": 24,
+  "cats": [
+   "emotional_balance",
+   "mental_strength"
+  ],
+  "essence": "Same in pleasure and pain, firm, and the same to praise and blame.",
+  "interp": {
+   "en": "Stay steady whether things go well or badly, and do not let praise or blame set your mood. Be firm inside.",
+   "hi": "चीज़ें अच्छी चलें या बुरी, स्थिर रहिए, और प्रशंसा या निंदा को अपना मिज़ाज तय न करने दीजिए। भीतर से दृढ़ रहिए।",
+   "gu": "બધું સારું ચાલે કે ખરાબ, સ્થિર રહો, અને વખાણ કે નિંદાને તમારો મિજાજ નક્કી ન કરવા દો. અંદરથી દૃઢ રહો."
+  }
+ },
+ {
+  "ch": 14,
+  "v": 25,
+  "cats": [
+   "emotional_balance",
+   "humility"
+  ],
+  "essence": "Even-minded in honour and dishonour, toward friend and foe: one goes beyond the pairs of opposites.",
+  "interp": {
+   "en": "Status and slights come and go. Do not build your sense of self on being liked or on winning every exchange.",
+   "hi": "मान और अपमान आते-जाते रहते हैं। अपनी पहचान इस पर मत टिकाइए कि लोग आपको पसंद करें या आप हर बहस जीतें।",
+   "gu": "માન અને અપમાન આવે છે ને જાય છે. તમારી ઓળખ એના પર ન ટકાવો કે લોકો તમને પસંદ કરે અથવા તમે દરેક ચર્ચા જીતો."
+  }
+ },
+ {
+  "ch": 15,
+  "v": 5,
+  "cats": [
+   "humility",
+   "detachment"
+  ],
+  "essence": "Free from pride and delusion and from attachment, the undeluded reach the eternal goal.",
+  "interp": {
+   "en": "Pride and clinging both cloud your thinking. Let go of one point of ego today and notice how much lighter it feels.",
+   "hi": "अभिमान और आसक्ति दोनों सोच पर धुंध डाल देते हैं। आज अहं का एक बिंदु छोड़कर देखिए कि कितना हल्का लगता है।",
+   "gu": "અભિમાન અને આસક્તિ બંને વિચાર પર ધુમ્મસ પાથરે છે. આજે અહંનો એક મુદ્દો છોડીને જુઓ કેટલું હળવું લાગે છે."
+  }
+ },
+ {
+  "ch": 16,
+  "v": 1,
+  "cats": [
+   "overcoming_fear",
+   "personal_growth"
+  ],
+  "essence": "Fearlessness, purity of heart, steadiness, self-control and straightforwardness are divine qualities.",
+  "interp": {
+   "en": "Fearlessness, honesty and self-control are qualities you can practise. Pick one to work on this week.",
+   "hi": "निर्भयता, ईमानदारी और आत्म-संयम ऐसे गुण हैं जिनका अभ्यास किया जा सकता है। इस हफ़्ते उनमें से एक चुनिए।",
+   "gu": "નીડરતા, પ્રામાણિકતા અને આત્મસંયમ એવા ગુણો છે જેનો અભ્યાસ કરી શકાય. આ અઠવાડિયે તેમાંથી એક પસંદ કરો."
+  }
+ },
+ {
+  "ch": 16,
+  "v": 2,
+  "cats": [
+   "humility",
+   "personal_growth"
+  ],
+  "essence": "Harmlessness, truth, freedom from anger, gentleness, modesty and steadiness.",
+  "interp": {
+   "en": "Gentleness, truthfulness and modesty make you easier to live with and easier to trust. Practise them in small moments.",
+   "hi": "कोमलता, सच्चाई और विनम्रता आपके साथ रहना और आप पर भरोसा करना आसान बनाती हैं। इनका अभ्यास छोटे पलों में कीजिए।",
+   "gu": "કોમળતા, સત્યતા અને નમ્રતા તમારી સાથે રહેવું અને તમારા પર ભરોસો કરવો સરળ બનાવે છે. તેમનો અભ્યાસ નાની ક્ષણોમાં કરો."
+  }
+ },
+ {
+  "ch": 16,
+  "v": 3,
+  "cats": [
+   "humility",
+   "mental_strength",
+   "courage"
+  ],
+  "essence": "Vigour, forgiveness, fortitude, purity, no hatred and no pride.",
+  "interp": {
+   "en": "Strength and forgiveness belong together. Be firm in your effort and free of hatred and pride.",
+   "hi": "शक्ति और क्षमा साथ-साथ चलती हैं। अपने प्रयास में दृढ़ रहिए और घृणा तथा अभिमान से मुक्त रहिए।",
+   "gu": "શક્તિ અને ક્ષમા સાથે ચાલે છે. તમારા પ્રયત્નમાં દૃઢ રહો અને ધિક્કાર તથા અભિમાનથી મુક્ત રહો."
+  }
+ },
+ {
+  "ch": 16,
+  "v": 4,
+  "cats": [
+   "self_awareness",
+   "humility"
+  ],
+  "essence": "Hypocrisy, arrogance, conceit, anger and harshness mark a harmful nature.",
+  "interp": {
+   "en": "Check yourself honestly for pretence, arrogance and harshness. Noticing them is the first step to softening them.",
+   "hi": "अपने भीतर दिखावे, घमंड और कठोरता को ईमानदारी से परखिए। उन्हें पहचानना उन्हें नरम करने का पहला कदम है।",
+   "gu": "તમારી અંદર દેખાડો, ઘમંડ અને કઠોરતાને પ્રામાણિકપણે તપાસો. તેમને ઓળખવું એ તેમને નરમ બનાવવાનું પહેલું પગલું છે."
+  }
+ },
+ {
+  "ch": 16,
+  "v": 21,
+  "cats": [
+   "self_control",
+   "self_awareness"
+  ],
+  "essence": "Lust, anger and greed are three gates to self-destruction; give them up.",
+  "interp": {
+   "en": "Craving, anger and greed can wreck what you have built. Notice which one tempts you most and plan for it.",
+   "hi": "लालसा, क्रोध और लोभ आपके बनाए को बिगाड़ सकते हैं। देखिए इनमें से कौन आपको सबसे ज़्यादा लुभाता है और उसकी तैयारी रखिए।",
+   "gu": "લાલસા, ક્રોધ અને લોભ તમે જે બનાવ્યું છે તેને બગાડી શકે છે. જુઓ તેમાંથી કોણ તમને સૌથી વધુ લલચાવે છે અને તેની તૈયારી રાખો."
+  }
+ },
+ {
+  "ch": 17,
+  "v": 15,
+  "cats": [
+   "self_control",
+   "discipline"
+  ],
+  "essence": "Speech that is truthful, pleasant, beneficial and does not agitate is austerity of speech.",
+  "interp": {
+   "en": "Before speaking, ask if it is true, kind and useful. Words that pass all three build trust.",
+   "hi": "बोलने से पहले पूछिए कि क्या यह सच, दयालु और उपयोगी है। जो शब्द तीनों कसौटियों पर खरे उतरें वे भरोसा बनाते हैं।",
+   "gu": "બોલતાં પહેલાં પૂછો કે શું આ સાચું, દયાળુ અને ઉપયોગી છે. જે શબ્દો ત્રણેય કસોટી પર ઊતરે તે ભરોસો બનાવે છે."
+  }
+ },
+ {
+  "ch": 17,
+  "v": 16,
+  "cats": [
+   "inner_peace",
+   "discipline"
+  ],
+  "essence": "Serenity of mind, good-heartedness, self-control and purity of nature: mental discipline.",
+  "interp": {
+   "en": "Training the mind toward calm, goodwill and self-command is real work, and it shows in how you treat people.",
+   "hi": "मन को शांति, सद्भाव और आत्म-संयम की ओर प्रशिक्षित करना सचमुच का परिश्रम है, और यह लोगों से आपके व्यवहार में दिखता है।",
+   "gu": "મનને શાંતિ, સદ્ભાવ અને આત્મસંયમ તરફ કેળવવું ખરેખરનો પરિશ્રમ છે, અને તે લોકો સાથેના તમારા વર્તનમાં દેખાય છે."
+  }
+ },
+ {
+  "ch": 17,
+  "v": 17,
+  "cats": [
+   "discipline",
+   "consistency",
+   "detachment"
+  ],
+  "essence": "Discipline practised steadily, with faith and no desire for reward, is of the pure kind.",
+  "interp": {
+   "en": "Disciplines kept steadily, without needing applause or reward, are the ones that last.",
+   "hi": "जो अनुशासन बिना तालियों या इनाम की चाह के नियम से निभाए जाते हैं, वही टिकते हैं।",
+   "gu": "જે શિસ્ત તાળીઓ કે ઇનામની ઇચ્છા વગર નિયમિત નિભાવાય છે તે જ ટકે છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 6,
+  "cats": [
+   "responsibility",
+   "detachment",
+   "karma"
+  ],
+  "essence": "Even these actions should be done, leaving aside attachment and desire for rewards.",
+  "interp": {
+   "en": "Keep doing your duties, but let go of the craving for credit or reward. The work stays yours; the applause does not.",
+   "hi": "अपने कर्तव्य निभाते रहिए, पर श्रेय या पुरस्कार की लालसा छोड़ दीजिए। काम आपका रहता है, तालियाँ नहीं।",
+   "gu": "તમારાં કર્તવ્યો નિભાવતા રહો, પણ શ્રેય કે ઇનામની લાલસા છોડી દો. કામ તમારું રહે છે, તાળીઓ નહીં."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 8,
+  "cats": [
+   "courage",
+   "responsibility"
+  ],
+  "essence": "Dropping a duty because it is hard or uncomfortable earns no merit.",
+  "interp": {
+   "en": "Avoiding a task only because it is uncomfortable does not make you freer. Start with the smallest uncomfortable step.",
+   "hi": "सिर्फ़ असुविधा के कारण काम से बचने से आप ज़्यादा आज़ाद नहीं होते। सबसे छोटे असहज कदम से शुरुआत कीजिए।",
+   "gu": "ફક્ત અગવડને કારણે કામથી બચવાથી તમે વધુ મુક્ત થતા નથી. સૌથી નાના અગવડભર્યા પગલાથી શરૂઆત કરો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 9,
+  "cats": [
+   "responsibility",
+   "focus_on_actions",
+   "detachment"
+  ],
+  "essence": "Do what ought to be done simply because it ought to be done, without attachment or desire for reward.",
+  "interp": {
+   "en": "Some tasks are simply yours to do. Do them because they are right and needed, not because they will be noticed.",
+   "hi": "कुछ काम बस आपके हिस्से के होते हैं। उन्हें इसलिए कीजिए कि वे सही और ज़रूरी हैं, इसलिए नहीं कि कोई देखेगा।",
+   "gu": "કેટલાંક કામ સીધેસીધાં તમારા ભાગનાં હોય છે. તે એટલા માટે કરો કે તે સાચાં અને જરૂરી છે, કોઈ જોશે એટલા માટે નહીં."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 10,
+  "cats": [
+   "discipline",
+   "consistency"
+  ],
+  "essence": "Does not hate an unpleasant task nor cling to a pleasant one.",
+  "interp": {
+   "en": "Do the unpleasant task without drama, and do not cling to the pleasant one. Steady work beats mood-driven work.",
+   "hi": "अप्रिय काम को बिना नाटक के कीजिए, और सुखद काम से चिपके मत रहिए। स्थिर काम मूड पर चलने वाले काम से बेहतर है।",
+   "gu": "અપ્રિય કામ નાટક વગર કરો, અને સુખદ કામને વળગી ન રહો. સ્થિર કામ મૂડ પર ચાલતા કામ કરતાં સારું છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 11,
+  "cats": [
+   "karma",
+   "detachment",
+   "focus_on_actions"
+  ],
+  "essence": "No embodied being can give up action entirely; the true renouncer gives up its rewards.",
+  "interp": {
+   "en": "You cannot opt out of acting, but you can opt out of obsessing over rewards. Do the work; hold the outcome lightly.",
+   "hi": "आप काम करने से बाहर नहीं हो सकते, पर पुरस्कार की सनक से बाहर हो सकते हैं। काम कीजिए; नतीजे को हल्के से थामिए।",
+   "gu": "તમે કામ કરવાથી બહાર નીકળી શકતા નથી, પણ ઇનામના વળગણથી બહાર નીકળી શકો છો. કામ કરો; પરિણામને હળવાશથી પકડો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 23,
+  "cats": [
+   "detachment",
+   "karma",
+   "focus_on_actions"
+  ],
+  "essence": "Action done without attachment, love, hatred or desire for reward is of the pure kind.",
+  "interp": {
+   "en": "Work done without favourites, grudges or reward-seeking is clean work. Ask what you would do if no one were keeping score.",
+   "hi": "बिना पक्षपात, द्वेष या इनाम की चाह के किया गया काम निर्मल काम है। पूछिए कि कोई गिनती न रखे तो आप क्या करेंगे।",
+   "gu": "પક્ષપાત, દ્વેષ કે ઇનામની ઇચ્છા વગર કરેલું કામ નિર્મળ કામ છે. પૂછો કે કોઈ ગણતરી ન રાખે તો તમે શું કરો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 25,
+  "cats": [
+   "decision_making",
+   "responsibility"
+  ],
+  "essence": "Action begun in delusion, ignoring consequences, harm and one's own ability, is of the dark kind.",
+  "interp": {
+   "en": "Think through consequences and your own capacity before you commit. Acting without looking leads to avoidable harm.",
+   "hi": "कोई ज़िम्मेदारी लेने से पहले परिणामों और अपनी क्षमता पर विचार कीजिए। बिना देखे काम शुरू करना टाले जा सकने वाले नुकसान की ओर ले जाता है।",
+   "gu": "કોઈ જવાબદારી લેતાં પહેલાં પરિણામો અને તમારી ક્ષમતા વિશે વિચારો. જોયા વગર કામ શરૂ કરવાથી ટાળી શકાય તેવું નુકસાન થાય છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 26,
+  "cats": [
+   "handling_failure",
+   "mental_strength",
+   "consistency"
+  ],
+  "essence": "A doer free of attachment and ego, firm and enthusiastic, unmoved by success or failure, is of the pure kind.",
+  "interp": {
+   "en": "Be steady and enthusiastic in effort, and unbothered by whether it succeeds right away. That is a healthy way to work.",
+   "hi": "प्रयास में स्थिर और उत्साही रहिए, और इससे विचलित न हों कि वह तुरंत सफल होता है या नहीं। काम करने का यही स्वस्थ तरीक़ा है।",
+   "gu": "પ્રયત્નમાં સ્થિર અને ઉત્સાહી રહો, અને તે તરત સફળ થાય છે કે નહીં તેનાથી વિચલિત ન થાઓ. કામ કરવાની આ સ્વસ્થ રીત છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 28,
+  "cats": [
+   "self_awareness",
+   "personal_growth"
+  ],
+  "essence": "Unsteady, deceitful, lazy, despondent and procrastinating describes the dull kind of doer.",
+  "interp": {
+   "en": "Spot your own procrastination and low moods honestly, without self-hatred. Naming them is how you start to change them.",
+   "hi": "अपनी टालमटोल और उदासी को बिना खुद से नफ़रत किए ईमानदारी से पहचानिए। नाम देना ही उन्हें बदलने की शुरुआत है।",
+   "gu": "તમારી ટાળમટોળ અને ઉદાસીને પોતાને ધિક્કાર્યા વગર પ્રામાણિકપણે ઓળખો. નામ આપવું એ જ તેમને બદલવાની શરૂઆત છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 30,
+  "cats": [
+   "decision_making",
+   "overcoming_fear"
+  ],
+  "essence": "The pure intellect knows what to do and not do, what to fear and not fear.",
+  "interp": {
+   "en": "Clear judgement means knowing what to do, what to avoid, and what is worth fearing. Sharpen it by reflecting on past choices.",
+   "hi": "स्पष्ट विवेक का अर्थ है जानना कि क्या करना है, किससे बचना है, और किससे डरना सार्थक है। बीते फ़ैसलों पर विचार करके उसे तेज़ कीजिए।",
+   "gu": "સ્પષ્ટ વિવેક એટલે શું કરવું, શેનાથી બચવું અને શેનાથી ડરવું યોગ્ય છે તે જાણવું. અગાઉના નિર્ણયો પર વિચાર કરીને તેને ધારદાર બનાવો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 33,
+  "cats": [
+   "mental_strength",
+   "self_control",
+   "consistency"
+  ],
+  "essence": "Unwavering firmness that holds mind, breath and senses steady is of the pure kind.",
+  "interp": {
+   "en": "Firmness is the ability to keep your mind and impulses steady over time. Build it with regular, small practices.",
+   "hi": "दृढ़ता का अर्थ है समय के साथ अपने मन और आवेगों को स्थिर रखने की क्षमता। इसे नियमित छोटे अभ्यासों से बनाइए।",
+   "gu": "દૃઢતા એટલે સમય સાથે તમારા મન અને આવેગોને સ્થિર રાખવાની ક્ષમતા. તેને નિયમિત નાના અભ્યાસોથી બનાવો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 35,
+  "cats": [
+   "overcoming_fear",
+   "personal_growth",
+   "mental_strength"
+  ],
+  "essence": "Firmness that clings to sleep, fear, grief, despair and conceit is of the dull kind.",
+  "interp": {
+   "en": "Staying stuck in fear, grief or despair is not strength. Take one small action to move out of it today.",
+   "hi": "डर, शोक या निराशा में अटके रहना ताक़त नहीं है। आज उससे निकलने के लिए एक छोटा क़दम उठाइए।",
+   "gu": "ભય, શોક કે નિરાશામાં અટકી રહેવું શક્તિ નથી. આજે તેમાંથી બહાર નીકળવા એક નાનું પગલું ભરો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 36,
+  "cats": [
+   "patience",
+   "consistency"
+  ],
+  "essence": "There is happiness gained through practice, which brings an end to pain.",
+  "interp": {
+   "en": "Lasting contentment is usually built through practice, not found through shortcuts. Keep practising what steadies you.",
+   "hi": "स्थायी संतोष आमतौर पर अभ्यास से बनता है, शॉर्टकट से नहीं मिलता। जो आपको स्थिर करता है उसका अभ्यास करते रहिए।",
+   "gu": "સ્થાયી સંતોષ સામાન્ય રીતે અભ્યાસથી બને છે, શૉર્ટકટથી મળતો નથી. જે તમને સ્થિર કરે તેનો અભ્યાસ કરતા રહો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 37,
+  "cats": [
+   "patience",
+   "discipline",
+   "personal_growth"
+  ],
+  "essence": "What feels like poison at first and nectar in the end is true happiness.",
+  "interp": {
+   "en": "The habits that feel hard at first, like exercise or study, often pay back later. Be willing to bear the early discomfort.",
+   "hi": "जो आदतें शुरू में कठिन लगती हैं, जैसे व्यायाम या पढ़ाई, अक्सर बाद में लौटाती हैं। शुरुआती असुविधा सहने को तैयार रहिए।",
+   "gu": "જે ટેવો શરૂઆતમાં કઠિન લાગે છે, જેમ કે કસરત કે અભ્યાસ, તે ઘણીવાર પછી વળતર આપે છે. શરૂઆતની અગવડ સહેવા તૈયાર રહો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 38,
+  "cats": [
+   "self_control",
+   "decision_making"
+  ],
+  "essence": "Pleasure from the senses is nectar at first and poison in the end.",
+  "interp": {
+   "en": "Quick pleasures often feel best now and cost you later. Before you indulge, ask how you will feel tomorrow.",
+   "hi": "तुरंत के सुख अक्सर अभी अच्छे लगते हैं और बाद में महँगे पड़ते हैं। लिप्त होने से पहले पूछिए कि कल आपको कैसा लगेगा।",
+   "gu": "તાત્કાલિક સુખ ઘણીવાર હમણાં સારાં લાગે છે અને પછી મોંઘાં પડે છે. લિપ્ત થતાં પહેલાં પૂછો કે કાલે તમને કેવું લાગશે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 39,
+  "cats": [
+   "discipline",
+   "self_control"
+  ],
+  "essence": "Happiness from sleep, laziness and heedlessness deludes from start to end.",
+  "interp": {
+   "en": "Comfort from idling and avoiding can feel pleasant but leaves you flat. Choose a small act of effort instead.",
+   "hi": "आलस और टालमटोल से मिला आराम सुखद लग सकता है पर आपको खोखला छोड़ देता है। इसके बजाय परिश्रम का एक छोटा काम चुनिए।",
+   "gu": "આળસ અને ટાળમટોળથી મળતો આરામ સુખદ લાગે પણ તમને ખાલી છોડી દે છે. તેના બદલે પરિશ્રમનું એક નાનું કામ પસંદ કરો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 45,
+  "cats": [
+   "purpose",
+   "responsibility"
+  ],
+  "essence": "Each person devoted to their own duty attains perfection.",
+  "interp": {
+   "en": "Find the work that fits you and give it your care. Dedication to your own role is where mastery grows.",
+   "hi": "वह काम खोजिए जो आपके अनुकूल हो और उसे अपनी देखभाल दीजिए। अपनी भूमिका के प्रति समर्पण में ही निपुणता बढ़ती है।",
+   "gu": "જે કામ તમને અનુકૂળ હોય તે શોધો અને તેને તમારી કાળજી આપો. તમારી ભૂમિકા પ્રત્યેના સમર્પણમાં જ નિપુણતા વિકસે છે."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 47,
+  "cats": [
+   "purpose",
+   "self_awareness"
+  ],
+  "essence": "Better your own duty, even if flawed, than another's duty well performed.",
+  "interp": {
+   "en": "Comparing yourself with others' paths can pull you off your own. Commit to your own work and improve it steadily.",
+   "hi": "दूसरों की राह से तुलना करना आपको अपनी राह से हटा सकता है। अपने काम के प्रति प्रतिबद्ध रहिए और उसे धीरे-धीरे सुधारिए।",
+   "gu": "બીજાના માર્ગ સાથે સરખામણી તમને તમારા માર્ગથી હટાવી શકે છે. તમારા કામ પ્રત્યે પ્રતિબદ્ધ રહો અને તેને ધીમે ધીમે સુધારો."
+  }
+ },
+ {
+  "ch": 18,
+  "v": 48,
+  "cats": [
+   "responsibility",
+   "handling_failure",
+   "consistency"
+  ],
+  "essence": "Do not abandon your duty because it has flaws; every undertaking has faults, as fire has smoke.",
+  "interp": {
+   "en": "Every worthwhile task has some flaws and friction. Do not quit just because it is imperfect.",
+   "hi": "हर सार्थक काम में कुछ कमियाँ और घर्षण होता है। केवल अपूर्ण होने के कारण उसे मत छोड़िए।",
+   "gu": "દરેક સાર્થક કામમાં થોડી ખામીઓ અને ઘર્ષણ હોય છે. ફક્ત અપૂર્ણ છે એટલે તેને છોડી ન દો."
+  }
+ }
+]

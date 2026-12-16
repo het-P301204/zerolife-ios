@@ -1,0 +1,702 @@
+[
+ {
+  "t": "Stay steady when the inbox is on fire. Calm is a skill you can practise at your desk.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can't control the incident, but you can control the first breath you take after it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A quiet mind isn't empty. It just refuses to follow every thought out the door.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Pause before you answer. Most regrets live in the first five seconds.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Pressure reveals what you rehearsed when no one was watching.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't argue with a bad day. Do the next small, useful thing.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strength is staying kind to yourself while you hold yourself accountable.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You are allowed to feel it fully and still choose your next move.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The loudest thought in your head is not always the truest one.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Peace is not the absence of problems. It's the habit of not feeding every one.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let the criticism land, take the useful part, and put the rest down.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Self-respect is built by keeping small promises when nobody would notice you broke them.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your mood is weather. Your values are the building you stand in.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Breathe out longer than you breathe in. Then reply.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A bad review of your work is not a verdict on your worth.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "When everything feels urgent, choose the one thing that is actually important.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can be disappointed and still be disciplined.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strong people feel the nerves too. They just don't hand them the steering wheel.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Some days, holding steady is the whole accomplishment.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Write the worry down. On paper it looks smaller and more specific.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't take the bait. Not every provocation deserves your energy.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Respond to the person you want to be, not to the mood you woke up with.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Walking away from a heated meeting is sometimes the strongest move in the room.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You don't need to win the argument to keep your peace.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A setback is information wearing an unpleasant coat.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let it hurt for an evening. Then let it teach you tomorrow.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Calm under pressure is just practice, repeated until it becomes your default.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Say no without a long apology. Respect doesn't need a speech.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your worth isn't a number on a performance review.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The mind settles faster when the body moves. Take the walk.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't confuse being busy with being brave.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Quiet confidence rarely interrupts. It waits, listens, then says the one thing that matters.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Notice the story you're telling about this moment. Then check if it's true.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You are not behind. You are somewhere on a road only you are walking.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Forgive yesterday's version of you. He was working with less information.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Emotions are visitors, not landlords. Offer tea, then let them leave.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A steady voice in a stressful room is a gift to everyone in it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strength sometimes looks like asking for help before it's an emergency.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Take the feedback home, sleep on it, and answer in the morning.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You don't have to react to everything you have an opinion about.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Treat your own mistakes like a good manager would: clearly, fairly, without drama.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Rest is part of the work. Tired minds make loud decisions.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "When you can't fix the situation, fix your posture, your breath, your next sentence.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Some storms only need to be sat through. Don't rebuild the house mid-rain.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Be the person who lowers the temperature of the room.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your inner voice is the one you hear most. Make it a decent colleague.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Resentment is a bill you pay on someone else's behalf. Close the account.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hold your ground quietly. Volume was never the point.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "What you do at your lowest hour is the real measure of your training.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't judge the whole week by one rough afternoon.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let go of the need to be understood by everyone.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hard conversations get lighter once they're spoken aloud.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A boundary is a kindness you extend to your future self.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "It's okay to feel unsure. Just don't let unsure make the decisions.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Learn the difference between a problem to solve and a feeling to carry.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The calmest people have usually practised being uncomfortable.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Sit with the discomfort for ten minutes before you try to escape it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You will outgrow the version of you that panicked at this.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Peace often arrives when you stop rehearsing arguments in the shower.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Choose what deserves your anger. It's expensive.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hold your plans loosely and your values tightly.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A real apology and a firm boundary can come from the same person.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't spend your evening replaying a meeting that's already over.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your reaction is the one part of the story that is entirely yours.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "There's dignity in finishing a hard day without complaining about it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You don't owe an explanation to everyone who disagrees with you.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Honest effort deserves your respect, even when the result is ordinary.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Be gentle with the part of you that's still learning to stay calm.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The first draft of your feelings is rarely the one to send.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strong minds are trained like strong legs: one steady rep at a time.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Compare your composure to last year's, not to someone else's highlight reel.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Fear of judgment shrinks the moment you act anyway.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Refuse to let one difficult person set your whole mood.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "It's possible to be firm and warm in the same sentence.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Some thoughts are just noise. You can let them pass like traffic.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Stability is built on boring habits: sleep, food, movement, quiet.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "If you can name the feeling, you can start to handle it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The inner critic is loud, not right.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't wait to feel ready before you act with composure.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A deep breath is the cheapest tool you own. Use it often.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "When you keep your word to yourself, you stop needing outside applause.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Disappointment is proof you cared. Let it point you somewhere useful.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Not every silence needs filling. Not every message needs an instant reply.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Choose the response you'd be proud of reading back tomorrow.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't mistake numbness for strength. Feeling things and coping is the real thing.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You're allowed to take up space in your own life.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Real toughness has a soft voice and a long memory for lessons.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Letting go of control is not giving up. It's saving your energy for what moves.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Stress shrinks when you shrink the task to the next ten minutes.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Be so settled in your values that insults have nowhere to land.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "There is power in simply not being rattled today.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your peace is worth protecting, even from good opportunities that cost too much.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Someone else's bad mood is not your assignment.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Take a long exhale before every hard email. Then edit it twice.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Build a mind that can lose a point and keep the match.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You don't need a perfect morning to have a composed day.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Keep a short list of things that steady you, and use it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can hear criticism without becoming smaller.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Anxiety asks what if. Steady answers what now.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Keep your standards high and your self-talk fair.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "An unanswered worry gets louder at night. Give it a plan by day.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Being calm isn't the same as being passive. It's choosing where to push.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Respect yourself enough to leave places that make you shrink.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Sometimes the bravest thing is to feel the sadness without fixing it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Trust the version of you who has handled hard days before.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Slow your speech and your thinking will follow.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A mind kept clutter-free makes better decisions under stress.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The real flex is staying even-tempered when you have every excuse not to.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let the compliment and the insult both pass through without moving in.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Take responsibility for your part. Leave the rest where it belongs.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Rejection redirects. It rarely ends anything that mattered.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can feel small for an afternoon and still be building something big.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Anger is a signal. Read it, then choose the action.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Meet chaos with a checklist and a steady tone.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A wise person picks their battles and their words with equal care.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Put your phone down and let your mind be bored for five minutes.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The moment you stop needing to prove yourself is the moment you get lighter.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "When you can't change the outcome, protect your effort and your integrity.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Grudges are heavy luggage. Travel lighter.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Accept the feeling, question the thought, choose the action.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Self-respect sounds like a calm no and a clear yes.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hard days teach what easy days can't.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You grow calmer by facing small stresses on purpose.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't narrate your failures like a prosecutor. Be a fair witness.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The pause between stimulus and reaction is where your character lives.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Someone's approval is a nice extra, not a foundation.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Stay curious about your own reactions. They know things you haven't admitted yet.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strength can be as plain as getting up and doing the dishes after a rough day.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can't think your way out of exhaustion. Sleep first.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Steady doesn't mean unmoved. It means you come back to centre.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "One honest evening of reflection beats a week of distraction.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your energy is finite. Spend it on what you can influence.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Cut off the doomscroll before it cuts into your mood.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Dignity in defeat is its own kind of victory.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A good night's sleep often solves what a good argument cannot.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "If it's still bothering you in a week, it deserves attention. If not, let it go.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Treat your anxious thoughts like an overeager intern: thank them, then double-check their work.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "There's a quiet pride in handling a crisis without making it louder.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't fight the wave. Learn when to dive under it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You don't need anyone's permission to be at peace.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Keep a calm tone when you're angry, and watch the conversation change.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Showing up tired and steady still counts as showing up.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "It takes discipline to be gentle when you're stressed.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your calm is contagious. Spread it deliberately.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let your reputation for composure be built in the hardest meetings.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "What others call coldness is often just good emotional hygiene.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Mistakes are loud for a moment and quiet for years. Wait for the quiet.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Be your own steady friend on the days no one else is around.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Inner peace is rented daily. Pay in small habits.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Taking criticism well is a muscle that only grows under load.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Let a small win soothe you more than a big worry disturbs you.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You can carry a lot when you stop gripping it so tightly.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Don't let a single mistake rewrite your whole résumé of effort.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Quiet your surroundings, then listen to what you actually think.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Sometimes composure is just decision-making delayed by one slow breath.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Strength includes admitting when you're not okay and making a plan.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A fast reply to a provocation is a gift to the provoker.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hard feelings pass faster when you stop adding commentary.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Decide in advance who you'll be when it gets difficult.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You're not fragile just because you feel deeply.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Stop scanning the room for approval and start checking in with yourself.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Chaos outside is easier to bear when your routines hold inside.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "You earn trust from yourself by acting on what you said you'd do.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "A calm refusal protects more than a hundred apologies.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Looking calm is easy. Practise being calm when the camera is off.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Hold the line, soften the tone.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "When the mind races, give the body a job: walk, stretch, wash your face.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Rise above the noise by turning the volume down, not by shouting over it.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Self-respect grows every time you choose the harder, honest option.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "There's room in you for sadness and ambition at the same time.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Spend a day without complaining and see how much lighter you feel.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Your best response may be tomorrow's, not tonight's.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Be unbothered by pettiness. It's rarely about you.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "Learn to sit with a problem long enough to see its actual size.",
+  "c": "mental_strength"
+ },
+ {
+  "t": "The strongest foundation is knowing you can survive being wrong.",
+  "c": "mental_strength"
+ }
+]

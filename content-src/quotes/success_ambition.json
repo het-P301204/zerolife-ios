@@ -1,0 +1,922 @@
+[
+ {
+  "t": "The promotion you want is quietly decided by the unglamorous work you do when nobody is grading it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ambition without a calendar is just a mood. Put your goal on a date.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your reputation is built in small deliveries, one kept deadline at a time.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Aim higher than feels comfortable, then prepare like someone who already belongs there.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Nobody remembers the meeting you attended. They remember the problem you solved in it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Earn the next role by doing its work before it has your name on it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Big goals feel heavy only when you stare at the summit instead of the next step.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The person who shows up prepared gets trusted with the harder problems.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Wanting more is fine. Becoming someone worth giving more to is the real task.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A career is a long conversation. Make sure your work keeps saying something worth hearing.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be so reliable that your absence gets noticed and your presence gets relied on.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Skill compounds quietly for years, then looks like luck to everyone watching.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not wait to feel ready. Ready usually arrives about halfway through the attempt.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Raise the standard of your own work before anyone asks you to.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success is mostly a stack of ordinary Tuesdays handled well.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "If your dream does not scare you a little, it probably is not asking enough of you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Take the project nobody wants, and do it so well that people line up for the next one.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Hard work earns you a seat. Good judgment keeps you in it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The ladder is real, but the people who climb fastest also help others up.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your résumé lists what you did. Your reputation lists how it felt to work with you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Stop asking whether you deserve the opportunity. Start building evidence that you do.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Progress at work looks boring up close: notes, drafts, revisions, follow-ups.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be the person who finishes what the meeting only talked about.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "There is no shortcut to expertise, but there is a smarter path: deliberate practice, daily.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Say yes to the stretch assignment, then spend the evenings becoming capable of it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Trust is the real currency of a career, and you mint it with every promise kept.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You cannot control the pace of your promotion, only the quality of your preparation.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make your goals specific enough that you would know exactly when you have missed them.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do the work that makes your future self feel lucky.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ambition is a direction, not a deadline for happiness.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Quiet competence outlasts loud confidence every single time.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When the opportunity arrives, it will ask what you did in the months nobody watched.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "One excellent report beats ten hurried ones. Let people learn what your name means.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Chase mastery, and recognition will eventually have to find you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Set a target that makes your current habits look too small.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The distance between you and the role you want is a list of skills. Start learning them.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Busyness is not value. Ask what actually moved forward today.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your best career move might be the difficult conversation you keep postponing.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success rarely announces itself. It shows up as a quietly growing list of things you can handle.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You become senior the day you start solving problems before they reach the person above you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Work like your standards are being audited, because eventually they are.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Every expert you admire once opened the same blank page you are staring at.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Pursue goals that survive the dull middle, not just the exciting first week.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be generous with credit and exact with your own commitments.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Anyone can start ambitious. Finishing ambitious is what builds a name.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The difference between good and great is often one more careful review.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make a habit of leaving every project slightly better than the brief required.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Aspire to be the colleague whose email people open first.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A long career is won by staying useful, not by being impressive for a season.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "What you build in the next five years starts with what you refuse to postpone this week.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Hunger is useful, but only when it is paired with a plan and a calendar.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You are allowed to want a bigger life. You are also required to earn the next step.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Let your work be the loudest thing about you, and let it be accurate.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Choose the harder path when it teaches you something the easy one never could.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Credibility is slow to build and quick to lose. Guard it in small moments.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The best interview preparation is a year of doing the job well.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not compare your chapter three to someone else's chapter twenty.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Turn every setback at work into one specific lesson you can use next quarter.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ambition grows up when it starts caring about craft more than titles.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The raise, the title, the corner desk: all of them trail behind the value you create.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "If you are the smartest person in every room, find a bigger room.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Measure your week by what you finished, not by how tired you feel.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your boss cannot sponsor someone they have never seen deliver. Deliver visibly.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be known for one thing done brilliantly before you try to be known for everything.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A clear ambition makes saying no to distractions much easier.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success is the sum of the hours you stayed with the problem after it stopped being interesting.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When you make a mistake at work, own it early. That is how reputations grow.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ask for the responsibility you want, then show them the plan for handling it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The next level asks for the same effort you give now, applied with more thought.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Never shrink your goal to match your current confidence. Grow your confidence to fit the goal.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make your calendar reflect the career you say you want.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Aim at mastery of your craft, and promotions become a byproduct instead of a chase.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A good name takes years to build and one careless shortcut to damage.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The work you are proudest of in five years is probably the work you are avoiding today.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be the reason a team feels calmer when a hard task lands on your desk.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Wanting success is common. Rehearsing it daily, in small unseen reps, is rare.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Look at the people two levels above you and study how they think, not just what they own.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ambition feels better when it is shared with someone who holds you to it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Hustle is optional. Consistency, preparation and good judgment are not.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Every deadline met early quietly raises what people expect from you, and what they offer you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not apologize for ambition. Just make sure it comes with effort that can back it up.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The secret to a strong career is mostly boring: keep learning, keep delivering, keep your word.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "If the goal is worth having, it is worth being bad at for a while.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Take credit for results, not for effort. Effort is assumed and results are remembered.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Pick a mountain, then become the kind of person who trains for it every day.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You will outgrow your job before your job outgrows you, if you keep learning.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your future title is a function of how you handle today's small tasks.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Promotion conversations are won months earlier, in the quality of your regular work.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A single completed certification can open a door that a hundred wishes never touched.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not let a bad quarter write the story of your career.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Build skills that stay valuable even when the company changes.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The ambitious person writes down the goal. The successful one writes down the next action.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success feels a lot like discipline, wearing a slightly better suit.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Being underestimated is a gift: it gives you room to quietly over-deliver.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ask yourself what a person with your ambition would do with the next hour.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The strongest résumé line is the one you can back up with a story and a result.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Reach for work that stretches your skills, not work that merely extends your hours.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "If you want a larger role, start writing and thinking at that level now.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Excellence is rarely dramatic. It is a careful check, a clear update, a promise honored.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your career is not a race against colleagues. It is a race against your own old standard.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Collect proof of your growth: shipped projects, solved incidents, grateful teammates.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Let hard work be your base, and good habits be the multiplier.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not chase the spotlight. Stand where the important problems are, and the light finds you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Few things build a reputation faster than doing exactly what you said, when you said.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Have a five-year vision and a five-minute next step. Both matter.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Skills, not seniority, are what you carry when you move to a new company.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A ten percent better draft is often the difference between ignored and remembered.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Never mistake a promotion for the finish line. It is only a harder level of the same game.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Set goals that need the person you are becoming, not just the person you are.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Persistence at work looks like sending the follow-up that everyone else forgot.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Opportunity favours the prepared, and preparation is just yesterday's homework.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Think of your career as a portfolio of things you are genuinely good at.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success that asks you to abandon your health is borrowing against your future.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You get to define what winning looks like. Define it before someone else does.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The best colleagues make others better. Aim to be that kind of rising tide.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your work ethic is visible long before your title is.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Some wins come from talent. Most come from showing up with a better plan than yesterday.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Dream big, but write the first email today.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Finish the hard task before the easy praise. Pride tastes better after the work.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A mentor can shorten your path, but only your effort can walk it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Talent opens the door. Habits decide how long you get to stay in the room.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Treat each project as a chance to make someone say, \"I want that person on my team.\"",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success asks the same question daily: what did you do with the hour you had?",
+  "c": "success_ambition"
+ },
+ {
+  "t": "There is quiet dignity in being the person who actually knows how it works.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Raise your hand for the task that teaches you something new and slightly uncomfortable.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Short-term pain, long-term skill. That is the trade your career is offering you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not just seek a seat at the table. Bring something worth putting on it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Consistent effort in a chosen direction beats brilliant effort in random ones.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your ambition deserves the same respect you give other people's deadlines.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Leave every role having made yourself, and your team, harder to ignore.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The way you handle a small task is the preview of how you will handle a big one.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success looks lucky only to those who missed the years of preparation.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Pick one skill that would change your career, and give it your freshest hour each day.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You do not need a dramatic breakthrough. You need a quarter of deliberate improvement.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You are not behind. You are building at your own pace on a longer timeline.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When opportunity knocks, it helps to already be answering emails like a leader.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Real ambition has patience in it. It plays the long game without losing the daily one.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Impact beats activity. Ask where your effort changed something real.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Show your work, share your wins honestly, and let your reputation travel ahead of you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do the thing you will be glad to have on your record in ten years.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The finest compliment at work is being handed the problem nobody else could unlock.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your ceiling rises each time you finish something you once thought was too big.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Hold your goals loosely enough to adapt and tightly enough to keep moving.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not collect titles. Collect capabilities, and the titles will follow.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Work that you are quietly proud of is a better compass than applause.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Lift your standards before you lift your expectations.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "It is easier to climb when you stop checking who is climbing beside you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Any worthwhile ambition is mostly logistics: time, practice, feedback, repeat.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make the next version of your work better than the last, and the years will do the rest.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Respect the process, and the outcome will have no choice but to follow.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A reputation for follow-through is rarer and more valuable than a reputation for brilliance.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Stay curious about the parts of your field that others find dull. That is where gaps hide.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Instead of waiting to be chosen, prepare so well that choosing you is obvious.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The goal is not to look busy at the top. It is to become capable of staying there.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make a list of what you would attempt if failure only cost you a lesson.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A professional is someone who does it well even on the days they do not feel like it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success has no quick version. It has a faster one, which is called focus.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your hardest quarter may be the one that makes the next five easier.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not outsource your ambition to a job description.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Take the long road of skill over the short road of appearance.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You are one disciplined year away from a very different career.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Worry less about being noticed and more about being undeniably useful.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Say what you will deliver, deliver it a little early, and watch doors begin to open.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "No title can replace the quiet confidence of knowing you are good at your craft.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The goal posts move upward when you meet them. Let that excite you, not exhaust you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You do not rise to the level of your dreams. You rise to the level of your preparation.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make your effort easy to see and your arrogance impossible to find.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Big careers are built from boring, well-executed days.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The smartest move at any stage is to keep getting better at what you already do.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Honest effort puts you on the path. Honest reflection keeps you on it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Rise by raising the people around you, and you will rarely climb alone.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Earn trust with small tasks and you will be handed the big ones gently.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When others rest on past wins, quietly build the next one.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Choose a standard of work you would sign your name under without hesitation.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A single act of ownership, repeated often, becomes a leadership reputation.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Remember who you were two years ago, and let that comparison motivate you more than any rival.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do not wait for a perfect plan to chase a worthy goal. Make a decent one and adjust.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The grind is fine when it points somewhere. Know where your effort is heading.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "What you tolerate in your own work becomes your professional ceiling.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Nothing builds credibility like admitting what you do not know and then going to find out.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You are more than your last performance review, and less than your best potential. Keep working.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Nobody can hand you mastery, but plenty of people will help if you show real effort.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Every successful person you admire has a drawer full of failed attempts and a habit of continuing.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Become the standard you were looking for.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The best advertisement for your skills is a problem quietly solved.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Own your outcomes, share your credit, and your name will carry weight.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your calendar is a vote. Make sure it votes for the future you want.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You can be ambitious and kind in the same breath. The best leaders already are.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Today's overlooked effort is next year's overnight success.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Choose growth over comfort for one full year and see who you become.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The right goal makes you work harder and feel lighter at the same time.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When you reach the top of one hill, enjoy the view, then look for the next range.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Keep your ambition honest: tie it to skills you can name and habits you can track.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success is easier to sustain when it is built on sleep, health and a clear head.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Do small things with large care and the large things will start to look small.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "You do not need approval to improve. You need a plan and a quiet hour.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Keep a record of what you have delivered. On doubtful days, read it aloud.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Rarely does success arrive in a single breakthrough. It piles up in steady, patient rounds.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A career grows with each hard question you chose to answer rather than avoid.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Long-term success belongs to those who can enjoy the climb as much as the view.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your potential is a promise to yourself. Keeping it takes daily maintenance.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Stand for quality, even when no one is checking the details.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Take the leap when your preparation is seventy percent ready. The rest comes in motion.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Great work is rarely rushed. It is carefully drafted, reviewed and shipped on time.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The more you invest in your craft, the less you worry about your competition.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Sometimes the bold career move is simply sending the message you have been drafting for a week.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Your standards travel with you from job to job, so set them where you want to live.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Arrive at every review with evidence, not adjectives.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The role you want probably needs fewer talents than habits. Start collecting the habits.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "When your name is attached to a deliverable, check it twice and send it once.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A good career is part patience and part nerve. Practice both on small decisions.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Anyone can be impressive in a pitch. Be impressive in the third month of the project.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Trade the urge to look important for the habit of being useful.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Teach a junior colleague something this week. Mastery deepens when you hand it on.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "There is a version of you three promotions ahead, rehearsing quietly in your current job.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Skip waiting for the budget, the title or the permission to do the work properly.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Ask for stretch goals in your next review and bring the plan with you.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Be unmistakably dependable in one area and the rest of your reputation will follow.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Every difficult client or tough audit is tuition you are being paid to receive.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "The drive to win matters less than the habit of showing up prepared.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Hard work is ordinary. Hard work aimed at the right target is rare.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Study the role above yours until it feels like a language you already speak.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Tomorrow's opportunity is already asking what you are doing with today's small task.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Make sure your ambition has room for rest. Tired people rarely do their best work.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Success is the quiet pride of looking at a messy project and knowing you can untangle it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Build the kind of name that makes people lean forward when your email arrives.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Pursue the kind of success you would still respect if no one ever saw it.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Prove yourself in the small rooms first. The big ones are watching the small ones.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "A written goal, a weekly review and an honest friend can outrun raw talent.",
+  "c": "success_ambition"
+ },
+ {
+  "t": "Look for the work that makes you slightly nervous and thoroughly curious.",
+  "c": "success_ambition"
+ }
+]

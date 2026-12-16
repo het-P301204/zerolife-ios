@@ -1,0 +1,787 @@
+{
+  "title": "ZeroLife reminder eligibility test vectors",
+  "spec": "docs/V2_CONTRACTS.md §E. Implemented by src/domain/reminders.ts (dueReminders) and by the Shortcuts SQL (zerolife_shortcut_reminders). Both must produce exactly `expected` for every case.",
+  "version": 1,
+  "rules": [
+    "1. enabled: reminders.enabled is true AND reminders.items[key].on is true.",
+    "2. time: items[key].time (\"HH:MM\", 24h) <= local HH:MM of `now` in `tz` (inclusive). A time that is not HH:MM is never due.",
+    "3. activity: today is not a vacation day (`vacation` false; applies to every key). For a key linked to an activity (see key_map) at least one matching scheduled activity has status \"pending\" (completed, skipped and not_applicable/exempt are closed); no matching activity scheduled => not due. A key without an activity is not due when it is listed in `done`. Keys with `weekdays` are due only on those local weekdays (0 = Sunday).",
+    "4. quiet hours: local time of `now` is not in [quietStart, quietEnd). The window wraps past midnight when quietStart > quietEnd; quietStart == quietEnd means no quiet hours. Applies to every key, bedtime included.",
+    "5. office: when reminders.officeQuiet AND office.enabled, local time of `now` is not in [office.start, office.end). The `bedtime` key is exempt.",
+    "6. delivered: key is not in `delivered` (keys delivered on the local date of `now`).",
+    "7. cap: let room = reminders.maxPerDay - count(distinct `delivered`). room <= 0 => nothing is due. Otherwise the due keys are ordered by configured time ascending, then key ascending (code-point order), and only the first `room` are returned."
+  ],
+  "key_map": {
+    "morning": {"activity":"block:morning","note":"due while ANY scheduled activity with block \"morning\" is pending"},
+    "reading": {"activity":"kind:read"},
+    "cyber": {"activity":"kind:cyber"},
+    "growth": {"activity":"kind:growth"},
+    "gym": {"activity":"kind:gym"},
+    "bedtime": {"activity":"kind:bedtime","note":"exempt from rule 5 (office hours) only"},
+    "weight": {"activity":null,"done_when":"a weight log exists for today"},
+    "water": {"activity":null,"done_when":"today's water total >= settings.water.dailyMl"},
+    "tasks": {"activity":null},
+    "motivation": {"activity":null},
+    "goals": {"activity":null,"weekdays":[0]},
+    "weekly": {"activity":null,"weekdays":[0]},
+    "*": {"activity":null,"note":"any other key: daily, no linked activity"}
+  },
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "description": "One test case. `input` is passed unchanged to dueReminders(new Date(now), input); `expected` is the ordered list of due keys.",
+    "type": "object",
+    "required": ["name","description","now","input","expected"],
+    "properties": {
+      "name": {"type":"string","description":"unique snake_case id"},
+      "description": {"type":"string"},
+      "now": {"type":"string","description":"ISO 8601 instant with offset, e.g. 2026-12-16T19:05:00+05:30"},
+      "input": {
+        "type": "object",
+        "required": ["tz","reminders","office","vacation","activities","delivered","done"],
+        "properties": {
+          "tz": {"type":"string","description":"IANA zone used to derive the local date, weekday and HH:MM of `now`"},
+          "reminders": {
+            "type": "object",
+            "description": "settings.reminders",
+            "required": ["enabled","quietStart","quietEnd","officeQuiet","maxPerDay","items"],
+            "properties": {
+              "enabled": {"type":"boolean"},
+              "quietStart": {"type":"string","pattern":"^\\d{2}:\\d{2}$"},
+              "quietEnd": {"type":"string","pattern":"^\\d{2}:\\d{2}$"},
+              "officeQuiet": {"type":"boolean"},
+              "maxPerDay": {"type":"integer","minimum":0},
+              "items": {
+                "type": "object",
+                "additionalProperties": {"type":"object","required":["on","time"],"properties":{"on":{"type":"boolean"},"time":{"type":"string"}}}
+              }
+            }
+          },
+          "office": {
+            "type": "object",
+            "description": "settings.office",
+            "required": ["start","end","enabled"],
+            "properties": {"start":{"type":"string"},"end":{"type":"string"},"enabled":{"type":"boolean"}}
+          },
+          "vacation": {"type":"boolean","description":"today (local date of `now`) falls inside a vacation"},
+          "activities": {
+            "type": "array",
+            "description": "today's SCHEDULED activities (routine version in force, weekday) with today's status; unscheduled activities are absent",
+            "items": {
+              "type": "object",
+              "required": ["id","kind","block","status"],
+              "properties": {
+                "id": {"type":"string"},
+                "kind": {"enum":["sleep","walk","read","growth","cyber","gym","explore","bedtime","custom"]},
+                "block": {"enum":["morning","evening","anytime"]},
+                "status": {"enum":["pending","completed","skipped","not_applicable"]}
+              }
+            }
+          },
+          "delivered": {"type":"array","items":{"type":"string"},"description":"keys already delivered on the local date of `now`"},
+          "done": {
+            "type": "array",
+            "items": {"type":"string"},
+            "description": "non-activity keys whose action is already done today (see key_map.done_when)"
+          }
+        }
+      },
+      "expected": {"type":"array","items":{"type":"string"},"description":"due keys in output order"}
+    }
+  },
+  "cases": [
+    {
+      "name": "gym_due_after_time",
+      "description": "Gym is scheduled and pending, its time has passed, outside office and quiet hours.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": ["gym"]
+    },
+    {
+      "name": "time_equal_is_due",
+      "description": "Rule 2 is inclusive: configured time == now.",
+      "now": "2026-12-16T19:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": ["gym"]
+    },
+    {
+      "name": "before_configured_time",
+      "description": "Configured time is still ahead.",
+      "now": "2026-12-16T18:55:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "completed_activity",
+      "description": "A completed activity is never reminded.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"completed"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "skipped_activity",
+      "description": "A deliberately skipped activity is never reminded.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"skipped"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "exempt_rest_day",
+      "description": "An exempt activity (not_applicable: rest/sick) is never reminded.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"not_applicable"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "not_scheduled_today",
+      "description": "The linked activity is not scheduled today (e.g. Sunday gym rest), so nothing is due.",
+      "now": "2026-12-20T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"walk","kind":"walk","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "vacation_suppresses_everything",
+      "description": "On a vacation day nothing is due, including reminders without an activity.",
+      "now": "2026-12-16T20:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": true,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"},"water":{"on":true,"time":"19:30"},"weight":{"on":true,"time":"07:15"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "quiet_hours_wrap_midnight",
+      "description": "Quiet hours 23:30–06:30 wrap past midnight; 23:45 is quiet, even for bedtime.",
+      "now": "2026-12-16T23:45:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"bedtime","kind":"bedtime","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"bedtime":{"on":true,"time":"22:45"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "quiet_hours_early_morning",
+      "description": "06:10 is still inside quiet hours (end is exclusive).",
+      "now": "2026-12-16T06:10:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"walk","kind":"walk","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"morning":{"on":true,"time":"06:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "quiet_hours_end_exclusive",
+      "description": "At exactly quietEnd the quiet window is over.",
+      "now": "2026-12-16T06:30:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"walk","kind":"walk","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"morning":{"on":true,"time":"06:00"}}
+        }
+      },
+      "expected": ["morning"]
+    },
+    {
+      "name": "quiet_hours_disabled_when_equal",
+      "description": "quietStart == quietEnd means no quiet hours.",
+      "now": "2026-12-16T23:45:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"bedtime","kind":"bedtime","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "00:00",
+          "quietEnd": "00:00",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"bedtime":{"on":true,"time":"22:45"}}
+        }
+      },
+      "expected": ["bedtime"]
+    },
+    {
+      "name": "office_quiet_blocks",
+      "description": "officeQuiet on and office enabled: nothing but bedtime during office hours.",
+      "now": "2026-12-16T11:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"cyber","kind":"cyber","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"cyber":{"on":true,"time":"09:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "office_quiet_off",
+      "description": "officeQuiet off: office hours do not block.",
+      "now": "2026-12-16T11:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"cyber","kind":"cyber","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": false,
+          "maxPerDay": 4,
+          "items": {"cyber":{"on":true,"time":"09:00"}}
+        }
+      },
+      "expected": ["cyber"]
+    },
+    {
+      "name": "office_disabled",
+      "description": "Office hours disabled in settings: officeQuiet has nothing to protect.",
+      "now": "2026-12-16T11:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":false},
+        "vacation": false,
+        "activities": [{"id":"cyber","kind":"cyber","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"cyber":{"on":true,"time":"09:00"}}
+        }
+      },
+      "expected": ["cyber"]
+    },
+    {
+      "name": "office_end_exclusive",
+      "description": "At exactly office end the office block is over.",
+      "now": "2026-12-16T18:30:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"cyber","kind":"cyber","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"cyber":{"on":true,"time":"09:00"}}
+        }
+      },
+      "expected": ["cyber"]
+    },
+    {
+      "name": "bedtime_exempt_from_office",
+      "description": "Bedtime is exempt from the office rule (rule 5); gym at the same time is not.",
+      "now": "2026-12-16T17:30:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [
+          {"id":"gym","kind":"gym","block":"evening","status":"pending"},
+          {"id":"bedtime","kind":"bedtime","block":"evening","status":"pending"}
+        ],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"bedtime":{"on":true,"time":"17:00"},"gym":{"on":true,"time":"17:00"}}
+        }
+      },
+      "expected": ["bedtime"]
+    },
+    {
+      "name": "already_delivered",
+      "description": "A key delivered today is not due again.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": ["gym"],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "max_per_day_reached",
+      "description": "Delivered count == maxPerDay: nothing more today.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": ["morning","reading"],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 2,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "max_per_day_partial",
+      "description": "Only the remaining capacity is returned, earliest configured time first.",
+      "now": "2026-12-16T09:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"read","kind":"read","block":"morning","status":"pending"}],
+        "delivered": ["morning"],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 3,
+          "items": {"weight":{"on":true,"time":"07:15"},"reading":{"on":true,"time":"08:00"},"tasks":{"on":true,"time":"08:30"}}
+        }
+      },
+      "expected": ["weight","reading"]
+    },
+    {
+      "name": "delivered_unknown_key_counts",
+      "description": "Every delivered key counts toward the cap, even one no longer configured.",
+      "now": "2026-12-16T09:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": ["old_custom"],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 2,
+          "items": {"weight":{"on":true,"time":"07:15"},"tasks":{"on":true,"time":"08:30"}}
+        }
+      },
+      "expected": ["weight"]
+    },
+    {
+      "name": "tie_breaks_by_key",
+      "description": "Same configured time: ordered by key (ascending code points).",
+      "now": "2026-12-16T20:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"water":{"on":true,"time":"19:30"},"tasks":{"on":true,"time":"19:30"}}
+        }
+      },
+      "expected": ["tasks","water"]
+    },
+    {
+      "name": "disabled_item",
+      "description": "An item that is switched off is never due.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":false,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "master_switch_off",
+      "description": "reminders.enabled = false switches every reminder off.",
+      "now": "2026-12-16T19:05:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"gym","kind":"gym","block":"evening","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": false,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"gym":{"on":true,"time":"19:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "morning_any_pending",
+      "description": "`morning` is due while any scheduled morning-block activity is pending.",
+      "now": "2026-12-16T07:30:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [
+          {"id":"walk","kind":"walk","block":"morning","status":"completed"},
+          {"id":"read","kind":"read","block":"morning","status":"pending"},
+          {"id":"gym","kind":"gym","block":"evening","status":"pending"}
+        ],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"morning":{"on":true,"time":"07:00"}}
+        }
+      },
+      "expected": ["morning"]
+    },
+    {
+      "name": "morning_all_done",
+      "description": "`morning` is not due once every morning-block activity is closed (completed / skipped / exempt).",
+      "now": "2026-12-16T07:30:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [
+          {"id":"walk","kind":"walk","block":"morning","status":"completed"},
+          {"id":"read","kind":"read","block":"morning","status":"skipped"},
+          {"id":"sleep8","kind":"sleep","block":"morning","status":"not_applicable"},
+          {"id":"gym","kind":"gym","block":"evening","status":"pending"}
+        ],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"morning":{"on":true,"time":"07:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "non_activity_done",
+      "description": "Non-activity keys listed in `done` (weight logged today) are treated as completed; water is still open.",
+      "now": "2026-12-16T20:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": [],
+        "done": ["weight"],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"weight":{"on":true,"time":"07:15"},"water":{"on":true,"time":"19:30"}}
+        }
+      },
+      "expected": ["water"]
+    },
+    {
+      "name": "weekly_not_on_weekday",
+      "description": "`weekly` and `goals` are Sunday-only.",
+      "now": "2026-12-16T21:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"weekly":{"on":true,"time":"20:30"},"goals":{"on":true,"time":"20:00"}}
+        }
+      },
+      "expected": []
+    },
+    {
+      "name": "weekly_on_sunday",
+      "description": "`weekly` and `goals` are due on Sunday.",
+      "now": "2026-12-20T21:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"weekly":{"on":true,"time":"20:30"},"goals":{"on":true,"time":"20:00"}}
+        }
+      },
+      "expected": ["goals","weekly"]
+    },
+    {
+      "name": "custom_activity_kind",
+      "description": "A key whose linked kind has no scheduled activity is not due, other daily keys are.",
+      "now": "2026-12-16T08:45:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [{"id":"c_x","kind":"custom","block":"morning","status":"pending"}],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"reading":{"on":true,"time":"08:00"},"tasks":{"on":true,"time":"08:30"}}
+        }
+      },
+      "expected": ["tasks"]
+    },
+    {
+      "name": "malformed_time_ignored",
+      "description": "An item with a malformed time is never due (no guessing).",
+      "now": "2026-12-16T20:00:00+05:30",
+      "input": {
+        "tz": "Asia/Kolkata",
+        "office": {"start":"10:30","end":"18:30","enabled":true},
+        "vacation": false,
+        "activities": [],
+        "delivered": [],
+        "done": [],
+        "reminders": {
+          "enabled": true,
+          "quietStart": "23:30",
+          "quietEnd": "06:30",
+          "officeQuiet": true,
+          "maxPerDay": 4,
+          "items": {"tasks":{"on":true,"time":"8pm"},"water":{"on":true,"time":"19:30"}}
+        }
+      },
+      "expected": ["water"]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "t": "Speak first in the meeting. The second time is always easier.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Confidence is the receipt you get for doing the scary thing once.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Raise your hand with your heart pounding. It still counts as raising it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You don't need to feel brave. You need to send the email.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Ask the question the whole room is quietly wondering.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Trust yourself the way you trust a bridge you've crossed fifty times.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Fear will always tell you the stage is too big. Walk on anyway.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Your voice deserves the same airtime as the loudest one in the room.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Try the new thing badly. Being a beginner is the entry fee.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Self-belief is earned in reps, not found in mirrors.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Introduce yourself first. Strangers are mostly just quiet versions of you.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The conversation you're avoiding is smaller on the other side of it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Give the presentation before you feel ready. Ready is a moving target.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Walk into the room as if you belong, then do the work to prove it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Rehearse once, then trust yourself. Over-preparing is a quiet kind of fear.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Disagree politely and clearly. Respect and honesty can share a table.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Every confident person you know once sounded shaky out loud.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Do it nervous. Nervous people have done every brave thing in history.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Don't wait for a spotlight. Make a small stage and use it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Say what you actually think, kindly, and let the room adjust.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Decide, act, adjust. Confidence comes from motion, not meditation on motion.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Make the call you've been rehearsing in your head for three days.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Your first attempt will wobble. Wobbling means you left the shore.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Volunteer for the task that stretches you a little past comfortable.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You can respect expertise without shrinking beside it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Being unsure doesn't disqualify you from speaking. It makes you honest.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Look people in the eye while you say the hard thing.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Courage is mostly a decision made faster than the doubt can argue.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Start the project before your confidence shows up. It'll arrive mid-way.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Fear loves a long pause. Give it less time.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Apply for the role where you meet seventy percent of the list.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Speak at a pace that says you're glad to be heard.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Try the gym class where you know nobody. Everyone there started as a stranger.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The more you keep your word to yourself, the less you need a pep talk.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Ask for the raise with numbers, not apologies.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Take up the space your effort has already earned.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "No one has ever regretted a respectful question as much as they regretted a silent doubt.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Nerves and excitement feel nearly identical. Pick which one to name.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Practise your opinion out loud until it sounds like yours.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Say yes to the invitation that scares you a little.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Confidence is quiet. It doesn't need to win every conversation.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Make the first move, even if the second one is shaky.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Courage can be as small as turning your camera on.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Your fear is a poor project manager. Don't let it set your schedule.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Show your draft before it's perfect. Feedback beats polish.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You can walk toward discomfort and keep your dignity intact.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Admit you don't know. Then be the one who finds out.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Learn the skill in public if you have to. Everyone's watching their own insecurity anyway.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Step in front of the group and say your name clearly.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "A clear sentence delivered calmly beats a clever one delivered nervously.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Believe the evidence of your past efforts more than the whisper of your doubts.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Doing it scared is simply doing it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Say hello to the person you'd like to know better.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Make your opinion heard before the decision is made, not after.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "When fear says no, ask it for the actual reason.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Choose growth over comfort in one small decision today.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Talk to the senior colleague. They were junior once and remember it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Prepare, breathe, speak. That's the entire formula.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Hearing no costs you a moment. Never asking costs you the whole chance.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Treat each uncomfortable task as a rep, not a referendum.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Your confidence doesn't need to be loud. It needs to be dependable.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Take the stairs that lead to the unfamiliar floor.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Own your achievements out loud. Modesty doesn't get anyone promoted.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Push send. Future you will be grateful for the nerve.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Wear the clothes, take the seat, make the point.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You can doubt yourself and still keep your appointment with courage.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Be curious about the thing you fear. Curiosity is braver than avoidance.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Eye contact, steady voice, simple words. Start there.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "If you wait to feel fearless, you will wait a long time.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Own the mistake in front of your team. Credibility grows from that.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Learn to receive a compliment with a simple thank you.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The best way to know your limit is to approach it carefully and look over.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Sign up for the thing. Figure out your outfit later.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Speak up for the quiet colleague, and you strengthen your own voice.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Lead the meeting for ten minutes. You'll surprise yourself.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You don't have to be the best. You have to be willing.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The scariest part of the cold plunge is the approach.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "One brave sentence can change the direction of a whole conversation.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Dare to be a little visible.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Challenge the assumption politely, with a reason, and watch people lean in.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Turn I can't yet into the first step you can take today.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Try, observe, adjust. The loop builds more confidence than any affirmation.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Courage doesn't need an audience. Often it happens in an empty room, alone.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Practise saying no clearly in the mirror. Then use it at work.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Raise the idea that scares you. Great ideas often feel risky in the first minute.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Self-belief grows each time you do what you said you would.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Be bold enough to ask for feedback and strong enough to use it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Step toward the awkward silence and fill it with a real question.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You can be a work in progress and still be worth listening to.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Take the lead on one thing this week, however small.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Choose the version of the story where you tried.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Rehearse your boldest sentence quietly, then say it at normal volume.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Someone out there needs the idea only you can explain.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Being nervous means it matters. Proceed with that in mind.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The first ten seconds are the toughest. After that, you're just talking.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Don't shrink your answer to fit the room. Let the room stretch.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Starting a conversation is a skill, and it's learnable like any other.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Measure confidence by the actions you took, not by how you felt before them.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Try the unfamiliar route home. Practise being a little lost.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Embarrassment fades in a day. Missed chances stay.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Speak plainly. Clarity is its own kind of courage.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Hold your ground when you're right. Hold your curiosity when you're not.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Pitch your idea once without apologising for it.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Say the difficult thing with warmth and without a cushion of fifty qualifiers.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Take the compliment and the challenge in the same breath.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You get braver by being brave in small, boring ways.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Show up to the unfamiliar room early and say hello to whoever arrives next.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Push your limits like you'd push a heavy door: steadily and with your whole weight.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Fear shrinks when you look it directly in the eye.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Own your story, awkward parts included.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Let your first draft be a public one. Rough work earns real feedback.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Courage is picking up the phone instead of rehearsing the text.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Bet on your effort even when you can't bet on the outcome.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Dare to say, I'd like to try that.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Stop asking if you're qualified and start asking what you can learn.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Don't shrink your goals to match other people's comfort.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "The more often you speak up, the less each time costs.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "You can be the new person and the capable person at once.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Acting confident is how most real confidence begins.",
+  "c": "confidence_courage"
+ },
+ {
+  "t": "Try one thing this week you'd be embarrassed to be bad at.",
+  "c": "confidence_courage"
+ }
+]

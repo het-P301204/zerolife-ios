@@ -1,0 +1,153 @@
+{
+  "missed_gym": {
+    "quote": [
+      "discipline",
+      "consistency"
+    ],
+    "gita": [
+      "discipline",
+      "consistency",
+      "focus_on_actions"
+    ]
+  },
+  "repeat_missed_gym": {
+    "quote": [
+      "patience_resilience",
+      "mental_strength"
+    ],
+    "gita": [
+      "handling_failure",
+      "mental_strength",
+      "responsibility"
+    ]
+  },
+  "gym_target_met": {
+    "quote": [
+      "success_ambition",
+      "patience_resilience"
+    ],
+    "gita": [
+      "karma",
+      "consistency"
+    ]
+  },
+  "short_sleep": {
+    "quote": [
+      "rest_balance"
+    ],
+    "gita": [
+      "self_control",
+      "emotional_balance"
+    ]
+  },
+  "late_bedtime": {
+    "quote": [
+      "self_improvement",
+      "rest_balance"
+    ],
+    "gita": [
+      "self_control",
+      "discipline"
+    ]
+  },
+  "missed_walk": {
+    "quote": [
+      "fresh_start",
+      "consistency"
+    ],
+    "gita": [
+      "consistency",
+      "karma"
+    ]
+  },
+  "missed_reading": {
+    "quote": [
+      "knowledge_learning"
+    ],
+    "gita": [
+      "self_awareness",
+      "personal_growth"
+    ]
+  },
+  "missed_cyber": {
+    "quote": [
+      "productivity_focus",
+      "success_ambition"
+    ],
+    "gita": [
+      "focus_on_actions",
+      "purpose"
+    ]
+  },
+  "missed_growth": {
+    "quote": [
+      "confidence_courage"
+    ],
+    "gita": [
+      "courage",
+      "overcoming_fear"
+    ]
+  },
+  "over_budget": {
+    "quote": [
+      "mindful_spending"
+    ],
+    "gita": [
+      "self_control",
+      "detachment"
+    ]
+  },
+  "many_missed": {
+    "quote": [
+      "patience_resilience",
+      "fresh_start"
+    ],
+    "gita": [
+      "handling_failure",
+      "patience"
+    ]
+  },
+  "all_done": {
+    "quote": [
+      "success_ambition",
+      "gratitude"
+    ],
+    "gita": [
+      "karma",
+      "detachment"
+    ]
+  },
+  "long_streak": {
+    "quote": [
+      "consistency",
+      "humility"
+    ],
+    "gita": [
+      "humility",
+      "consistency"
+    ]
+  },
+  "rest_day": {
+    "quote": [
+      "rest_balance"
+    ],
+    "gita": [
+      "inner_peace",
+      "emotional_balance"
+    ]
+  },
+  "goal_achieved": {
+    "quote": [
+      "self_improvement",
+      "life_purpose"
+    ],
+    "gita": [
+      "personal_growth",
+      "purpose"
+    ]
+  },
+  "normal": {
+    "quote": [],
+    "gita": []
+  }
+}

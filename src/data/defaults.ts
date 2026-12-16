@@ -1,0 +1,182 @@
+import type { ActivityDef, SettingsData, PaymentMethod } from './tables';
+
+const ALL = [0, 1, 2, 3, 4, 5, 6];
+
+export const DEFAULT_ACTIVITIES: ActivityDef[] = [
+  { id: 'sleep8', name: 'Slept for at least 8 hours', short: 'Sleep 8h', sub: 'Last night', icon: 'moon', block: 'morning', days: ALL, kind: 'sleep' },
+  { id: 'walk', name: 'Went for a morning walk', short: 'Walk', sub: 'Morning walk', icon: 'walk', block: 'morning', days: ALL, kind: 'walk' },
+  { id: 'read', name: 'Read a book', short: 'Read', sub: 'Book time', icon: 'book', block: 'morning', days: ALL, kind: 'read' },
+  { id: 'growth', name: 'Self-improvement practice', short: 'Grow', sub: 'Speaking & skills', icon: 'mic', block: 'morning', days: ALL, kind: 'growth' },
+  { id: 'cyber', name: 'Learned something in cybersecurity', short: 'Cyber', sub: 'Security learning', icon: 'shield', block: 'morning', days: ALL, kind: 'cyber' },
+  { id: 'gym', name: 'Went to the gym', short: 'Gym', sub: 'Evening session', icon: 'dumbbell', block: 'evening', days: [1, 2, 3, 4, 5, 6], kind: 'gym' },
+  { id: 'explore', name: 'Chill, explore or research', short: 'Explore', sub: 'Chill & research', icon: 'compass', block: 'evening', days: ALL, kind: 'explore' },
+  { id: 'bedtime', name: 'Sleep before 11:30 PM', short: 'Bed 11:30', sub: 'Tonight', icon: 'bed', block: 'evening', days: ALL, kind: 'bedtime' },
+];
+
+export const DEFAULT_SETTINGS: SettingsData = {
+  displayName: '',
+  timezone: 'Asia/Kolkata',
+  currency: 'INR',
+  onboarded: false,
+  performanceMode: 'balanced',
+  ambientMotion: false,
+  atmosphere: true,
+  privacy: { maskInApp: false },
+  achievementsEnabled: true,
+  celebrationAnimations: true,
+  streakThreshold: 0.75,
+  office: { start: '10:30', end: '18:30', enabled: true },
+  weightGoal: { mode: 'loss', startKg: null, targetKg: null, startDate: null, targetDate: null },
+  gym: { weeklyTarget: 5, monthlyTarget: 22 },
+  reading: { dailyPages: 10, yearlyBooks: 12, primaryBookId: null },
+  expenses: { monthlyBudgetMinor: null },
+  water: { dailyMl: 3000 },
+  sleep: { targetHours: 8, bedtimeBy: '23:30' },
+  learning: { weeklyMinutesGoal: null, cyberWeeklyMin: null, growthWeeklyMin: null, topics: [] },
+  lifeScore: { enabled: true, weights: { routine: 30, fitness: 20, cyber: 20, reading: 15, growth: 15 } },
+  quotes: {
+    mode: 'mixed',
+    categories: [],
+    hidden: [],
+    favorites: [],
+    custom: [],
+    gitaLang: 'en',
+    showSanskrit: true,
+    engine: { contextual: true, mix: { context: 50, pattern: 20, gita: 20, random: 10 }, minRotateMin: 45, maxRotateMin: 120 },
+  },
+  widget: { hideWeight: false, hideExpenses: false, hideReadingTitle: false },
+  reminders: {
+    enabled: false,
+    quietStart: '23:30',
+    quietEnd: '06:30',
+    officeQuiet: true,
+    maxPerDay: 4,
+    items: {
+      morning: { on: true, time: '07:00' },
+      reading: { on: false, time: '08:00' },
+      cyber: { on: false, time: '09:00' },
+      growth: { on: false, time: '09:30' },
+      gym: { on: true, time: '19:00' },
+      weight: { on: false, time: '07:15' },
+      water: { on: false, time: '19:30' },
+      bedtime: { on: true, time: '22:45' },
+      goals: { on: false, time: '20:00' },
+      tasks: { on: false, time: '08:30' },
+      motivation: { on: false, time: '07:05' },
+      weekly: { on: false, time: '20:30' },
+    },
+  },
+};
+
+export const DEFAULT_CATEGORIES: { id: string; name: string; icon: string; color: string }[] = [
+  { id: 'cat_food', name: 'Food', icon: 'utensils', color: '#E4AB96' },
+  { id: 'cat_groceries', name: 'Groceries', icon: 'basket', color: '#92CDB0' },
+  { id: 'cat_fuel', name: 'Fuel', icon: 'fuel', color: '#DCC08F' },
+  { id: 'cat_transport', name: 'Transport', icon: 'car', color: '#9DB8EB' },
+  { id: 'cat_shopping', name: 'Shopping', icon: 'bag', color: '#D8BBFC' },
+  { id: 'cat_gym', name: 'Gym', icon: 'dumbbell', color: '#7FD1B9' },
+  { id: 'cat_education', name: 'Education', icon: 'grad', color: '#BB9BE9' },
+  { id: 'cat_books', name: 'Books', icon: 'book', color: '#DDC18C' },
+  { id: 'cat_entertainment', name: 'Entertainment', icon: 'film', color: '#F2A7C3' },
+  { id: 'cat_subscriptions', name: 'Subscriptions', icon: 'repeat', color: '#A99BF0' },
+  { id: 'cat_bills', name: 'Bills', icon: 'receipt', color: '#E8C77A' },
+  { id: 'cat_health', name: 'Healthcare', icon: 'heart', color: '#F08A8A' },
+  { id: 'cat_travel', name: 'Travel', icon: 'plane', color: '#8FD3E8' },
+  { id: 'cat_other', name: 'Other', icon: 'dots', color: '#AB93C4' },
+];
+
+export const PAYMENT_METHODS: { id: PaymentMethod; label: string }[] = [
+  { id: 'upi', label: 'UPI' },
+  { id: 'cash', label: 'Cash' },
+  { id: 'debit', label: 'Debit card' },
+  { id: 'credit', label: 'Credit card' },
+  { id: 'bank', label: 'Bank transfer' },
+  { id: 'other', label: 'Other' },
+];
+
+export const CYBER_CATEGORIES = [
+  'GRC',
+  'ISO 27001',
+  'CTCL',
+  'Auditing',
+  'Network security',
+  'Web application security',
+  'Penetration testing',
+  'Cloud security',
+  'Application security',
+  'AI security',
+  'TryHackMe',
+  'Certifications',
+  'Security research',
+  'Custom',
+];
+
+export const GROWTH_CATEGORIES = [
+  'English speaking',
+  'Communication',
+  'Public speaking',
+  'Vocabulary',
+  'Presentation',
+  'Confidence',
+  'Leadership',
+  'Professional development',
+  'Critical thinking',
+  'Emotional intelligence',
+  'Personal research',
+  'Custom',
+];
+
+export const WORKOUT_TYPES: { id: string; label: string }[] = [
+  { id: 'push', label: 'Push' },
+  { id: 'pull', label: 'Pull' },
+  { id: 'legs', label: 'Legs' },
+  { id: 'upper', label: 'Upper body' },
+  { id: 'lower', label: 'Lower body' },
+  { id: 'full', label: 'Full body' },
+  { id: 'cardio', label: 'Cardio' },
+  { id: 'custom', label: 'Custom' },
+];
+
+export const QUOTE_CATEGORIES: { id: string; label: string }[] = [
+  { id: 'gym_fitness', label: 'Gym & fitness' },
+  { id: 'discipline', label: 'Discipline' },
+  { id: 'consistency', label: 'Consistency' },
+  { id: 'life_purpose', label: 'Life & purpose' },
+  { id: 'success_ambition', label: 'Success & ambition' },
+  { id: 'productivity_focus', label: 'Productivity & focus' },
+  { id: 'self_improvement', label: 'Self-improvement' },
+  { id: 'mental_strength', label: 'Mental strength' },
+  { id: 'patience_resilience', label: 'Patience & resilience' },
+  { id: 'confidence_courage', label: 'Confidence & courage' },
+  { id: 'rest_balance', label: 'Rest & balance' },
+  { id: 'knowledge_learning', label: 'Knowledge & learning' },
+  { id: 'mindful_spending', label: 'Mindful spending' },
+  { id: 'gratitude', label: 'Gratitude' },
+  { id: 'fresh_start', label: 'Fresh starts' },
+  { id: 'humility', label: 'Humility' },
+  { id: 'gita', label: 'Bhagavad Gita' },
+];
+
+export const GITA_CATEGORIES = [
+  'karma',
+  'discipline',
+  'consistency',
+  'self_control',
+  'courage',
+  'inner_peace',
+  'detachment',
+  'responsibility',
+  'purpose',
+  'mental_strength',
+  'emotional_balance',
+  'patience',
+  'personal_growth',
+  'decision_making',
+  'overcoming_fear',
+  'focus_on_actions',
+  'handling_failure',
+  'humility',
+  'self_awareness',
+];
+
+export const labelize = (s: string) => s.replace(/_/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());

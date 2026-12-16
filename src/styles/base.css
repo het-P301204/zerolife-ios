@@ -1,0 +1,307 @@
+/* ─── Reset & document ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--bg-deep);
+  height: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100%;
+  min-height: 100dvh;
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+  background: var(--bg-deep);
+}
+#root {
+  min-height: 100dvh;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  color: var(--lav-bright);
+}
+:focus-visible {
+  outline: 2px solid var(--lav-bright);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+::selection {
+  background: rgba(188, 163, 255, 0.35);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ─── Static atmosphere (painted once; the accent tint follows --atmos, no animation) ─── */
+.atmos {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(80% 34% at 10% -6%, color-mix(in srgb, var(--atmos) 15%, transparent), transparent 72%),
+    radial-gradient(50% 26% at 100% 2%, rgba(136, 100, 249, 0.12), transparent 70%),
+    radial-gradient(70% 40% at 50% 112%, rgba(136, 100, 249, 0.14), transparent 70%),
+    linear-gradient(180deg, #15111f 0%, var(--bg) 36%, var(--bg-deep) 100%);
+}
+.atmos::after {
+  /* fine static grain to avoid gradient banding */
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.perf-saver .atmos::after {
+  display: none;
+}
+
+/* ─── Layout ─── */
+.app {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  margin: 0 auto;
+  min-height: 100dvh;
+}
+.screen {
+  padding: calc(var(--safe-top) + 12px) var(--gutter) var(--content-bottom);
+  min-height: 100dvh;
+}
+.screen.sub {
+  padding-top: calc(var(--safe-top) + 6px);
+}
+@media (min-width: 760px) {
+  .app {
+    max-width: 720px;
+  }
+  .screen {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.row.between {
+  justify-content: space-between;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.stack-12 > * + * {
+  margin-top: 12px;
+}
+.stack-16 > * + * {
+  margin-top: 16px;
+}
+.mt-8 {
+  margin-top: 8px;
+}
+.mt-16 {
+  margin-top: 16px;
+}
+.mt-24 {
+  margin-top: 24px;
+}
+
+/* ─── Typography ─── */
+.h-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+.h-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -0.022em;
+  margin: 0;
+}
+.h-section {
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin: 26px 4px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.h-section .link-btn {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.h-card {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  letter-spacing: 0.005em;
+  margin: 0;
+}
+.muted {
+  color: var(--text-2);
+}
+.faint {
+  color: var(--text-3);
+}
+.small {
+  font-size: 13px;
+}
+.tiny {
+  font-size: 11.5px;
+}
+.num {
+  font-family: var(--font-round);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+.big-num {
+  font-family: var(--font-round);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+.serif {
+  font-family: var(--font-serif);
+}
+.caps {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  font-weight: 700;
+}
+.gold {
+  color: var(--gold);
+}
+.lav {
+  color: var(--lav-bright);
+}
+.deva {
+  font-family: var(--font-deva);
+}
+.gu {
+  font-family: var(--font-gu);
+}
+.gradient-text {
+  background: linear-gradient(100deg, var(--ring-2) 0%, var(--ring-3) 55%, var(--ring-4) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+/* Static metallic text (the old animated shine is gone: no animated gradients). */
+.shiny {
+  background: linear-gradient(180deg, #ffffff 0%, #e9e3f5 55%, #bdb4cf 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.blur-word {
+  display: inline-block;
+  animation: zl-rise 420ms var(--ease-out) both;
+}
+@keyframes zl-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.atmos-text {
+  color: var(--atmos);
+}
+
+/* ─── Wordmark ─── */
+.wordmark {
+  font-family: var(--font-round);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.025em;
+  display: inline-flex;
+  align-items: baseline;
+}
+.wordmark .life {
+  background: linear-gradient(110deg, var(--ring-2), var(--ring-3) 70%, var(--ring-4));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.wordmark .mark {
+  width: 0.26em;
+  height: 0.26em;
+  margin-left: 0.14em;
+  border-radius: 50%;
+  align-self: flex-start;
+  margin-top: 0.12em;
+  background: radial-gradient(circle at 35% 30%, #fff 0%, var(--ring-4) 45%, var(--ring-3) 100%);
+  box-shadow: 0 0 8px rgba(255, 228, 172, 0.55);
+}
+.perf-saver .wordmark .mark {
+  box-shadow: none;
+}
+.heart {
+  color: var(--heart);
+}
+.footer-brand {
+  text-align: center;
+  color: var(--text-3);
+  font-size: 13px;
+  margin: 30px 0 4px;
+  letter-spacing: 0.01em;
+}

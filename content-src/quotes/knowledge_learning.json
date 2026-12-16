@@ -1,0 +1,282 @@
+[
+ {
+  "t": "Read ten pages today. A book is just ten pages repeated until it is finished.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Curiosity is a skill. Ask one more question than you did yesterday.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Today's confusing topic is next month's comfortable one. Stay with it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "You don't need to know everything. You need to know how to find out.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "A lab you break on purpose teaches more than a video you only watch.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Write down what you learned in one sentence. If you can't, you haven't finished learning it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "The commute is a classroom if you let it be. One podcast, one chapter.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "The engineer you admire once Googled the same error you are Googling now.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Learn the basics twice as long as feels necessary. Everything else leans on them.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Pick one skill this quarter and let it get a little embarrassingly good.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Reading before bed beats scrolling before bed, and your brain agrees.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Being a beginner again is the price of growing. Pay it gladly.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Don't just collect courses. Finish one and build something with it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Ask a good question in the forum. Half of learning is learning what to ask.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Thirty focused minutes of study beats three scattered hours.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "When a concept finally clicks, notice the feeling. Chase it again tomorrow.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Careers grow quietly in the evenings you chose to practice.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Read the documentation. Most people don't, which is exactly why it helps.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Break the big skill into a checklist and tick off one box today.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Your notes are for the future version of you who forgot everything. Be kind to them.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "A packet capture, a log file, a stack trace: every error is a free lesson.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Teach what you learned to someone else. You will find the gaps fast.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Stay curious about the thing you already know. There is usually a deeper layer.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Your pace is your own. Measure it against last month, not someone else's feed.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "A weekend project teaches what a month of reading can't.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Fall in love with the question, and the answer will take care of itself.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Learning compounds. Today's hour sits quietly inside next year's skill.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Skim less, understand more. One page fully grasped is worth five glanced at.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Break something in your test environment today. That is how you learn it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Show up for the dull parts of learning. They hold up the exciting parts.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "A good career is built on a thousand ordinary hours of practice.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Keep a list of things you don't understand yet. It is a map, not a failure.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Read something outside your field this week. New ideas often arrive from the side.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Mastery is mostly repetition with attention. Pay attention while you repeat.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "The hardest chapter is usually the one that matters most. Take it slowly.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Set a small daily reading goal and keep it so small you can't refuse it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "You are allowed to say \"I don't know yet.\" It is the first line of every skill.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Start the certification prep today with just one topic. Momentum does the rest.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Review yesterday's notes before starting new ones. Memory loves a second visit.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Follow the thing that makes you lose track of time. It is pointing somewhere.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Learn in public if you can. Writing it down makes you sharper and kinder.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "The people growing fastest are usually the ones asking the simplest questions.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Take the tough ticket at work. That is where the growth is hiding.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "A single concept explained to yourself in plain words is worth a page of jargon.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Skills stack. What you learn this month will make next month's lessons easier.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Turn off notifications for an hour and let a hard idea have your full mind.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Don't rush to the advanced material. Solid foundations make every later step lighter.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Treat each mistake as a sticky note from the future saying, \"remember this.\"",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Read the code, read the report, read the room. All of it teaches.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Learning slowly still counts as learning. The only fail is stopping.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Keep a tab open for what you want to learn next. Curiosity likes a runway.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Find one person ahead of you and notice what they practice, not just what they know.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Quiet hours at your desk are where careers are actually decided.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Don't memorize the answer. Understand why it works, and you can rebuild it.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "One new thing a day is more than most people ever add.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Practice the skill you are avoiding. That is usually the one you most need.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Bring a notebook to the meeting and a question to the mentor.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Feeling lost in a new topic means you are standing at the edge of what you know.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Rebuild the project from scratch without the tutorial. That is the real exam.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Your next role is hiding inside the skill you are building tonight.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Read widely, focus deeply, and let both habits feed each other.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Finish the chapter, then close the book and explain it from memory.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "You don't need a perfect plan to learn. You need a page open and a pencil ready.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Wonder is a good study partner. Invite it more often.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Slow, steady learning builds the kind of knowledge nobody can take from you.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Another small lesson today. That is how big careers look from the inside.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Today's lesson only needs to be one idea you did not have this morning.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Sit with the hard bug for twenty more minutes. That is where the learning lives.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Borrow a book, a tutorial or a mentor's hour. Growth rarely costs more than attention.",
+  "c": "knowledge_learning"
+ },
+ {
+  "t": "Notice which topics you read about for fun. They hint at your strongest path.",
+  "c": "knowledge_learning"
+ }
+]

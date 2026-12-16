@@ -1,0 +1,14 @@
+node_modules
+dist
+dev-dist
+*.local
+.env
+.env.*
+!.env.example
+content-src/gita/_raw
+coverage
+.DS_Store
+*.log
+
+# Supabase CLI cache (linked project, versions)
+supabase/.temp/

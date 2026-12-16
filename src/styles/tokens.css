@@ -1,0 +1,144 @@
+/* ═══════════════════════════════════════════════════════════════
+   ZeroLife design tokens — Obsidian & Lavender (wave 1)
+   Mirrors src/ui/tokens.ts. Catalogue: docs/DESIGN_SYSTEM.md.
+   ═══════════════════════════════════════════════════════════════ */
+:root {
+  /* ─ surfaces: obsidian → graphite ─ */
+  --bg: #110e19; /* Home base */
+  --bg-deep: #0b0911;
+  --obsidian: #101117; /* widget parity */
+  --graphite: #1d1e26; /* widget parity */
+  --surface: #18151f; /* card face */
+  --surface-2: #1f1b29; /* raised / sheet */
+  --surface-3: #292436; /* pressed, wells on cards */
+  --well: rgba(6, 5, 10, 0.42); /* inputs, tracks */
+  --line: rgba(255, 255, 255, 0.07);
+  --line-2: rgba(255, 255, 255, 0.11);
+  --line-3: rgba(255, 255, 255, 0.18);
+  --edge-hi: rgba(255, 255, 255, 0.075); /* top reflective edge */
+
+  /* ─ text ─ */
+  --text: #f5f2fa;
+  --text-2: #aca6bb; /* ≥ 7:1 on --surface */
+  --text-3: #8f8aa0; /* ≥ 5.3:1 on --surface */
+  --text-on-light: #17112a;
+
+  /* ─ brand: lavender + signature ring ─ */
+  --lav: #bca3ff;
+  --lav-bright: #d9c8ff;
+  --lav-deep: #8864f9;
+  --pink: #f3a6dc;
+  --champagne: #ffe4ac;
+  --gold: #e3c58a;
+  --gold-bright: #f6dfa9;
+  --ring-1: #8864f9;
+  --ring-2: #cbadff;
+  --ring-3: #f3a6dc;
+  --ring-4: #ffe4ac;
+  --signature: linear-gradient(120deg, var(--ring-1), var(--ring-2) 38%, var(--ring-3) 70%, var(--ring-4));
+
+  /* ─ module colour identities (semantic; never tinted by atmosphere) ─ */
+  --weight: #b9a0ff;
+  --weight-2: #dccdff;
+  --expense: #ff9f86;
+  --expense-2: #ffcba6;
+  --reading: #e8c98c;
+  --reading-2: #f8e6bc;
+  --fitness: #6fdda6;
+  --fitness-2: #b3f2d0;
+  --cyber: #6fa6ff;
+  --cyber-2: #8fd4ff;
+  --growth: #ee9bd3;
+  --growth-2: #f6c3b3;
+  --sleep: #a8a5ff;
+  --water: #7ed3f2;
+  --focus: #ffb57a;
+  --goals: #f2cf7e;
+  --habits: #c5a4ff;
+  --tasks: #f59ebb;
+  --journal: #e7d3ae;
+  --calendar: #91dfe6;
+  --wisdom: #9ab49d;
+
+  /* ─ routine activity colours (§G) ─ */
+  --act-sleep: #a8a5ff;
+  --act-walk: #c5ec95;
+  --act-read: #f8cf85;
+  --act-growth: #f3a2d7;
+  --act-cyber: #83c8ff;
+  --act-gym: #82e3b1;
+  --act-explore: #91dfe6;
+  --act-bedtime: #c5a4ff;
+
+  /* ─ status ─ */
+  --ok: #7fe0a8; /* synced, good */
+  --warn: #f5c46b; /* pending, gentle attention */
+  --danger: #ff8a8a;
+  --info: #a5d2ff;
+  --heart: #ff4d6d;
+
+  /* ─ Zen wisdom ─ */
+  --zen-bg: #101816;
+  --zen-surface: #1c2c26;
+  --zen-sage: #9ab49d;
+  --zen-gold: #d6bd88;
+  --zen-ivory: #f5efdf;
+
+  /* ─ adaptive atmosphere (set on <html> by ui/atmosphere.ts; headers & hero accents only) ─ */
+  --atmos: #cbadff;
+
+  /* ─ card recipe ─ */
+  --card-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.035) 0%, rgba(255, 255, 255, 0.01) 42%, rgba(255, 255, 255, 0) 100%), linear-gradient(165deg, #1b1825 0%, #141119 100%);
+  --card-border: 1px solid var(--line);
+  --card-shadow: inset 0 1px 0 var(--edge-hi), 0 1px 1px rgba(0, 0, 0, 0.35), 0 18px 34px -24px rgba(0, 0, 0, 0.9);
+  --glass-bg: rgba(24, 20, 34, 0.56);
+  --glass-strong: rgba(24, 20, 34, 0.82);
+  --glass-solid: #1d1927;
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.28), 0 20px 44px -18px rgba(0, 0, 0, 0.85);
+  --blur: blur(22px) saturate(175%);
+
+  /* ─ radii ─ */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-card: 22px;
+  --r-lg: 26px;
+  --r-xl: 32px;
+
+  /* ─ spacing scale (4-pt) ─ */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --gutter: 18px;
+
+  /* ─ type ─ */
+  --font-ui: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, system-ui, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, system-ui, sans-serif;
+  --font-round: ui-rounded, 'SF Pro Rounded', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-fin: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: 'New York', ui-serif, 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-deva: 'Kohinoor Devanagari', 'Noto Serif Devanagari', 'Noto Sans Devanagari', 'Mangal', serif;
+  --font-gu: 'Kohinoor Gujarati', 'Gujarati Sangam MN', 'Noto Sans Gujarati', 'Shruti', sans-serif;
+
+  /* ─ layout ─ */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --nav-h: 64px;
+  --nav-gap: 10px;
+  --nav-bottom: max(calc(var(--safe-bottom) - 8px), 12px);
+  --content-bottom: calc(var(--nav-h) + var(--nav-bottom) + 36px);
+
+  /* ─ motion (150–350 ms; transform/opacity) ─ */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-rubber: cubic-bezier(0.3, 1.45, 0.55, 1);
+  --dur-fast: 160ms;
+  --dur: 260ms;
+  --dur-slow: 350ms;
+
+  color-scheme: dark;
+}
