@@ -16,6 +16,7 @@ import { REMINDER_COPY } from '../domain/reminders';
 import { DEFAULT_ACTIVITIES } from '../data/defaults';
 import { exportModule, exportReport, downloadBackup, validateBackup, restoreBackup, MODULE_LABELS, download, type ModuleKey, type Backup, type RestoreReport } from '../lib/exporter';
 import { buildIcs, inQuietHours, type IcsReminder } from '../lib/ics';
+import { copyFromUrl } from '../lib/clipboard';
 import { SubHeader, Section, Card, Field, Seg, Toggle, Wordmark, MadeBy } from '../ui/kit';
 import { GlassIcon } from '../ui/glass';
 import { HoldButton, StatusMark, syncStateOf } from '../ui/controls';
@@ -875,7 +876,7 @@ function Widgets() {
         <ol className="steps">
           <li>Install Scriptable.</li>
           <li>
-            Copy <span className="num">{scriptUrl.replace(/^https?:\/\//, '')}</span> into a script named <b>ZeroLife</b>.
+            Tap <b>Copy script</b>, then in Scriptable tap <b>+</b>, paste, and name it <b>ZeroLife</b>.
           </li>
           <li>Pair below, then run the script once.</li>
           <li>
@@ -883,6 +884,20 @@ function Widgets() {
           </li>
         </ol>
         <div className="row mt-8">
+          <button
+            type="button"
+            className="btn sm"
+            onClick={async () => {
+              try {
+                await copyFromUrl('/widget/ZeroLife.js');
+                toast('Script copied · paste it into Scriptable');
+              } catch {
+                toast('Could not copy · use Open script, then Select All', { kind: 'err' });
+              }
+            }}
+          >
+            <Copy size={15} /> Copy script
+          </button>
           <button type="button" className="btn secondary sm" onClick={() => window.open(scriptUrl, '_blank', 'noopener')}>
             Open script
           </button>

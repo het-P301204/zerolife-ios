@@ -27,10 +27,10 @@ The script holds no URLs, keys or tokens. Pairing stores everything in the iOS K
 ## 1. Install
 
 1. Install **Scriptable** from the App Store (free). You need iOS 17 or later.
-2. Get the script. The ZeroLife web app serves it at **`<APP_URL>/widget/ZeroLife.js`** (ZeroLife →
-   Settings → Widgets → **Open script**):
-   - open that address in Safari on the iPhone, select all and copy, then
-   - in Scriptable tap **+**, paste, and rename the script **ZeroLife** (tap the title).
+2. Get the script. In ZeroLife open **Settings → Widgets & Shortcuts → Copy script**, then
+   in Scriptable tap **+**, paste, and rename the script **ZeroLife** (tap the title).
+   - If copying fails, tap **Open script** (it is served at **`<APP_URL>/widget/ZeroLife.js`**), then
+     tap and hold the text → **Select All** → **Copy**.
 
    Or save `widget/ZeroLife.js` to **iCloud Drive → Scriptable**.
 3. Run it once (tap the script). A menu opens.

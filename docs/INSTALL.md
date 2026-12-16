@@ -89,7 +89,7 @@ Then set **Authentication → URL Configuration → Site URL** in Supabase to yo
 
 ### 10. Install the widget script in Scriptable
 1. Install **Scriptable** from the App Store.
-2. In Safari, open `https://<your domain>/widget/ZeroLife.js`, select all and copy.
+2. In ZeroLife, open **Settings → Widgets & Shortcuts → Copy script**. (Fallback: open `https://<your domain>/widget/ZeroLife.js` in Safari, tap and hold the text → Select All → Copy.)
 3. In Scriptable, tap **+**, paste the script, and name it exactly **ZeroLife**.
 
 ### 11. Pair the widget (one-time code)
